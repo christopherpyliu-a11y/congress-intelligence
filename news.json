@@ -1,5 +1,14 @@
 [
   {
+    "id": "1bf617fffe8b273dc02e",
+    "title": "Democrats made five promises. Here’s a look at how they might address them",
+    "summary": "Democrats promised to tackle some of the country’s most pressing issues around cost-of-living expenses, foreign wars and corruption ahead of November. With blockbuster wins — including gaining control of both chambers of Congress — those pledges are now being put to the test. Vows to tackle affordability, end the Iran war, address healthcare, put more...",
+    "published_at": "2026-11-28T11:00:00Z",
+    "source_url": "https://thehill.com/the-120/6243488-democrats-plan-congressional-priorities/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "929af3f398e203b0fe27",
     "title": "Dean says 'Pennsylvania deserves better' as she mulls challenging Fetterman",
     "summary": "Rep. Madeleine Dean (D-Pa.) said she believed “Pennsylvania deserves better” amid speculation that she may launch a Senate bid in 2028 for Sen. John Fetterman's (D-Pa.) seat. She stated Sunday on NBC’s “Meet the Press” that she was taking her time to “seriously consider” the possibility of running. “I've known John a long time, and...",
@@ -113,7 +122,7 @@
     "summary": "Jensen Huang's return to Nvidia is lighting a fire under a bipartisan push to pass new restrictions on chip sales to China in a year-end defense bill amid growing concerns about Beijing's ability to circumvent existing rules and access Nvidia's top-of-the-line AI chips. Lawmakers in both chambers were already pushing to include a trio of...",
     "published_at": "2026-11-25T11:00:00Z",
     "source_url": "https://thehill.com/policy/technology/6241299-nvidia-huang-reinstatement-china-chips/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "涉台／涉中"
   },
   {
@@ -312,96 +321,6 @@
     "published_at": "2026-11-23T18:52:49Z",
     "source_url": "https://rollcall.com/2026/11/23/rep-jimmy-gomez-to-resign-after-sexual-misconduct-probe",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "5393e459314b162dddc4",
-    "title": "Democrats, angered by Huang’s return to Nvidia, vow investigations, legislation",
-    "summary": "Lawmakers in both parties are clamoring for answers after Nvidia’s stunning move to reinstate Jensen Huang at the top of the company, voicing concerns that he poses a national security risk in America’s race with China for global AI dominance. \"Though the NVIDIA Board of Directors may be convinced that reinstating Mr. Huang 'poses no...",
-    "published_at": "2026-11-23T18:46:53Z",
-    "source_url": "https://thehill.com/homenews/house/6237899-huang-testifies-capitol-hill-december/",
-    "source": "The Hill — House",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "4d9cdba20e2f5e9f8f21",
-    "title": "Schumer: Democrats will use 'full power' to probe Huang, Trump, Nvidia executives",
-    "summary": "Senate Minority Leader Chuck Schumer (D-N.Y.) said Monday that Democrats will use their “full power” to investigate Nvidia CEO Jensen Huang and other executives at the company after Huang was reinstated. “The Trump Administration’s rush to reinstate Jensen Huang underscores the need for Congress to act,” Schumer said Monday morning in a post on the...",
-    "published_at": "2026-11-23T18:05:46Z",
-    "source_url": "https://thehill.com/homenews/senate/6237752-schumer-democrats-nvidia-ceo-huang-probe/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "9ffdad8ccfb2145a8cc6",
-    "title": "Trump GAO nominee picks up Senate Republican's backing",
-    "summary": "Sen. John Curtis (R-Utah) will back President Trump's pick to head the Government Accountability Office (GAO), Eric Ueland, ahead of his confirmation. Punchbowl News reported on Monday that Curtis sought commitments from Ueland to uphold the GAO's independence from the White House. \"The Senate has a responsibility to ensure that the person it confirms to...",
-    "published_at": "2026-11-23T17:37:31Z",
-    "source_url": "https://thehill.com/homenews/senate/6237517-senator-curtis-backs-gao-pick/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "d180bae2e0bcdad0dc64",
-    "title": "Democrats call for chip export and AI limits as Huang returns",
-    "summary": "Nvidia scandal becomes part of race for Senate majority leader",
-    "published_at": "2026-11-23T17:17:05Z",
-    "source_url": "https://rollcall.com/2026/11/23/democrats-call-for-chip-export-and-ai-limits-as-huang-returns",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "d537170a49e53acf513a",
-    "title": "Emanuel suggests Schumer shouldn't run for majority leader next cycle",
-    "summary": "Former U.S. Ambassador to Japan Rahm Emanuel on Sunday suggested that Senate Minority Leader Chuck Schumer (D-N.Y.) should make it clear that he intends to serve only two years as majority leader. \"If I was Chuck Schumer, what I would say is, ‘I’m going to secure the majority, I am not going to run for...",
-    "published_at": "2026-11-23T15:51:36Z",
-    "source_url": "https://thehill.com/homenews/senate/6237099-emanuel-schumer-democratic-majority-leader/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "f6f6cc2c7b8cc79ed19b",
-    "title": "Hail Mary effort on college sports bill could boost power conferences",
-    "summary": "House could take up amended version next week after new Trump push",
-    "published_at": "2026-11-23T15:46:57Z",
-    "source_url": "https://rollcall.com/2026/11/23/hail-mary-effort-on-college-sports-bill-could-boost-power-conferences",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "d6bf53f486e8faaad261",
-    "title": "Senate Republican: Lutnick needs to answer 'hard questions' over Nvidia",
-    "summary": "Sen. John Kennedy (R-La.) wants Commerce Secretary Howard Lutnick to appear on Capitol Hill and answer some “hard questions” about how his department enabled Nvidia to circumvent export controls over the objections of Treasury Secretary Scott Bessent. “It appears to me, I emphasize ‘appears,’ that the Department of Commerce has allowed the Communist Party of...",
-    "published_at": "2026-11-23T14:24:34Z",
-    "source_url": "https://thehill.com/homenews/senate/6236748-john-kennedy-howard-lutnick-nvidia-probe-questions/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "791cf05f87429f46ff6a",
-    "title": "Why Trump’s $350B defense push is losing steam on Capitol Hill",
-    "summary": "The Trump administration’s massive $350 billion defense reconciliation package is looking increasingly doomed in Congress, but the Pentagon hasn’t given up its push for a party-line bill. Key figures on both sides of the aisle are pessimistic about the chances of such a large package passing in the final weeks of the lame-duck session. The...",
-    "published_at": "2026-11-23T11:00:00Z",
-    "source_url": "https://thehill.com/policy/defense/6235511-pentagon-trump-defense-budget-reconciliation-trouble/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "2fb1883a8f769b9fc913",
-    "title": "House GOP races the clock as absences derail final agenda",
-    "summary": "House Republicans have just three weeks left in session to advance their legislative priorities before Democrats take control of Congress in January, leaving a narrow window to push through an assortment of unfinished business. At the top of the list is reaching an agreement on a stopgap measure, known as a continuing resolution (CR), or...",
-    "published_at": "2026-11-23T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6234454-house-funding-shutdown-risk/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "4e0d44d8511f69e72f98",
-    "title": "Senate Democrats clash over filibuster as progressives eye big agenda",
-    "summary": "Senate Democrats are clashing over the Senate filibuster, as progressives seek ways to move big, bold reforms next year while more centrist Democrats are warning that could lead to disaster. Several progressives say that when Democrats take control of the Senate next year they should force Republicans to hold the chamber floor with days of...",
-    "published_at": "2026-11-23T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6234676-senate-democrats-filibuster-clash/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   }
 ]
