@@ -1,5 +1,41 @@
 [
   {
+    "id": "9f7421d8a12c72ee8bbb",
+    "title": "Ricketts says Huang has 'no credibility', Nvidia rehire 'doesn't absolve' him",
+    "summary": "Sen. Pete Ricketts (R-Neb.) said Sunday that Nvidia CEO Jensen Huang has “no credibility” and his return “doesn’t absolve” him or the company ahead of the tech leader’s hearing before the Senate Banking Committee. “Jensen Huang violated their code of conduct, and according to Wired and the Wall Street Journal, lied to their board,” Ricketts...",
+    "published_at": "2026-11-29T16:22:27Z",
+    "source_url": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "8c992a0a323c55ee959c",
+    "title": "Himes questions whether Trump's Nvidia holdings played a role in Huang's return",
+    "summary": "Rep. Jim Himes (D-Conn.) questioned whether President Trump’s financial interests factored into his push to reinstate Nvidia CEO Jensen Huang, who resigned after an extramarital affair with a suspected Chinese spy sparked national security concerns. In a Sunday interview on CNN’s “State of the Union,” the incoming House Intelligence Committee chair pointed to the president’s...",
+    "published_at": "2026-11-29T16:19:28Z",
+    "source_url": "https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "b4a5ce2d8e5d3a6e2cc3",
+    "title": "6 Trump Cabinet members facing intense scrutiny when Democrats take control",
+    "summary": "Democrats have signaled they plan to call Trump officials, including members of his Cabinet, up to testify on Capitol Hill next year as a part of the incoming congressional majority’s investigations into the administration. “Subpoenas,” Sen. Ron Wyden (D-Ore.) wrote on election day, as the blue wave swept across the country. “LAWYER UP,” wrote Rep....",
+    "published_at": "2026-11-29T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/administration/6243137-democrats-target-trump-cabinet-new-congress/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "ce6290752a698b53fdf1",
+    "title": "GOP, Trump on course to clash over chip export controls",
+    "summary": "President Trump’s extraordinary alliance with Nvidia CEO Jensen Huang is setting the stage for a lame-duck clash between Republicans in the Capitol and the White House over China policy, executive trade authority, and the global battle for AI dominance. Huang was reinstated as Nvidia’s CEO last week after Trump intervened on his behalf. But the...",
+    "published_at": "2026-11-29T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+    "source": "The Hill — House",
+    "category": "涉台／涉中"
+  },
+  {
     "id": "acce68573a8356d07d88",
     "title": "Cohen regrets not running for reelection, says he 'could have won one of the districts for sure'",
     "summary": "Outgoing Rep. Steve Cohen (D-Tenn.) admitted some regret this week when reflecting on his decision not to seek reelection following a GOP-led redistricting effort in Tennessee. The longtime sole Democrat in Tennessee’s nine-member House delegation announced his retirement from Congress in May after GOP leaders adopted a new congressional map that split the state’s 9th...",
@@ -213,60 +249,6 @@
     "published_at": "2026-11-24T17:59:57Z",
     "source_url": "https://thehill.com/homenews/senate/6240220-celebs-endorse-van-hollen-majority-leader/",
     "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "6493b24cb595476454c1",
-    "title": "Top House Democrat calls for public hearing with Jensen Huang",
-    "summary": "A ranking member of the House Foreign Affairs Committee on Tuesday called for a public hearing from recently reinstated Nvidia CEO Jensen Huang, who has been facing mounting scrutiny over reports of a relationship with an alleged Chinese spy. “The American People deserve to hear publicly from Mr. Huang about how potentially billions of dollars’...",
-    "published_at": "2026-11-24T16:52:33Z",
-    "source_url": "https://thehill.com/policy/technology/6240078-top-house-democrat-calls-for-public-hearing-with-jensen-huang/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "7b459496383c60e0763b",
-    "title": "Nebraska senator announces husband's death: 'Our family is heartbroken'",
-    "summary": "Sen. Deb Fischer (R-Neb.) said Monday that her husband had died, calling him her “greatest source of strength.” In a statement on the social platform X, Fischer said, “It is with a heavy heart that I share the passing of my beloved husband, Bruce.” “Bruce was my partner in life, my greatest source of strength,...",
-    "published_at": "2026-11-24T16:06:12Z",
-    "source_url": "https://thehill.com/homenews/senate/6239912-senator-deb-fischer-husband-dies/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "2110d16bdd0a75705c91",
-    "title": "Cotton warns White House over push to keep hemp products on store shelves",
-    "summary": "Sen. Tom Cotton (R-Ark.), the No. 3 member of Senate GOP leadership, is warning the White House to drop its request to add language to a year-end funding deal that Cotton says would keep intoxicating hemp-derived products on gas station shelves in 2027. “The administration’s year-end funding request proposes to keep gas-station candy marijuana on...",
-    "published_at": "2026-11-24T15:07:32Z",
-    "source_url": "https://thehill.com/homenews/senate/6239633-cotton-warns-white-house-hemp-ban/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "8d5fabe8e496ce1cfca6",
-    "title": "Cotton: ‘Congress has much to investigate’ after Trump push to reinstate Huang",
-    "summary": "Senate Intelligence Committee Chair Tom Cotton (R-Ark.) said “Congress has much to investigate” in the wake of President Trump’s push to reinstate Jensen Huang as CEO of Nvidia, something that caused the company’s stock to soar more than 30 percent Monday. “I have warned the administration from the start about Communist China obtaining our most...",
-    "published_at": "2026-11-24T14:09:42Z",
-    "source_url": "https://thehill.com/homenews/senate/6239366-tom-cotton-donald-trump-jensen-huang-nvidia/",
-    "source": "The Hill — Senate",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "f4a5d1c686c5780b75c0",
-    "title": "Shutdown odds rise as senators scramble for fragile deal on Iran",
-    "summary": "Senate negotiators are trying to thread the needle and find a deal to avoid a government shutdown before Christmas, but progress has been slowed by a Senate Democratic leadership fight. The key issue is the Iran war, which was a major factor in the sweeping Democratic midterm election victories. Senate negotiators are sketching the outlines...",
-    "published_at": "2026-11-24T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6238725-senate-negotiators-avoid-shutdown/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "0b014a32a0d1a2273ec7",
-    "title": "Raskin probes government benefits to companies affiliated with Donald Trump Jr. firm",
-    "summary": "Rep. Jamie Raskin (Md.), the top Democrat on the House Judiciary Committee, is expanding his probe into Donald Trump Jr. and an investment firm he partnered with shortly after his father was reelected. The lawmaker sent letters to the four partners of 1789 Capital, the venture capital firm that previously declined to provide requested materials...",
-    "published_at": "2026-11-24T09:45:00Z",
-    "source_url": "https://thehill.com/homenews/house/6238445-house-democrats-investigate-1789-capital-links/",
-    "source": "The Hill — House",
     "category": "國會動態"
   }
 ]
