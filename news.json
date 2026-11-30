@@ -1,8 +1,71 @@
 [
   {
+    "id": "09578b8c5650ed79ddbd",
+    "title": "McCaul predicts 'strong, bipartisan support' on Huang investigation",
+    "summary": "Rep. Michael McCaul (R-Texas) on Sunday predicted “strong, bipartisan support” for investigating Nvidia CEO Jensen Huang after his recent scandal. “Look, I think there’s strong, bipartisan support. You mentioned the House closed-door session, the hearings in the Senate. You know, there are China hawks, like myself, in the House and Senate, that we will come...",
+    "published_at": "2026-11-29T22:32:45Z",
+    "source_url": "https://thehill.com/policy/national-security/6247542-mccaul-predicts-strong-bipartisan-support-on-huang-investigation/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "985b1f029343dc54febd",
+    "title": "Huang faces split-screen moment in Washington with hearings, Nvidia conference",
+    "summary": "Nvidia CEO Jensen Huang had long planned to travel to D.C. this week for the chipmaker’s highly anticipated Washington conference, but a national security scandal is upending the agenda. Instead of headlining Nvidia's annual GTC event, Huang will appear on Capitol Hill, where lawmakers are expected to grill him on his alleged affair with a suspected...",
+    "published_at": "2026-11-29T22:00:00Z",
+    "source_url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "fb1d265bad28345d953e",
+    "title": "College class finds that Khanna trades more stocks than anyone in Congress",
+    "summary": "An undergraduate college class at Georgetown University reported that Rep. Ro Khanna (D-Calif.) traded more stocks than any member of Congress, according to disclosed trading activity, amid backlash for stock trades related to Nvidia. A “Covering Big Money Battles” report found in October that Khanna disclosed 4,787 trades since Jan. 3, 2025, which was more...",
+    "published_at": "2026-11-29T21:06:28Z",
+    "source_url": "https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "71655047b7a134dc4ebe",
+    "title": "Van Hollen says voters are hungry for change, haven't fully 'hired' Democrats",
+    "summary": "Sen. Chris Van Hollen (D-Md.), who is running for Senate majority leader, said Sunday that American voters desire change deeply but aren’t fully backing Democrats after casting their ballots for them in the midterms. “Well, there's a hunger for change in two places. Clearly, people all over the country are asking for change. We just...",
+    "published_at": "2026-11-29T20:18:22Z",
+    "source_url": "https://thehill.com/the-120/6247266-democrats-voters-hunger-change/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "d0d135d9548479a9dd71",
+    "title": "Khanna says Democrats should 'try everything' to work with Trump on healthcare",
+    "summary": "Rep. Ro Khanna (D-Calif.) on Sunday said Democrats should \"try everything\" to work with President Trump to advance legislation on healthcare. NBC News's \"Meet the Press\" host Kristen Welker asked if the president's openness to work with Democrats on healthcare was \"realistic\" and whether both sides will work together. \"Look, we should try everything because...",
+    "published_at": "2026-11-29T18:42:31Z",
+    "source_url": "https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "7656f6de7d3729ec9eff",
+    "title": "Auchincloss argues AI should lower medical costs, help fund trade schools",
+    "summary": "Rep. Jake Auchincloss (D-Mass.) argued Sunday that AI can help to lower medical costs following an election cycle where voters identified their top issue as the economy and cost of living. “I think the number one thing Americans want Congress to do is lower healthcare prices. I actually think AI can help do that. I...",
+    "published_at": "2026-11-29T18:18:48Z",
+    "source_url": "https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "53d8c4a8d48e87f9a083",
+    "title": "Khanna denies knowing Huang allegations before selling Nvidia stock",
+    "summary": "Rep. Ro Khanna (D-Calif.) on Sunday denied knowing about Nvidia CEO Jensen Huang's extramarital affair with an alleged Chinese spy before the lawmaker sold company stock. \"Meet the Press\" host Kristen Welker told Khanna on NBC News about how his family's trust sold Nvidia investments weeks before news about the affair broke. She asked if...",
+    "published_at": "2026-11-29T17:55:49Z",
+    "source_url": "https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "9f7421d8a12c72ee8bbb",
-    "title": "Ricketts says Huang has 'no credibility', Nvidia rehire 'doesn't absolve' him",
-    "summary": "Sen. Pete Ricketts (R-Neb.) said Sunday that Nvidia CEO Jensen Huang has “no credibility” and his return “doesn’t absolve” him or the company ahead of the tech leader’s hearing before the Senate Banking Committee. “Jensen Huang violated their code of conduct, and according to Wired and the Wall Street Journal, lied to their board,” Ricketts...",
+    "title": "Ricketts says Huang has 'no credibility,' Nvidia reinstatement 'doesn't absolve' him",
+    "summary": "Sen. Pete Ricketts (R-Neb.) said Sunday that Nvidia CEO Jensen Huang has “no credibility” and his return “doesn’t absolve” him or the company ahead of the tech leader’s hearing before the Senate Banking Committee. “Jensen Huang violated their code of conduct, and according to Wired and The Wall Street Journal, lied to their board,” Ricketts...",
     "published_at": "2026-11-29T16:22:27Z",
     "source_url": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
     "source": "The Hill — Senate",
@@ -20,7 +83,7 @@
   {
     "id": "b4a5ce2d8e5d3a6e2cc3",
     "title": "6 Trump Cabinet members facing intense scrutiny when Democrats take control",
-    "summary": "Democrats have signaled they plan to call Trump officials, including members of his Cabinet, up to testify on Capitol Hill next year as a part of the incoming congressional majority’s investigations into the administration. “Subpoenas,” Sen. Ron Wyden (D-Ore.) wrote on election day, as the blue wave swept across the country. “LAWYER UP,” wrote Rep....",
+    "summary": "Democrats have signaled they plan to call Trump officials, including members of his Cabinet, up to testify on Capitol Hill next year as a part of the incoming congressional majority’s investigations into the administration. “Subpoenas,” Sen. Ron Wyden (D-Ore.) wrote on Election Day, as the blue wave swept across the country. “LAWYER UP,” wrote Rep....",
     "published_at": "2026-11-29T11:00:00Z",
     "source_url": "https://thehill.com/homenews/administration/6243137-democrats-target-trump-cabinet-new-congress/",
     "source": "The Hill — Senate",
@@ -195,60 +258,6 @@
     "published_at": "2026-11-25T06:00:00Z",
     "source_url": "https://rollcall.com/2026/11/25/johnson-banks-on-gop-unity-as-permitting-bill-vote-nears",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "26a6f1efc040630e5364",
-    "title": "Democrat opens investigation into Venezuela oil deal with reported tie to Vance",
-    "summary": "Sen. Maggie Hassan (D-N.H.) is demanding answers after a report alleged Vice President Vance had a connection to a major energy company that got a license to sell Venezuelan oil soon after the U.S. captured the country’s president. Hassan, the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, said in a letter...",
-    "published_at": "2026-11-24T21:47:17Z",
-    "source_url": "https://thehill.com/homenews/senate/6241094-hassan-investigates-vance-vitol/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "1adaf84359f6e72bd891",
-    "title": "North Carolina drops felony charge against Rep.-elect LaKesha Womack",
-    "summary": "A North Carolina prosecutor announced Tuesday his office dropped a felony charge against Rep.-elect LaKesha Womack (D-N.C.). The incoming lawmaker was accused of not returning a rental car in 2019 and was served a felony warrant during an October campaign event for allegedly failing to appear for a criminal summons related to the charge. Mecklenburg...",
-    "published_at": "2026-11-24T20:23:11Z",
-    "source_url": "https://thehill.com/homenews/house/6240728-lakesha-womack-felony-charges-dropped/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "0a17eef0321d093c14b5",
-    "title": "Sullivan concedes to Peltola nearly a week after Alaska Senate race called",
-    "summary": "Sen. Dan Sullivan (R-Alaska) has conceded the Alaska Senate race to Sen.-elect Mary Peltola (D) days after the race was called by major networks, including Decision Desk HQ (DDHQ), The Hill’s polling partner. Sullivan had previously said he would wait until the results were certified by the Alaska Division of Elections, which happened Monday. With...",
-    "published_at": "2026-11-24T19:48:41Z",
-    "source_url": "https://thehill.com/homenews/campaign/6240650-dan-sullivan-concedes-alaska-senate/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "705cb66aa0f372c01678",
-    "title": "Schumer slams Trump for circumventing process in picking government watchdog head",
-    "summary": "Senate Democratic Leader Chuck Schumer (N.Y.) on Tuesday slammed President Trump for not consulting with Democrats on Capitol Hill in nominating Eric Ueland to serve a 15-year term as comptroller general and head of the Government Accountability Office (GAO). “No president should get to pick the person who polices their power,\" Schumer said in a...",
-    "published_at": "2026-11-24T19:45:52Z",
-    "source_url": "https://thehill.com/homenews/senate/6240637-chuck-schumer-eric-ueland-gao-criticism/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "3d3f2df5e282ab47f766",
-    "title": "GOP senator suggests 'babysitter' for Huang to protect US",
-    "summary": "Sen. Kevin Cramer (R-N.D.) called for increased export controls following Jensen Huang's reinstatement as Nvidia's CEO, saying Tuesday the tech mogul may pose a \"security risk\" due to his affair with an alleged Chinese spy. “We’re going to have to put stronger guardrails. We might even have to put a babysitter on Jensen Huang, for...",
-    "published_at": "2026-11-24T19:34:45Z",
-    "source_url": "https://thehill.com/policy/technology/6240522-kevin-cramer-jensen-huang-babysitter-nvidia/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "cdd1d59d0d39ce22e096",
-    "title": "Jane Fonda, De Niro join celebrities backing Van Hollen as next Senate leader",
-    "summary": "Actors Jane Fonda and Robert De Niro joined dozens of celebrities and Democratic donors in endorsing Sen. Chris Van Hollen (D-Md.), who is challenging Sen. Chuck Schumer (D-N.Y.) to become Senate majority leader. In a letter released Tuesday, 35 celebrities and political donors argued that keeping Schumer, who is currently the Senate minority leader, in...",
-    "published_at": "2026-11-24T17:59:57Z",
-    "source_url": "https://thehill.com/homenews/senate/6240220-celebs-endorse-van-hollen-majority-leader/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   }
 ]
