@@ -1,10 +1,46 @@
 [
   {
+    "id": "36e1a06151ef27f1314c",
+    "title": "Swing votes on procedural rule for permitting reform bill up in the air",
+    "summary": "The votes of lawmakers who could be key swings on a procedural rule that’s crucial to advancing a permitting reform bill were up in the air on Tuesday night. The rule vote, if passed, would set up debate and a final vote on the permitting reform bill, dubbed the Bipartisan American Affordability and Jobs Act...",
+    "published_at": "2026-12-01T02:02:21Z",
+    "source_url": "https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "e9eeeaae532f8c1420ea",
+    "title": "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare",
+    "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) said he and Vice President Vance had a “lovely, polite conversation” when they met in the Senate on Monday and discussed raising kids and improving healthcare. “This evening, Vice President JD Vance and Sen.-elect Abdul El-Sayed had a polite conversation. They spoke about raising kids in the Senate and finding common...",
+    "published_at": "2026-12-01T00:19:19Z",
+    "source_url": "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "c54531fc6c35a62f748d",
+    "title": "Van Hollen memo lays out reforms he would make as Senate majority leader",
+    "summary": "Sen. Chris Van Hollen (D-Md.), who is challenging Sen. Chuck Schumer (D-N.Y.) to become the next Senate majority leader, on Monday circulated a memo outlining the changes he would make if elected to lead Senate Democrats in the new Congress. “I believe seizing the opportunity before us requires four things: a caucus that plans further...",
+    "published_at": "2026-11-30T22:38:33Z",
+    "source_url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "de53c6f5f58f73bb6d7d",
     "title": "Jeffries urges Democrats to oppose procedural vote on permitting reform",
     "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday urged Democrats to vote against a procedural step toward a permitting reform bill — even if they support the underlying legislation. Before lawmakers vote on the measure, which seeks to speed up the buildout of the nation’s energy and other infrastructure projects, they will consider a “rule”...",
     "published_at": "2026-11-30T21:06:11Z",
     "source_url": "https://thehill.com/policy/energy-environment/6249528-jeffires-democrats-permitting-reform-bill/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "86d44c085b791f72a38d",
+    "title": "Jeffries urges Democrats to oppose procedural vote on permitting reform",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday urged Democrats to vote against a procedural step toward a permitting reform bill — even if they support the underlying legislation. Before lawmakers vote on the measure, which seeks to speed up the buildout of the nation’s energy and other infrastructure projects, they will consider a “rule”...",
+    "published_at": "2026-11-30T21:06:11Z",
+    "source_url": "https://thehill.com/policy/energy-environment/6249528-jeffries-democrats-permitting-reform-bill/",
     "source": "The Hill — House",
     "category": "國會動態"
   },
@@ -15,6 +51,15 @@
     "published_at": "2026-11-30T20:09:01Z",
     "source_url": "https://thehill.com/homenews/house/6249321-watch-live-jeffries-speaks-as-democrats-gear-up-for-house-takeover/",
     "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "1aa3f37591831eb58274",
+    "title": "Republicans seek lame duck do-over on stock-trading bill",
+    "summary": "It could steal Democrats’ thunder as they plan for their own action on the topic next Congress",
+    "published_at": "2026-11-30T20:05:01Z",
+    "source_url": "https://rollcall.com/2026/11/30/republicans-seek-lame-duck-do-over-on-stock-trading-bill",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -36,12 +81,48 @@
     "category": "國會動態"
   },
   {
+    "id": "483bb86fd5ede43d4547",
+    "title": "Oklahoma’s Armstrong out, Hern and Tedford in",
+    "summary": "Congressional delegation shuffled a month before the new Congress begins",
+    "published_at": "2026-11-30T18:26:01Z",
+    "source_url": "https://rollcall.com/2026/11/30/oklahomas-armstrong-out-hern-and-tedford-in",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "70bfb3b78829893914d6",
     "title": "House Intelligence leaders no longer joining Huang briefing",
     "summary": "Leaders on the House Intelligence Committee will no longer attend a closed-door briefing with Nvidia CEO Jensen Huang on Tuesday. The top Republican and Democrat each on the House Foreign Affairs Committee and House Select Committee on the Chinese Communist Party will question Huang, according to a media advisory Monday. \"To allow for the best...",
     "published_at": "2026-11-30T18:19:31Z",
     "source_url": "https://thehill.com/policy/technology/6249155-nvidia-ceo-house-briefings-update-intelligence/",
     "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "1a5e1b95c32327cfd3c8",
+    "title": "Huang to testify Tuesday before just two House panels",
+    "summary": "Intelligence Committee ranking Democrat criticizes change to closed-door appearance",
+    "published_at": "2026-11-30T18:02:14Z",
+    "source_url": "https://rollcall.com/2026/11/30/huang-to-testify-tuesday-before-just-two-house-panels",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "6569ff1e007f346cac65",
+    "title": "Trump, Johnson look for last-second miracle on college sports bill",
+    "summary": "Lawmakers submit over 30 amendments, some seeking big changes",
+    "published_at": "2026-11-30T17:36:38Z",
+    "source_url": "https://rollcall.com/2026/11/30/trump-johnson-look-for-last-second-miracle-on-college-sports-bill",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "0a3bf57ccd49ee9833c6",
+    "title": "What the Supreme Court’s big AR-15 case could mean for Congress",
+    "summary": "Decision could determine lawmakers’ power to curb semiautomatic weapons",
+    "published_at": "2026-11-30T17:07:41Z",
+    "source_url": "https://rollcall.com/2026/11/30/supreme-court-ar-15-case-congress",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -275,15 +356,6 @@
     "summary": "Sen. Rick Scott (R-Fla.), one of President Trump’s closest Senate allies, is girding for a clash with Senate Majority Leader John Thune (R-S.D.) over a House-passed bill to make daylight saving time permanent. Scott said he will insist on getting a vote on the Sunshine Protection Act, which has strong support from Trump, before Christmas...",
     "published_at": "2026-11-26T11:00:00Z",
     "source_url": "https://thehill.com/homenews/senate/6243118-rick-scott-john-thune-daylight-saving-time-vote/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "48403f6eab069f9e2bde",
-    "title": "Navarro: Democratic probes a recipe for 2028 GOP president or 'civil war'",
-    "summary": "Top trade adviser Peter Navarro said likely Democratic investigations into the Trump administration next Congress will lead to Republicans holding the White House in two years or a “civil war.” “Congressional Democrats won the midterms on gas and grocery prices. Now, they promise to spend the next two years waging lawfare against Trump officials. That's...",
-    "published_at": "2026-11-25T21:31:39Z",
-    "source_url": "https://thehill.com/homenews/administration/6243798-navarro-warns-trump-investigations-civil-war/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   }
