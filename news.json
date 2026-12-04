@@ -1,11 +1,38 @@
 [
   {
+    "id": "e7168c447cf3e646420a",
+    "title": "Senate Commerce members push to join Lutnick hearing",
+    "summary": "Multiple members of the Senate Commerce Committee are pushing to be included in a Dec. 17 hearing with Commerce Secretary Howard Lutnick about his role in the Nvidia scandal. The Senate Banking Committee subpoenaed Lutnick on Thursday to ensure he appears for the proceedings. Commerce Committee Sens. Tim Sheehy (R-Mont.), Jacky Rosen (D-Nev.) and John...",
+    "published_at": "2026-12-04T19:45:44Z",
+    "source_url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "670a7966c8bd24c403c5",
+    "title": "Harvard delays House new member orientation after picket-line boycott",
+    "summary": "An incoming member of Congress says that Harvard University had to delay its orientation for new lawmakers after dozens said they would not attend due to ongoing union strikes against the school. Democratic Reps.-elect Claire Valdez (N.Y.), Sam Forstag (Mont.) and Bob Brooks (Pa.) had released a statement saying that more than 60 members would...",
+    "published_at": "2026-12-04T18:05:37Z",
+    "source_url": "https://thehill.com/homenews/education/6259819-harvard-house-new-member-orientation-picket-line-boycott/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "b6fac5d507f2c77ddb47",
     "title": "Incoming GOP rep threatens to 'harm' 2 Senate Republicans' reputations",
-    "summary": "Rep.-elect Anthony Constantino (R-N.Y.) took to social media Thursday to bash Sens. Josh Hawley (R-Mo.) and John Kennedy (R-La.) for being critical of Nvidia CEO Jensen Huang, promising to “harm their reputations” if they do not apologize. “I am deeply upset with the few [Republicans] that sided with Democrats regarding @JensenHuang,” Constantino wrote on social...",
+    "summary": "Rep.-elect Anthony Constantino (R-N.Y.) took to social media Thursday to bash GOP Sens. Josh Hawley (Mo.) and John Kennedy (La.) for being critical of Nvidia CEO Jensen Huang, promising to “harm their reputations” if they do not apologize. “I am deeply upset with the few Republican[s] that sided with Democrats regarding @JensenHuang,” Constantino wrote on...",
     "published_at": "2026-12-04T15:57:51Z",
     "source_url": "https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations/",
     "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "b58e84dca64b564e3159",
+    "title": "Chinese car prohibition bill picks up more key endorsements",
+    "summary": "Volvo joins Mercedes-Benz in backing legislation",
+    "published_at": "2026-12-04T15:55:21Z",
+    "source_url": "https://rollcall.com/2026/12/04/chinese-car-prohibition-bill-picks-up-more-key-endorsements",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -51,6 +78,15 @@
     "published_at": "2026-12-04T14:30:14Z",
     "source_url": "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
     "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "4b82c8dd80acb58f2c10",
+    "title": "College sports bill enters red zone with House vote scheduled next week",
+    "summary": "GOP leaders to put Senate version on the floor, with fate uncertain",
+    "published_at": "2026-12-04T12:43:06Z",
+    "source_url": "https://rollcall.com/2026/12/04/college-sports-bill-enters-red-zone-with-house-vote-scheduled-next-week",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -158,7 +194,7 @@
     "summary": "Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee on Thursday brought bipartisan scrutiny, a rare sight but one indicative of how serious lawmakers are taking the smuggling of his company’s chips to China. Republican and Democratic lawmakers grilled Huang for roughly three hours on Capitol Hill, asking him for specifics regarding Megaspeed’s alleged...",
     "published_at": "2026-12-03T21:31:16Z",
     "source_url": "https://thehill.com/policy/technology/6258115-nvidia-ceo-senate-hearing-bipartisan/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "涉台／涉中"
   },
   {
@@ -905,69 +941,6 @@
     "summary": "Multiple incoming Democratic members of Congress who are veterans are pressing for an end to the Iran war. “We are at a stalemate, more or less, right, with a blockade in place. And I think at this point, we need to call in the professional diplomats to start talking,” Rep.-elect Nancy Lacore (D-S.C.) told ABC...",
     "published_at": "2026-11-30T02:29:20Z",
     "source_url": "https://thehill.com/the-120/6247800-incoming-democratic-veterans-urge-end-to-iran-war/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "09578b8c5650ed79ddbd",
-    "title": "McCaul predicts 'strong, bipartisan support' on Huang investigation",
-    "summary": "Rep. Michael McCaul (R-Texas) on Sunday predicted “strong, bipartisan support” for investigating Nvidia CEO Jensen Huang after his recent scandal. “Look, I think there’s strong, bipartisan support. You mentioned the House closed-door session, the hearings in the Senate. You know, there are China hawks, like myself, in the House and Senate, that we will come...",
-    "published_at": "2026-11-29T22:32:45Z",
-    "source_url": "https://thehill.com/policy/national-security/6247542-mccaul-predicts-strong-bipartisan-support-on-huang-investigation/",
-    "source": "The Hill — Senate",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "985b1f029343dc54febd",
-    "title": "Huang faces split-screen moment in Washington with hearings, Nvidia conference",
-    "summary": "Nvidia CEO Jensen Huang had long planned to travel to D.C. this week for the chipmaker’s highly anticipated Washington conference, but a national security scandal is upending the agenda. Instead of headlining Nvidia's annual GTC event, Huang will appear on Capitol Hill, where lawmakers are expected to grill him on his alleged affair with a suspected...",
-    "published_at": "2026-11-29T22:00:00Z",
-    "source_url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "fb1d265bad28345d953e",
-    "title": "College class finds that Khanna trades more stocks than anyone in Congress",
-    "summary": "An undergraduate college class at Georgetown University reported that Rep. Ro Khanna (D-Calif.) traded more stocks than any member of Congress, according to disclosed trading activity, amid backlash for stock trades related to Nvidia. A “Covering Big Money Battles” report found in October that Khanna disclosed 4,787 trades since Jan. 3, 2025, which was more...",
-    "published_at": "2026-11-29T21:06:28Z",
-    "source_url": "https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "71655047b7a134dc4ebe",
-    "title": "Van Hollen says voters are hungry for change, haven't fully 'hired' Democrats",
-    "summary": "Sen. Chris Van Hollen (D-Md.), who is running for Senate majority leader, said Sunday that American voters desire change deeply but aren’t fully backing Democrats after casting their ballots for them in the midterms. “Well, there's a hunger for change in two places. Clearly, people all over the country are asking for change. We just...",
-    "published_at": "2026-11-29T20:18:22Z",
-    "source_url": "https://thehill.com/the-120/6247266-democrats-voters-hunger-change/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "d0d135d9548479a9dd71",
-    "title": "Khanna says Democrats should 'try everything' to work with Trump on healthcare",
-    "summary": "Rep. Ro Khanna (D-Calif.) on Sunday said Democrats should \"try everything\" to work with President Trump to advance legislation on healthcare. NBC News's \"Meet the Press\" host Kristen Welker asked if the president's openness to work with Democrats on healthcare was \"realistic\" and whether both sides will work together. \"Look, we should try everything because...",
-    "published_at": "2026-11-29T18:42:31Z",
-    "source_url": "https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "7656f6de7d3729ec9eff",
-    "title": "Auchincloss argues AI should lower medical costs, help fund trade schools",
-    "summary": "Rep. Jake Auchincloss (D-Mass.) argued Sunday that AI can help to lower medical costs following an election cycle where voters identified their top issue as the economy and cost of living. “I think the number one thing Americans want Congress to do is lower healthcare prices. I actually think AI can help do that. I...",
-    "published_at": "2026-11-29T18:18:48Z",
-    "source_url": "https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "53d8c4a8d48e87f9a083",
-    "title": "Khanna denies knowing Huang allegations before selling Nvidia stock",
-    "summary": "Rep. Ro Khanna (D-Calif.) on Sunday denied knowing about Nvidia CEO Jensen Huang's extramarital affair with an alleged Chinese spy before the lawmaker sold company stock. \"Meet the Press\" host Kristen Welker told Khanna on NBC News about how his family's trust sold Nvidia investments weeks before news about the affair broke. She asked if...",
-    "published_at": "2026-11-29T17:55:49Z",
-    "source_url": "https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/",
     "source": "The Hill — House",
     "category": "國會動態"
   }
