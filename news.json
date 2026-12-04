@@ -1,8 +1,98 @@
 [
   {
+    "id": "b6fac5d507f2c77ddb47",
+    "title": "Incoming GOP rep threatens to 'harm' 2 Senate Republicans' reputations",
+    "summary": "Rep.-elect Anthony Constantino (R-N.Y.) took to social media Thursday to bash Sens. Josh Hawley (R-Mo.) and John Kennedy (R-La.) for being critical of Nvidia CEO Jensen Huang, promising to “harm their reputations” if they do not apologize. “I am deeply upset with the few [Republicans] that sided with Democrats regarding @JensenHuang,” Constantino wrote on social...",
+    "published_at": "2026-12-04T15:57:51Z",
+    "source_url": "https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "2466709ff0ab4fb33de4",
+    "title": "Senate Republican: Huang was 'compromised and naive'",
+    "summary": "Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia’s top executive, Jensen Huang, for his testimony at a Senate hearing Thursday. McCormick, who sits on the Senate Banking Committee, questioned the Nvidia CEO about his relationship with alleged Chinese spy Alice Huang during the three-hour-long hearing. The...",
+    "published_at": "2026-12-04T15:15:54Z",
+    "source_url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "bd22c923d70ad7f23685",
+    "title": "Huang should fire his lawyers, Mulvaney says",
+    "summary": "Former White House chief of staff Mick Mulvaney blasted Nvidia CEO Jensen Huang’s performance in front of the Senate hearing Thursday, suggesting a criminal investigation is likely to follow. “A week ago, if you had asked me if there's anything criminal here, I [would have] said there's no way, the Department of Justice is controlled...",
+    "published_at": "2026-12-04T14:57:26Z",
+    "source_url": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "ec115f943ed95c279e2c",
+    "title": "Trump offers first comments on Epstein files bill since it passed House, Senate",
+    "summary": "President Trump offered his first comments on the Epstein Files Transparency Act since the legislation passed the House and Senate this week. “I just saw it today. It hasn’t come to my desk,” Trump told reporters Friday. The president did not say whether he planned to sign or block the legislation. \"It has nothing to...",
+    "published_at": "2026-12-04T14:54:46Z",
+    "source_url": "https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "3e8b0083010478d868e1",
+    "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
+    "summary": "President Trump defended Nvidia CEO Jensen Huang following a blistering Senate Banking Committee hearing but said it was “largely” up to the senators when asked whether Huang should continue to lead the company. \"I personally don't want to lose Babe Ruth. I want Babe Ruth on my team,\" Trump told reporters before departing the White...",
+    "published_at": "2026-12-04T14:35:25Z",
+    "source_url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "0c08149bc190fa1a7c15",
+    "title": "Trump: Lutnick subpoena 'somewhat insulting'",
+    "summary": "President Trump said Friday that it’s “somewhat insulting” that Senate Republicans moved to subpoena Commerce Secretary Howard Lutnick amid scrutiny of Nvidia. \"I don't know why they had to issue a subpoena. I think it's somewhat insulting, but let them issue the subpoena,” Trump told reporters before departing the White House. \"I spoke with him....",
+    "published_at": "2026-12-04T14:30:14Z",
+    "source_url": "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "ce3c61e0cbae30c59252",
+    "title": "Small businesses urge Congress to tackle high costs: Goldman Sachs",
+    "summary": "Small businesses are urging Congress to take steps to lower prices, a new report from Goldman Sachs shows, as Democrats are set to take control of both chambers in January. Nearly 85 percent of 1,414 small business owners said it is “very important” for lawmakers in the 120th Congress to address the rising cost of...",
+    "published_at": "2026-12-04T12:00:00Z",
+    "source_url": "https://thehill.com/business/6258456-goldman-sachs-report-rising-costs-congress/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "0db977821c248620e757",
+    "title": "Huang meeting kicks up storm between House Intel leaders",
+    "summary": "Rep. Jim Himes’s (D-Conn.) decision to meet with Nvidia CEO Jensen Huang spurred a rare public dust-up with his leadership counterpart on the House Intelligence Committee. Intelligence Committee Chair Rick Crawford (R-Ark.) initially blasted Himes for meeting with Huang in an unsecured setting before ultimately sending a public demand for Huang to testify before the...",
+    "published_at": "2026-12-04T11:00:00Z",
+    "source_url": "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "40e642f6b8bf4287d7d7",
+    "title": "Why some Democrats are balking at Republicans’ stock trading ban",
+    "summary": "Democrats are split over the GOP's latest push to ban stock trading in all three branches of government, with some backing the proposal as a step forward and others arguing it leaves a glaring loophole by letting lawmakers and officials keep their existing stocks. The bill, to be introduced by Republican Reps. Tim Burchett (Tenn.),...",
+    "published_at": "2026-12-04T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "ca7914480181c2f15dc5",
+    "title": "Whip list: Which Democrats are not backing Jeffries for Speaker?",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) is a lock to win the Speakership in the next Congress, but that doesn’t mean all Democrats are on board. Eleven Democrats opposed Jeffries when the Caucus voted on Nov. 18 to nominate him for the promotion — and a 12th said he would have but was ill —...",
+    "published_at": "2026-12-04T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/house/6258235-hakeem-jeffries-speaker-vote-whip-list/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "81781e6a8da02ea534ca",
     "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
-    "summary": "Sen. Elizabeth Warren (D-Mass.) said on Thursday that Nvidia CEO Jensen Huang’s answers during the Senate Banking Committee hearing do not let him \"off the hook\" as she calls for further accountability. The Massachusetts Democrat, a ranking member of the Banking Committee, said earlier on Thursday that the Nvidia chief “demonstrably lied to Congress,” and...",
+    "summary": "Sen. Elizabeth Warren (D-Mass.) said Thursday that Nvidia CEO Jensen Huang’s answers during the Senate Banking Committee hearing do not let him \"off the hook\" as she calls for further accountability. The Massachusetts Democrat said earlier Thursday that the Nvidia chief “demonstrably lied to Congress,” and floated the idea of a criminal referral to the...",
     "published_at": "2026-12-04T03:56:38Z",
     "source_url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
     "source": "The Hill — Senate",
@@ -11,7 +101,7 @@
   {
     "id": "297bf70220eca9e73bd2",
     "title": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang",
-    "summary": "Rep. Marlin Stutzman (R-Ind.) said Thursday Attorney General Todd Blanche and the Department of Justice (DOJ) should consider pursuing charges against Nvidia CEO Jensen Huang if Democrats send a criminal referral following a week of fiery hearings on Capitol Hill. \"I think they should. I mean, I think that the hearings and the questioning that...",
+    "summary": "Rep. Marlin Stutzman (R-Ind.) on Thursday said Attorney General Todd Blanche and the Department of Justice (DOJ) should consider pursuing charges against Nvidia CEO Jensen Huang if Democrats send a criminal referral following a week of fiery hearings on Capitol Hill. \"I think they should. I mean, I think that the hearings and the questioning...",
     "published_at": "2026-12-04T02:04:41Z",
     "source_url": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/",
     "source": "The Hill — House",
@@ -880,41 +970,5 @@
     "source_url": "https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/",
     "source": "The Hill — House",
     "category": "國會動態"
-  },
-  {
-    "id": "9f7421d8a12c72ee8bbb",
-    "title": "Ricketts says Huang has 'no credibility,' Nvidia reinstatement 'doesn't absolve' him",
-    "summary": "Sen. Pete Ricketts (R-Neb.) said Sunday that Nvidia CEO Jensen Huang has “no credibility” and his return “doesn’t absolve” him or the company ahead of the tech leader’s hearing before the Senate Banking Committee. “Jensen Huang violated their code of conduct, and according to Wired and The Wall Street Journal, lied to their board,” Ricketts...",
-    "published_at": "2026-11-29T16:22:27Z",
-    "source_url": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "8c992a0a323c55ee959c",
-    "title": "Himes questions whether Trump's Nvidia holdings played a role in Huang's return",
-    "summary": "Rep. Jim Himes (D-Conn.) questioned whether President Trump’s financial interests factored into his push to reinstate Nvidia CEO Jensen Huang, who resigned after an extramarital affair with a suspected Chinese spy sparked national security concerns. In a Sunday interview on CNN’s “State of the Union,” the incoming House Intelligence Committee chair pointed to the president’s...",
-    "published_at": "2026-11-29T16:19:28Z",
-    "source_url": "https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "b4a5ce2d8e5d3a6e2cc3",
-    "title": "6 Trump Cabinet members facing intense scrutiny when Democrats take control",
-    "summary": "Democrats have signaled they plan to call Trump officials, including members of his Cabinet, up to testify on Capitol Hill next year as a part of the incoming congressional majority’s investigations into the administration. “Subpoenas,” Sen. Ron Wyden (D-Ore.) wrote on Election Day, as the blue wave swept across the country. “LAWYER UP,” wrote Rep....",
-    "published_at": "2026-11-29T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/administration/6243137-democrats-target-trump-cabinet-new-congress/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ce6290752a698b53fdf1",
-    "title": "GOP, Trump on course to clash over chip export controls",
-    "summary": "President Trump’s extraordinary alliance with Nvidia CEO Jensen Huang is setting the stage for a lame-duck clash between Republicans in the Capitol and the White House over China policy, executive trade authority, and the global battle for AI dominance. Huang was reinstated as Nvidia’s CEO last week after Trump intervened on his behalf. But the...",
-    "published_at": "2026-11-29T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
-    "source": "The Hill — House",
-    "category": "涉台／涉中"
   }
 ]
