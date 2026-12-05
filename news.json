@@ -1,5 +1,32 @@
 [
   {
+    "id": "3570655719537506a7d9",
+    "title": "House Ethics Committee drops probe into Texas Republican's spending",
+    "summary": "The House Ethics Committee has concluded its probe into Rep. Lance Gooden (R-Texas) over allegations of improper travel reimbursements and campaign spending and has “cleared” the congressman. The Office of Congressional Conduct (OCC), in June, shared a referral with the committee alleging that the Texas representative sought travel reimbursement for trips that “may not have...",
+    "published_at": "2026-12-05T14:06:38Z",
+    "source_url": "https://thehill.com/homenews/house/6261187-house-ethics-clears-lance-gooden/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "434e962bc9d4e50c6dd2",
+    "title": "Jensen Huang divides Silicon Valley from Congress",
+    "summary": "The divide between Silicon Valley and Congress was on full display this week, when Nvidia CEO Jensen Huang's Capitol Hill appearances drew opposite reactions among lawmakers and the tech community. While Huang's brutal grilling left lawmakers with more questions than answers, it only furthered his support from the Bay Area. It underscores a longstanding contrast...",
+    "published_at": "2026-12-05T11:00:00Z",
+    "source_url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "444ea72721b842f4232e",
+    "title": "3 ways Congress can avoid a holiday government shutdown",
+    "summary": "Congress is facing a deadline of 11:59 p.m. Friday to pass some form of a government funding measure to prevent agencies from running out of money. With both parties united in their desire to prevent a holiday-season shutdown, lawmakers are scrambling to make the most out of a bipartisan deal. The path forward will be...",
+    "published_at": "2026-12-05T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "2a7147131430dd751bcb",
     "title": "Cruz defends Huang, breaking with Senate colleagues",
     "summary": "Texas Sen. Ted Cruz (R) defended embattled Nvidia CEO Jensen Huang after the tech mogul testified before the Senate Banking Committee this week, calling him a “brilliant guy” and a “world changing entrepreneur.” “Everyone attacking Jensen Huang were saying they were China hawks,” the Texas senator said in a Friday episode of his podcast, “Verdict...",
@@ -906,33 +933,6 @@
     "published_at": "2026-11-30T17:07:41Z",
     "source_url": "https://rollcall.com/2026/11/30/supreme-court-ar-15-case-congress",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "b81c3d40a8277dc5abf6",
-    "title": "Comer: No problem with Huang return as long as he didn't share information that hurts US",
-    "summary": "Rep. James Comer (R-Ky.) said Sunday he doesn’t take issue with Nvidia CEO Jensen Huang’s reinstatement as long as he didn’t give the Chinese information or technology risking U.S. companies. “I would agree with it if he did not provide China with any information or any technology that would hurt American companies, put America at...",
-    "published_at": "2026-11-30T17:02:33Z",
-    "source_url": "https://thehill.com/policy/technology/6248911-comer-nvidia-reinstatement-china-concerns/",
-    "source": "The Hill — House",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "c569e27863b030567f9c",
-    "title": "Schumer, Van Hollen face critical hours before Senate vote",
-    "summary": "Senate Democrats will select their next leader Tuesday in a closed-door vote — as the race between Minority Leader Chuck Schumer (D-N.Y.) and Sen. Chris Van Hollen (D-Md.) heats up. Can Van Hollen pull off an upset? Or is this Schumer’s race to win? The Hill's editors will speak with Senate reporter Alexander Bolton, who...",
-    "published_at": "2026-11-30T14:27:00Z",
-    "source_url": "https://thehill.com/homenews/editors-call/6248175-senate-democrats-schumer-van-hollen-face-critical-hours-nvidia-huang-testimony-discussion/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "fd1b2f10e4192e2c185a",
-    "title": "GOP eyes Hail Mary on college sports bill in final days of lame duck",
-    "summary": "Republicans in the House are preparing to make a final push this week to pass a bill regulating the big business of college sports before the end of the year. The GOP leadership’s chances of doing so, however, look increasingly slim as the calendar turns to December. Lawmakers in both parties have voiced new...",
-    "published_at": "2026-11-30T14:00:00Z",
-    "source_url": "https://thehill.com/newsletters/keeping-score/6248060-gop-college-sports-bill-push-lame-duck-countdown/",
-    "source": "The Hill — House",
     "category": "國會動態"
   }
 ]
