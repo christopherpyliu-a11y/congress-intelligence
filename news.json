@@ -1,8 +1,26 @@
 [
   {
+    "id": "156195ced004ad916a65",
+    "title": "Capito predicts Schumer will 'go out big'",
+    "summary": "Sen. Shelley Moore Capito (R-W.Va.) said she thinks Senate Minority Leader Chuck Schumer (D-N.Y.) will “go out big” with his final years of Senate leadership before he retires. “He’s been a longtime leader. He’s worked hard, and it’s not an easy job,” Capito told NewsNation’s Chris Stirewalt on “The Hill Sunday,” discussing Schumer’s recent retirement...",
+    "published_at": "2026-12-07T00:10:44Z",
+    "source_url": "https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "8cf958a84563fb3cacdf",
+    "title": "Scott wants to 'turn New York red' after Schumer retirement",
+    "summary": "Sen. Tim Scott (R-S.C.), the chair of the Senate Republicans’ campaign arm, on Sunday said he wants the GOP to flip Senate Democratic Leader Chuck Schumer’s (N.Y.) seat in 2028 after the longtime senator announced his retirement plans. “I want to see New York turn red,” Scott said in an interview with Fox News’s “Sunday...",
+    "published_at": "2026-12-06T21:59:17Z",
+    "source_url": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "b7fae2eb51ff9b3dd7a6",
     "title": "Warner commends Schumer: 'I could no more want this job than a hole in the head'",
-    "summary": "Sen. Mark Warner (D-Va.) on Sunday commended Senate Minority Leader Chuck Schumer (D-N.Y.) over his work leading Democrats in the upper chamber after the Empire State senator announced his upcoming retirement. “I think it was the right decision. He's been a very good majority leader. You know, what better way to go out than with...",
+    "summary": "Sen. Mark Warner (D-Va.) on Sunday commended Senate Minority Leader Chuck Schumer (D-N.Y.) over his work leading Democrats in the upper chamber after the Empire State senator announced his upcoming retirement. “I think it was the right decision. He’s been a very good majority leader. You know, what better way to go out than with...",
     "published_at": "2026-12-06T21:03:40Z",
     "source_url": "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/",
     "source": "The Hill — Senate",
@@ -20,7 +38,7 @@
   {
     "id": "e0b622d24d94935dfc3c",
     "title": "5 New York Democrats that could run to succeed Schumer in 2028",
-    "summary": "Senate Democratic Leader Chuck Schumer announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the state for a potentially crowded Democratic primary in New York for his successor. Schumer, 76, said “it’s time to pass the torch” when announcing his...",
+    "summary": "Senate Democratic Leader Chuck Schumer (N.Y.) announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the stage for a potentially crowded Democratic primary in New York for his successor. Schumer, 76, said “it’s time to pass the torch” when announcing...",
     "published_at": "2026-12-06T19:42:07Z",
     "source_url": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
     "source": "The Hill — Senate",
@@ -113,7 +131,7 @@
     "summary": "Congress is facing a deadline of 11:59 p.m. Friday to pass some form of a government funding measure to prevent agencies from running out of money. With both parties united in their desire to prevent a holiday-season shutdown, lawmakers are scrambling to make the most out of a bipartisan deal. The path forward will be...",
     "published_at": "2026-12-05T11:00:00Z",
     "source_url": "https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -690,78 +708,6 @@
     "published_at": "2026-12-02T03:56:28Z",
     "source_url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
     "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "b64498f2b644f75abbac",
-    "title": "Jake Paul attacks boxing reform bill: 'Goes against everything that these fighters are working for'",
-    "summary": "Influencer and fighter Jake Paul on Tuesday pushed back against a bill altering the current boxing system that has passed both houses of Congress. “At surface and face value, this looks good, and there are parts of it that are good, except there's a very scary part, which is that once they all are in...",
-    "published_at": "2026-12-02T03:04:16Z",
-    "source_url": "https://thehill.com/policy/sports-gaming/6253053-jake-paul-opposes-boxing-bill/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "65d85d47a7e9160fdd78",
-    "title": "Jeffries eyes executive branch stock trading ban",
-    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.), likely the next Speaker of the House, is looking toward an executive branch stock trading ban. “In terms of the executive branch and the judiciary, yes, I believe, across the board, we need to ban members of Congress from trading stock, we need to ban it at the Supreme...",
-    "published_at": "2026-12-02T01:35:11Z",
-    "source_url": "https://thehill.com/homenews/house/6252976-jeffries-seeks-stock-trading-ban/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "9731e17ccbb2203dad45",
-    "title": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
-    "summary": "Senate Democrats elected Senate Minority Leader Chuck Schumer (D-N.Y.) as the majority leader for the 120th Congress. He fended off a challenge from progressive Sen. Chris Van Hollen (D-Md.) amid calls for change within the caucus after the party’s sweeping midterm victories. Schumer received 38 votes, while Van Hollen clinched 12. In the lower chamber,...",
-    "published_at": "2026-12-01T23:51:08Z",
-    "source_url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "9c6f3a35aac804cf4e62",
-    "title": "Nvidia’s Huang faces the music on Capitol Hill",
-    "summary": "Nvidia CEO Jensen Huang fielded more than nine hours of questions from key House lawmakers Tuesday, seeking to fend off the national security concerns that have engulfed the tech executive and his company the past month. It marks the culmination of a weeks-long saga, as Huang faces Congress for the first time since a series...",
-    "published_at": "2026-12-01T23:26:46Z",
-    "source_url": "https://thehill.com/policy/technology/6252497-nvidia-ceo-jensen-huang-house-briefing/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "8274b9bc92844994290d",
-    "title": "Warren keeps her vote on Schumer vs. Van Hollen secret",
-    "summary": "Sen. Elizabeth Warren (D-Mass.), a leading progressive voice in the Senate Democratic caucus, declined on Tuesday to say how she voted in the leadership contest between Sen. Chuck Schumer (D-N.Y.) and Sen. Chris Van Hollen (D-Md.). Warren is seen as ideologically aligned with Van Hollen, as they are both members of the Senate Democratic “Fight...",
-    "published_at": "2026-12-01T23:16:55Z",
-    "source_url": "https://thehill.com/homenews/senate/6252570-warren-schumer-van-hollen-vote/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "75d3797ca0d4ba75f252",
-    "title": "Lawmakers want more from Huang after daylong interview",
-    "summary": "Nvidia CEO to testify at Senate Banking Committee hearing on Thursday",
-    "published_at": "2026-12-01T23:04:55Z",
-    "source_url": "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "e7a0f78a3026295b1a85",
-    "title": "House passes Epstein legislation in overwhelming vote",
-    "summary": "The House on Tuesday passed legislation that would empower members of Congress, state attorneys general and victims of the convicted sex offender Jeffrey Epstein to sue the Department of Justice (DOJ) over its failure to disclose materials in compliance with the Epstein Files Transparency Act. The bill, dubbed the Epstein Files Transparency Act II and...",
-    "published_at": "2026-12-01T23:04:47Z",
-    "source_url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "4c82241e23e8507d2997",
-    "title": "House passes landmark permitting reform bill, sending it to Trump's desk",
-    "summary": "The House has passed landmark legislation that seeks to speed up the U.S.’s ability to build energy and infrastructure by curtailing environmental challenges to such projects, sending the legislation to President Trump’s desk. The lower chamber voted 249-176 to pass the legislation, called the Bipartisan American Affordability and Jobs Act (BAAJA), a major legislative victory..",
-    "published_at": "2026-12-01T22:57:42Z",
-    "source_url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   }
 ]
