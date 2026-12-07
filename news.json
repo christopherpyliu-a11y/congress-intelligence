@@ -1,5 +1,59 @@
 [
   {
+    "id": "0c1cdfdab9d628fc34c5",
+    "title": "Lawmakers agree to delay SNAP cuts for two years to advance stalled farm bill",
+    "summary": "Republican and Democratic negotiators have reached a deal to delay reforms to the Supplemental Nutrition Assistance Program (SNAP) for two years in hopes of advancing the long-stalled farm bill, which could now be a key part of a broader government funding deal. “For the first time since 2018, leaders on the Senate and House Agriculture...",
+    "published_at": "2026-12-07T15:01:19Z",
+    "source_url": "https://thehill.com/homenews/senate/6263164-bipartisan-snap-reform-delay-farm-bill/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "390e987a2f847ecaea2a",
+    "title": "Sen. Kennedy on 'SNL' skit: 'I want royalties'",
+    "summary": "Sen. John Kennedy (R-La.) joked Sunday that he wanted financial compensation from “Saturday Night Live” after the NBC comedy show spoofed his grilling of embattled Nvidia CEO Jensen Huang last week. In an interview with CNN’s “State of the Union,” host Jake Tapper noted that some of Kennedy’s line of questioning from Thursday’s Senate Banking...",
+    "published_at": "2026-12-07T14:35:50Z",
+    "source_url": "https://thehill.com/homenews/senate/6263109-john-kennedy-gop-snl-royalties/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "d6b92800ed9cbcd97126",
+    "title": "House, Senate struggle to prevent shutdown at week's end: Join the live discussion",
+    "summary": "The House and Senate are barreling toward a shutdown at the end of the week, as lawmakers run out of time to keep the lights on. Government funding will lapse Saturday at midnight unless a deal is reached on a new bill to fund the government before then. Lawmakers have discussed a big deal that...",
+    "published_at": "2026-12-07T14:20:25Z",
+    "source_url": "https://thehill.com/homenews/editors-call/6263019-house-senate-funding-deadline-live-discussion/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "eb729058a2da82120886",
+    "title": "Live updates: Senate returns with possible shutdown days away",
+    "summary": "Congress will work this week to keep the lights on before government funding expires on Friday. Amid the push, the Pentagon is working to salvage President Trump’s defense agenda, aiming for a $350 billion reconciliation request, and setting priorities in the annual defense policy bill that still must pass. But the Trump administration’s push for...",
+    "published_at": "2026-12-07T13:55:15Z",
+    "source_url": "https://thehill.com/homenews/administration/6262415-live-updates-trump-government-funding-nvidia/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "48fef8d3becf5acbf80f",
+    "title": "Senate Republican: ‘Something went badly wrong’ inside Lutnick’s Commerce Department with Nvidia",
+    "summary": "Senate Intelligence Committee Chairman Tom Cotton (R-Ark.) said “something went badly wrong” at the Commerce Department under Howard Lutnick’s leadership to allow Megaspeed, a Singapore-based company, to continue to buy advanced chips from Nvidia. Cotton added that it was clear more than a year ago that Megaspeed, who previously employed alleged Chinese spy Alice Huang,...",
+    "published_at": "2026-12-07T13:23:16Z",
+    "source_url": "https://thehill.com/homenews/senate/6262945-tom-cotton-howard-lutnick-nvidia-commerce-department-scandal/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "be52cde0aac9b8aa7a3c",
+    "title": "Democrats vow to break up Supreme Court’s ‘MAGA majority’",
+    "summary": "Senate Democrats, feeling emboldened by what they say is a political mandate for big changes in Washington, are turning their sights on the Supreme Court and vowing to break what they say is an unacceptable “MAGA majority” on the high court. Senate Democrats will control 56 Senate seats next year and plan to start laying...",
+    "published_at": "2026-12-07T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6260672-democrats-target-maga-majority/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "156195ced004ad916a65",
     "title": "Capito predicts Schumer will 'go out big'",
     "summary": "Sen. Shelley Moore Capito (R-W.Va.) said she thinks Senate Minority Leader Chuck Schumer (D-N.Y.) will “go out big” with his final years of Senate leadership before he retires. “He’s been a longtime leader. He’s worked hard, and it’s not an easy job,” Capito told NewsNation’s Chris Stirewalt on “The Hill Sunday,” discussing Schumer’s recent retirement...",
@@ -104,7 +158,7 @@
     "summary": "Nvidia CEO Jensen Huang was grilled by lawmakers on both sides of the aisle this week and is likely to face more tough questioning as he prepares to testify before the House Intelligence Committee on Thursday. Members of the Senate Banking Committee put aside their partisan differences and asked Huang a slew of questions about...",
     "published_at": "2026-12-05T23:08:37Z",
     "source_url": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -122,7 +176,7 @@
     "summary": "The divide between Silicon Valley and Congress was on full display this week, when Nvidia CEO Jensen Huang's Capitol Hill appearances drew opposite reactions among lawmakers and the tech community. While Huang's brutal grilling left lawmakers with more questions than answers, it only furthered his support from the Bay Area. It underscores a longstanding contrast...",
     "published_at": "2026-12-05T11:00:00Z",
     "source_url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -672,42 +726,6 @@
     "published_at": "2026-12-02T16:46:01Z",
     "source_url": "https://rollcall.com/2026/12/02/fcc-nominee-prospects-clouded-by-tillis-hold",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "65440b7ae934799c0a18",
-    "title": "GAO nominee in jeopardy as Ueland pulled from floor package",
-    "summary": "Path to confirmation unclear for Trump budget official and longtime Senate aide",
-    "published_at": "2026-12-02T12:01:04Z",
-    "source_url": "https://rollcall.com/2026/12/02/gao-nominee-in-jeopardy-as-ueland-pulled-from-floor-package",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "a7761f353534e37265ef",
-    "title": "These House members could run for Senate in 2028",
-    "summary": "Democrats are already looking to grow their majority after resounding November wins",
-    "published_at": "2026-12-02T05:00:00Z",
-    "source_url": "https://rollcall.com/2026/12/02/house-members-senate-candidates-2028-elections",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "67bde8ce177c6a6832a2",
-    "title": "Lutnick reverses decision to pull out of Senate hearing",
-    "summary": "Commerce Secretary Howard Lutnick will testify at a Senate Banking Committee hearing after all, reversing a prior decision to back out of testimony. A White House official told The Hill on Tuesday that the Commerce secretary would “agree to a rescheduled hearing,” adding that “any report that the White House issued guidance preventing Secretary Lutnick...",
-    "published_at": "2026-12-02T04:09:49Z",
-    "source_url": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "56abee45c936ae88306d",
-    "title": "House lawmakers leave marathon Huang briefing with more questions",
-    "summary": "After 12 hours of questioning Nvidia CEO Jensen Huang, key House members were left unsatisfied with the embattled executive’s answers about his relationship with a suspected Chinese spy and his company’s compliance with U.S. export controls. House Foreign Affairs Committee Chair Brian Mast (R-Fla.) and House Select Committee on the Chinese Communist Party John Moolenaar...",
-    "published_at": "2026-12-02T03:56:28Z",
-    "source_url": "https://thehill.com/policy/technology/6253087-nvidia-ceo-house-hearing-national-security/",
-    "source": "The Hill — House",
     "category": "國會動態"
   }
 ]
