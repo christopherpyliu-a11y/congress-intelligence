@@ -1,5 +1,77 @@
 [
   {
+    "id": "62abc6cd889a79eabf96",
+    "title": "NDAA includes trans athletes ban at defense schools",
+    "summary": "Congressional leaders released the text for a must-pass defense policy bill that included a ban on transgender athletes from participating in college sports at Defense Department schools. “Prohibition on male participation in female sports at [Department of Defense Education Activity] DODEA schools,” the provision, championed by Rep. Nancy Mace (R-S.C.), read in the 4,110-page ",
+    "published_at": "2026-12-09T16:15:19Z",
+    "source_url": "https://thehill.com/homenews/house/6268846-ndaa-transgender-sports-ban/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "d6793279403af289af66",
+    "title": "Watch live: Sanders, Wyden outline healthcare priorities for 120th Congress",
+    "summary": "Sens. Bernie Sanders (I-Vt.) and Ron Wyden (D-Ore.) will speak with reporters Wednesday morning to outline their legislative priorities for lowering healthcare costs. The two lawmakers, who are poised to chair the Senate Health, Education, Labor and Pensions Committee and Senate Finance Committee, have expressed interest in advancing Medicare for All. The press conference comes",
+    "published_at": "2026-12-09T15:59:14Z",
+    "source_url": "https://thehill.com/homenews/senate/6268601-watch-live-senate-democrats-sanders-wyden-affordable-healthcare-democrats-120th-congress/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "051f3058a696c710fad1",
+    "title": "Watch: House GOP leaders speak as shutdown fight comes to a head",
+    "summary": "Speaker Mike Johnson (R-La.) and other House GOP leaders will speak to reporters Wednesday morning as lawmakers race to avert a government shutdown at week's end. The House on Tuesday unveiled a bipartisan stopgap measure that would fund much of the government through March 19. Senate leaders, meanwhile, released their own continuing resolution later Tuesday...",
+    "published_at": "2026-12-09T13:52:58Z",
+    "source_url": "https://thehill.com/homenews/house/6268056-watch-live-house-republicans-government-shutdown-deadline/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "ab5be47f8b0eafdcf180",
+    "title": "Senate digs in against House plan to avert government shutdown",
+    "summary": "Senators are standing by their approach to fund the government with a catch-all megabill, ignoring an attempt by the House to jam them with a much narrower version. Both chambers are racing to pass their own versions of legislation to extend government spending levels into the spring by Friday’s deadline. The key issue is the...",
+    "published_at": "2026-12-09T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6267362-congress-races-friday-shutdown-deadline/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "3397e88897e203dc2e33",
+    "title": "Senate zeroes in on deal to prevent shutdown, limit Iran war",
+    "summary": "A deal to fund the government until March and pass a five-year farm bill along with the annual defense authorization bill is coming together in the Senate, though negotiators still need to finalize language to prohibit offensive military operations against Iran. Senate Democratic negotiators on Tuesday said they are “very close” to reaching final agreement...",
+    "published_at": "2026-12-09T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "d40c56742f4221ce148d",
+    "title": "Senate Republicans cry foul over Trump's use of TikTok settlement for DC projects",
+    "summary": "Several Senate Republicans are pushing back on the Trump administration’s planned use of $300 million from the Justice Department’s settlement with TikTok to fund President Trump’s projects around Washington. The money will be used for the planned triumphal arch, among other projects, the White House said. Trump told reporters that the money will not be...",
+    "published_at": "2026-12-09T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "af59259d66353390d7a2",
+    "title": "Senate unveils text of bill to avert shutdown",
+    "summary": "Senate leaders Tuesday night released the legislative text for a short-term funding measure, or continuing resolution, that also contains some healthcare provisions. Lawmakers are racing against the clock to pull a bipartisan deal together on funding extensions and some additional measures before a Friday deadline. But senators had discussed attaching other major legislation in",
+    "published_at": "2026-12-09T04:33:58Z",
+    "source_url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "f850a6e37274719a4d8b",
+    "title": "Pelosi bids farewell after historic run with warning about AI and tech ‘elite’:  ‘We must be clear-eyed'",
+    "summary": "Rep. Nancy Pelosi (D-Calif.) bid a formal farewell to Congress on Tuesday, capping a historic career on Capitol Hill with a warning about the dangers of artificial intelligence. Pelosi has represented San Francisco, the global epicenter of computer technology, for almost 40 years, throughout which she has largely championed the industry as a machine of...",
+    "published_at": "2026-12-09T02:58:15Z",
+    "source_url": "https://thehill.com/homenews/house/6267708-pelosi-farewell-speech-ai-warning/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "ce82e105f8f65b439c53",
     "title": "Provision to change Pentagon name to ‘Department of War’ missing in NDAA",
     "summary": "The provision to formally rename the Department of Defense (DOD) to \"Department of War\" is missing in the final version of the must-pass defense policy bill released late Tuesday. The National Defense Authorization Act (NDAA), which spans over 4,000 pages, does not include the language needed to change DOD’s name despite Republicans in both congressional...",
@@ -11,7 +83,7 @@
   {
     "id": "6f85ef10ec2215d1c987",
     "title": "House GOP releases $1.15 trillion defense policy bill",
-    "summary": "Congressional leadership late Tuesday evening unveiled the text for the final version of the must-pass defense policy bill, keeping in line with the Trump administration’s topline of $1.15 trillion. Named for the outgoing House Armed Services Committee Chair Mike Rogers (R-Ala.), the 4,110-page National Defense Authorization Act (NDAA) dictates policy that spans troop pay to...",
+    "summary": "Congressional leadership late Tuesday evening unveiled the text for the final version of the must-pass defense policy bill, keeping in line with the Trump administration’s top-line request of $1.15 trillion. Named for the outgoing House Armed Services Committee chair, Rep. Mike Rogers (R-Ala.), the 4,110-page National Defense Authorization Act (NDAA) dictates policy from troop ",
     "published_at": "2026-12-09T01:02:10Z",
     "source_url": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/",
     "source": "The Hill — House",
@@ -20,7 +92,7 @@
   {
     "id": "ff4bb95e9c4ce195cd26",
     "title": "Yonkers mayor eyes Senate run following Ocasio-Cortez announcement",
-    "summary": "The mayor of Yonkers, N.Y. is eyeing a run for the Senate following Rep. Alexandria Ocasio-Cortez (D-N.Y.) announcing her own bid for retiring Senate Minority Leader Chuck Schumer's (D-N.Y.) seat in the upper chamber. In a statement, a spokesperson for the city told The Hill that Yonkers Mayor Mike Spano had “not officially announced his...",
+    "summary": "The mayor of Yonkers, N.Y., is eyeing a run for the Senate following Rep. Alexandria Ocasio-Cortez (D-N.Y.) announcing her own 2028 bid for Senate Minority Leader Chuck Schumer's (D-N.Y.) seat in the upper chamber. In a statement, a spokesperson for the city told The Hill that Yonkers Mayor Mike Spano (D) had “not officially announced...",
     "published_at": "2026-12-09T00:36:55Z",
     "source_url": "https://thehill.com/homenews/campaign/6267558-ocasio-cortez-seeks-schumer-seat/",
     "source": "The Hill — Senate",
@@ -753,123 +825,6 @@
     "published_at": "2026-12-04T18:05:37Z",
     "source_url": "https://thehill.com/homenews/education/6259819-harvard-house-new-member-orientation-picket-line-boycott/",
     "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "b6fac5d507f2c77ddb47",
-    "title": "Incoming GOP rep threatens to 'harm' 2 Senate Republicans' reputations",
-    "summary": "Rep.-elect Anthony Constantino (R-N.Y.) took to social media Thursday to bash GOP Sens. Josh Hawley (Mo.) and John Kennedy (La.) for being critical of Nvidia CEO Jensen Huang, promising to “harm their reputations” if they do not apologize. “I am deeply upset with the few Republican[s] that sided with Democrats regarding @JensenHuang,” Constantino wrote on...",
-    "published_at": "2026-12-04T15:57:51Z",
-    "source_url": "https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "b58e84dca64b564e3159",
-    "title": "Chinese car prohibition bill picks up more key endorsements",
-    "summary": "Volvo joins Mercedes-Benz in backing legislation",
-    "published_at": "2026-12-04T15:55:21Z",
-    "source_url": "https://rollcall.com/2026/12/04/chinese-car-prohibition-bill-picks-up-more-key-endorsements",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "2466709ff0ab4fb33de4",
-    "title": "Senate Republican: Huang was 'compromised and naive'",
-    "summary": "Sen. Dave McCormick (R-Pa.) joined a chorus of lawmakers on both sides of the aisle panning Nvidia’s top executive, Jensen Huang, for his testimony at a Senate hearing Thursday. McCormick, who sits on the Senate Banking Committee, questioned the Nvidia CEO about his relationship with alleged Chinese spy Alice Huang during the three-hour-long hearing. The...",
-    "published_at": "2026-12-04T15:15:54Z",
-    "source_url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "bd22c923d70ad7f23685",
-    "title": "Huang should fire his lawyers, Mulvaney says",
-    "summary": "Former White House chief of staff Mick Mulvaney blasted Nvidia CEO Jensen Huang’s performance in front of the Senate hearing Thursday, suggesting a criminal investigation is likely to follow. “A week ago, if you had asked me if there's anything criminal here, I [would have] said there's no way, the Department of Justice is controlled...",
-    "published_at": "2026-12-04T14:57:26Z",
-    "source_url": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ec115f943ed95c279e2c",
-    "title": "Trump offers first comments on Epstein files bill since it passed House, Senate",
-    "summary": "President Trump offered his first comments on the Epstein Files Transparency Act since the legislation passed the House and Senate this week. “I just saw it today. It hasn’t come to my desk,” Trump told reporters Friday. The president did not say whether he planned to sign or block the legislation. \"It has nothing to...",
-    "published_at": "2026-12-04T14:54:46Z",
-    "source_url": "https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "3e8b0083010478d868e1",
-    "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
-    "summary": "President Trump defended Nvidia CEO Jensen Huang following a blistering Senate Banking Committee hearing but said it was “largely” up to the senators when asked whether Huang should continue to lead the company. \"I personally don't want to lose Babe Ruth. I want Babe Ruth on my team,\" Trump told reporters before departing the White...",
-    "published_at": "2026-12-04T14:35:25Z",
-    "source_url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "0c08149bc190fa1a7c15",
-    "title": "Trump: Lutnick subpoena 'somewhat insulting'",
-    "summary": "President Trump said Friday that it’s “somewhat insulting” that Senate Republicans moved to subpoena Commerce Secretary Howard Lutnick amid scrutiny of Nvidia. \"I don't know why they had to issue a subpoena. I think it's somewhat insulting, but let them issue the subpoena,” Trump told reporters before departing the White House. \"I spoke with him....",
-    "published_at": "2026-12-04T14:30:14Z",
-    "source_url": "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "4b82c8dd80acb58f2c10",
-    "title": "College sports bill enters red zone with House vote scheduled next week",
-    "summary": "GOP leaders to put Senate version on the floor, with fate uncertain",
-    "published_at": "2026-12-04T12:43:06Z",
-    "source_url": "https://rollcall.com/2026/12/04/college-sports-bill-enters-red-zone-with-house-vote-scheduled-next-week",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "ce3c61e0cbae30c59252",
-    "title": "Small businesses urge Congress to tackle high costs: Goldman Sachs",
-    "summary": "Small businesses are urging Congress to take steps to lower prices, a new report from Goldman Sachs shows, as Democrats are set to take control of both chambers in January. Nearly 85 percent of 1,414 small business owners said it is “very important” for lawmakers in the 120th Congress to address the rising cost of...",
-    "published_at": "2026-12-04T12:00:00Z",
-    "source_url": "https://thehill.com/business/6258456-goldman-sachs-report-rising-costs-congress/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "0db977821c248620e757",
-    "title": "Huang meeting kicks up storm between House Intel leaders",
-    "summary": "Rep. Jim Himes’s (D-Conn.) decision to meet with Nvidia CEO Jensen Huang spurred a rare public dust-up with his leadership counterpart on the House Intelligence Committee. Intelligence Committee Chair Rick Crawford (R-Ark.) initially blasted Himes for meeting with Huang in an unsecured setting before ultimately sending a public demand for Huang to testify before the...",
-    "published_at": "2026-12-04T11:00:00Z",
-    "source_url": "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "40e642f6b8bf4287d7d7",
-    "title": "Why some Democrats are balking at Republicans’ stock trading ban",
-    "summary": "Democrats are split over the GOP's latest push to ban stock trading in all three branches of government, with some backing the proposal as a step forward and others arguing it leaves a glaring loophole by letting lawmakers and officials keep their existing stocks. The bill, to be introduced by Republican Reps. Tim Burchett (Tenn.),...",
-    "published_at": "2026-12-04T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "ca7914480181c2f15dc5",
-    "title": "Whip list: Which Democrats are not backing Jeffries for Speaker?",
-    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) is a lock to win the Speakership in the next Congress, but that doesn’t mean all Democrats are on board. Eleven Democrats opposed Jeffries when the Caucus voted on Nov. 18 to nominate him for the promotion — and a 12th said he would have but was ill —...",
-    "published_at": "2026-12-04T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6258235-hakeem-jeffries-speaker-vote-whip-list/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "81781e6a8da02ea534ca",
-    "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
-    "summary": "Sen. Elizabeth Warren (D-Mass.) said Thursday that Nvidia CEO Jensen Huang’s answers during the Senate Banking Committee hearing do not let him \"off the hook\" as she calls for further accountability. The Massachusetts Democrat said earlier Thursday that the Nvidia chief “demonstrably lied to Congress,” and floated the idea of a criminal referral to the...",
-    "published_at": "2026-12-04T03:56:38Z",
-    "source_url": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   }
 ]
