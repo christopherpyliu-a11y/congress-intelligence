@@ -1,8 +1,215 @@
 [
   {
+    "id": "9b20ffb2cf90fdcd4df5",
+    "title": "Waters says congressional career 'will be over when I die'",
+    "summary": "Rep. Maxine Waters (D-Calif.), who was elected earlier this week to chair the House Financial Services Committee for the 120th Congress, said she does not plan to ever take leave from Congress. “My career will be over when I die,” Waters, who's served in the House for just over 35 years, told reporters when asked...",
+    "published_at": "2026-12-12T04:02:40Z",
+    "source_url": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "d58cc4516ecfd73982d6",
+    "title": "Live updates: Senate passes bill to avoid government shutdown",
+    "summary": "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline. The Senate’s action sends the funding measure, which passed the House on Wednesday,...",
+    "published_at": "2026-12-12T02:04:57Z",
+    "source_url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "a4a435d63b242a39a367",
+    "title": "Senate passes bill to avoid government shutdown hours before deadline",
+    "summary": "The Senate on Friday night approved a stripped-down bill to fund the government until March 19, taking a critical step to avoid a government shutdown only hours before funding was due to lapse at midnight. The Senate’s action sends the stopgap funding measure, which passed the House on Wednesday, to President Trump’s desk. Trump is...",
+    "published_at": "2026-12-12T01:58:02Z",
+    "source_url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "4b7927554db56a5e5f77",
+    "title": "Incoming House committee chair says Democrats will take on Trump's ballroom on day 1",
+    "summary": "Rep. Jared Huffman (D-Calif.), who will become the chair of the House Natural Resources Committee next year, said Friday that Democrats will take on President Trump’s White House ballroom on “day one\" of their new congressional majorities. “I can give you an example of something that just has to be a day one effort, and that...",
+    "published_at": "2026-12-11T23:47:12Z",
+    "source_url": "https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "25d15d016befa61ff390",
+    "title": "Lawmakers scramble for tenuous healthcare package",
+    "summary": "Presented by Healthcare Distribution Alliance {beacon} Healthcare Healthcare The Big Story Lawmakers scramble for tenuous healthcare package Congress is racing to bring forward a standalone bipartisan health package next week before lawmakers leave town for the rest of the year. © Greg Nash The House and Senate unveiled identical legislative texts Thursday evening following...",
+    "published_at": "2026-12-11T23:31:09Z",
+    "source_url": "https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "210900d404aeaf804d94",
+    "title": "Kelly compares Hegseth to '12-year-old playing Army' after ruling",
+    "summary": "Hours after a federal appeals court ruled in his favor, Sen. Mark Kelly (D-Ariz.) lauded the decision as a victory for the Constitution while using choice words for Defense Secretary Pete Hegseth, who for the past year has sought to penalize the lawmaker over his criticism of the Trump administration. Speaking to reporters outside the...",
+    "published_at": "2026-12-11T22:38:28Z",
+    "source_url": "https://thehill.com/policy/defense/6276090-mark-kelly-pete-hegseth-first-amendment-case/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "a0ac2194b7417373fc43",
+    "title": "Sharp words on Senate floor as Chinese car ban is again blocked",
+    "summary": "‘I have the floor,’ says Moreno; ‘No he doesn’t,’ Paul responds",
+    "published_at": "2026-12-11T21:24:53Z",
+    "source_url": "https://rollcall.com/2026/12/11/sharp-words-on-senate-floor-as-chinese-car-ban-is-again-blocked",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "ae933d0e7b9c228083ba",
+    "title": "Funding extension clears Senate, avoiding risk of shutdown",
+    "summary": "Iran war funding restrictions, Pentagon cash infusion and hemp provision not included",
+    "published_at": "2026-12-11T21:08:19Z",
+    "source_url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "fdc68147a3cf86cdc7a5",
+    "title": "Trump opposes shutting down government over daylight saving bill",
+    "summary": "President Trump once again made his push for the permanent daylight saving time legislation to pass Congress but said Friday it should not be at the expense of government funding. “As much as I would like to see this Bill follow its overwhelming Congressional approval, we don’t want to do anything to stop the Senate...",
+    "published_at": "2026-12-11T21:06:48Z",
+    "source_url": "https://thehill.com/homenews/administration/6275807-trump-pushes-permanent-daylight-saving/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "9f694b077b123e8366fc",
+    "title": "Rick Scott insistence on daylight saving time vote delays Senate action on government shutdown",
+    "summary": "Senate leadership is working through a series of obstacles to a quick vote on the House-passed stopgap funding bill that if unresolved could result in a short-term government shutdown. \"Well, it's a combination of things,\" Senate Majority Leader John Thune (R-S.D.) told reporters Friday. \"We're trying to work through them.\" While Thune didn't detail all...",
+    "published_at": "2026-12-11T20:32:02Z",
+    "source_url": "https://thehill.com/homenews/senate/6275693-senate-government-shutdown-rick-scott-daylight-saving-time/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "8e89217a2628ff656d30",
+    "title": "Who are the 43 House Republicans who voted against the farm bill?",
+    "summary": "The House overwhelmingly passed a farm bill Friday in a bipartisan fashion, giving wins to both parties on issues like food assistance and E15 fuel before the end of the year. In the 376-43 vote, all Democrats voted yes and 43 Republicans voted no, many of them members of the party’s right-wing House Freedom Caucus...",
+    "published_at": "2026-12-11T19:58:58Z",
+    "source_url": "https://thehill.com/homenews/house/6275569-gop-farm-bill-house/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "54332f04b723832517fe",
+    "title": "Senate’s end-of-year scramble reflects rare House advantage in funding fight",
+    "summary": "Thune's plans for final flourish faced setbacks",
+    "published_at": "2026-12-11T19:06:13Z",
+    "source_url": "https://rollcall.com/2026/12/11/senates-end-of-year-scramble-reflects-rare-house-advantage-in-funding-fight",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "5e8883e54264cedab0ed",
+    "title": "Jeffries says defense bill is dead this year without tough Iran limits",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Friday that any Defense authorization bill must include tough new restrictions on the use of force against Iran, or it’s going nowhere in the lame-duck session. “The reason why the National Defense Authorization Act is not moving forward at this moment is because we’ve refused to provide an...",
+    "published_at": "2026-12-11T17:49:32Z",
+    "source_url": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "f60d98da0ab1e151385a",
+    "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill",
+    "summary": "House Democratic Leader Hakeem Jeffries (N.Y.) on Friday blasted Wake Forest University head football coach Jake Dickert for taking the same job at the University of Michigan, weeks before his team will play in the College Football Playoff (CFP). “The Wake Forest coach decides he’s going to the University of Michigan, to be the third...",
+    "published_at": "2026-12-11T17:44:08Z",
+    "source_url": "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "ee3aa40067e31ea6c4f4",
+    "title": "Senate takes first step to avoid shutdown, moves forward on House spending bill",
+    "summary": "The Senate on Friday cleared the first procedural hurdle for the House-passed continuing resolution, or CR, a bill extending funds for government agencies at current levels into the spring. That vote, an overwhelming 85-14, comes only hours before the government will shut down without action from Congress. Senate Majority Leader John Thune (R-S.D.) indicated earlier...",
+    "published_at": "2026-12-11T17:33:01Z",
+    "source_url": "https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-continuing-resolution-procedural-vote/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "acb013a40b89615be93d",
+    "title": "House Democrat: Nvidia hearing reveals 'massive counterintelligence failure'",
+    "summary": "Rep. Ami Bera (D-Calif.) blasted Nvidia CEO Jensen Huang’s performance at a closed-door House Intelligence Committee briefing Thursday, saying the hearing again showed bipartisan outrage over what he described as a \"massive counterintelligence failure.\" In an interview with NewsNation’s Chris Cuomo on Thursday, Bera, who serves on the Intelligence Committee, said he agreed with",
+    "published_at": "2026-12-11T17:15:39Z",
+    "source_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "ca7f92a701eda174950b",
+    "title": "Hayes to head House Education Committee",
+    "summary": "Rep. Jahana Hayes (D-Conn.) is set to be the leader of the House Education and the Workforce Committee next Congress, beating two other challengers. Hayes defeated Rep. Bobby Scott (D-Va.), the current ranking member of the committee, and Rep. Suzanne Bonamici (D-Ore.) in the contest, bucking a trend of seniority in these positions. She won the 149-111 vote...",
+    "published_at": "2026-12-11T17:06:26Z",
+    "source_url": "https://thehill.com/homenews/education/6275022-jahana-hayes-120th-congress-house-education-committee-chair/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "6b9a159024388bece814",
+    "title": "Countdown to the new Congress includes some big dreams",
+    "summary": "From ethics tweaks to visual aids, outside groups have some asks",
+    "published_at": "2026-12-11T17:00:16Z",
+    "source_url": "https://rollcall.com/2026/12/11/countdown-to-new-congress-includes-big-dreams",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "4a5dd8ae7d8b112b12b8",
+    "title": "GOP senator blocks Democratic move to restrict funds for Iran war",
+    "summary": "Republicans, led by Sen. John Barrasso (R-Wyo.), on Friday blocked a move from Democratic Sen. Tammy Duckworth (Ill.) to force a vote on her amendment restricting congressional funds from going to offensive military operations in Iran. Duckworth had been leading an effort to have her amendment attached to the short-term government funding extension that the...",
+    "published_at": "2026-12-11T16:39:53Z",
+    "source_url": "https://thehill.com/homenews/senate/6275003-duckworth-fails-iran-funding-vote/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "6567057b76a83e9ddc37",
+    "title": "House passes bipartisan farm bill, sends it to Senate",
+    "summary": "The House on Friday passed its farm bill, bipartisan legislation reauthorizing funding for nutrition and agricultural programs for the next five years. The bill passed by an overwhelming vote of 376-43. All 207 House Democrats, along with 168 Republicans and independent Rep. Kevin Kiley (Calif.), backed the bill, while 43 Republicans voted against it. The...",
+    "published_at": "2026-12-11T16:23:15Z",
+    "source_url": "https://thehill.com/homenews/house/6274915-house-passes-bipartisan-farm-bill/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "9208701c27ed49271840",
+    "title": "Merkley proposes expanding tax revenue for Social Security",
+    "summary": "Sen. Jeff Merkley (D-Ore.) on Friday introduced legislation to boost funding for Social Security, as the program will face a shortfall in six years. Merkley’s Social Security Secured and Improved Act proposes applying Social Security taxes to “all wage and self-employment income,” according to details from the Oregon senator’s office. That would bypass the $184,500...",
+    "published_at": "2026-12-11T15:47:38Z",
+    "source_url": "https://thehill.com/homenews/senate/6274670-merkley-introduces-social-security-bill/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "d552d67246837c3d3261",
+    "title": "Democrats rip USDA school meals plan for SNAP cuts",
+    "summary": "House Democrats chastised the U.S. Department of Agriculture's (USDA) proposed rule that would kick an estimated 6.3 million Americans off the Supplemental Nutrition Assistance Program (SNAP), affecting free school meals for nearly 2 million students. Their letter to the USDA, led by House Committee on Education and Workforce ranking member Bobby Scott (Va.) and signed by all D",
+    "published_at": "2026-12-11T15:25:31Z",
+    "source_url": "https://thehill.com/homenews/education/6274461-usda-school-meals-plan-snap-cuts/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "389d2a0e8aaff40e1f7d",
+    "title": "Watch: Jeffries weighs in as shutdown deadline looms",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) will speak with reporters Friday as the government funding deadline looms. The House approved what has been dubbed a \"skinny\" continuing resolution earlier this week, which would fund the government through March 19. The Senate is expected to take up the bill later Friday after failing to advance its...",
+    "published_at": "2026-12-11T15:07:23Z",
+    "source_url": "https://thehill.com/homenews/house/6274321-jeffries-speaks-funding-deadline/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "79479d7e46bcc1ca7aa1",
     "title": "Most want Trump to compromise with Democrats in new Congress: Survey",
-    "summary": "A majority of Americans want President Trump to work with Democrats when the party takes control of Congress next month, according to a new poll. The Washington Post/Ipsos survey found Trump’s approval rating unchanged from October but tied for his worst ever rating in the poll's history — with 66 percent disapproving of his job...",
+    "summary": "A majority of Americans want President Trump to work with Democrats when the party takes control of Congress next month, according to a new poll. The Washington Post/Ipsos survey found Trump’s approval rating unchanged from October but tied for his worst-ever rating in the poll's history — with 66 percent of respondents disapproving of his...",
     "published_at": "2026-12-11T14:49:37Z",
     "source_url": "https://thehill.com/homenews/administration/6274099-donald-trump-democrats-house-senate-majority-compromise-120-congress-survey/",
     "source": "The Hill — Senate",
@@ -10,29 +217,38 @@
   },
   {
     "id": "abc64c9638a2b9c46204",
-    "title": "Nearly half of voters want next Congress to prioritize stock-trading ban: Survey",
-    "summary": "Nearly half of registered voters in the U.S. want congressional lawmakers to prioritize banning themselves from trading stocks, based on a new survey. Forty-eight percent of respondents to the CNBC poll said the incoming Democratic Congress should make banning stock trades by public officials a top priority. More respondents viewed the issue as a top...",
+    "title": "Nearly half of voters want next Congress to prioritize stock trading ban: Survey",
+    "summary": "Nearly half of registered voters in the U.S. want congressional lawmakers to prioritize banning themselves from trading stocks, according to a new survey. Forty-eight percent of respondents to the CNBC poll said the incoming Democratic Congress should make banning stock trades by public officials a top priority. More respondents viewed the issue as a top...",
     "published_at": "2026-12-11T14:39:18Z",
     "source_url": "https://thehill.com/homenews/house/6274206-voters-demand-stock-trading-ban/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   },
   {
-    "id": "d58cc4516ecfd73982d6",
-    "title": "Live updates: Senate meets for CR vote to avoid looming shutdown",
-    "summary": "The Senate will meet Friday to vote on a House-passed funding bill that would halt the possibility of a government shutdown, at least for now. Senators have been negotiating on a bipartisan continuing resolution (CR) to avert a funding lapse, but Senate Democrats blocked the \"shell bill\" for that sweeping legislation on Wednesday, citing no...",
-    "published_at": "2026-12-11T13:51:47Z",
-    "source_url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
-    "source": "The Hill — Senate",
+    "id": "37a7a5e7d1b145bd2c15",
+    "title": "Veterans’ Affairs leaders in Senate reach deal on benefits bill",
+    "summary": "Cuts opposed by veterans’ groups eliminated from compromise measure",
+    "published_at": "2026-12-11T13:36:26Z",
+    "source_url": "https://rollcall.com/2026/12/11/veterans-affairs-leaders-in-senate-reach-deal-on-benefits-bill",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
     "id": "277ff3d719d34d98e73e",
-    "title": "Who will progressives choose for 2028 with Ocasio-Cortez out? Join the live discussion",
-    "summary": "With Rep. Alexandria Ocasio-Cortez (D-N.Y.) sidestepping the presidential race to pursue a Senate bid in New York, the progressive search for a new standard-bearer in 2028 is underway. Who could take her place, and would that candidate have a real path to victory? Plus, can Vice President Vance win the 2028 Republican nomination if the...",
+    "title": "Who will progressives choose for 2028 with Ocasio-Cortez out?",
+    "summary": "With Rep. Alexandria Ocasio-Cortez (D-N.Y.) sidestepping the presidential race to pursue a Senate bid in New York, the progressive search for a new standard-bearer in 2028 is underway. Who could take her place, and would that candidate have a real path to victory? Join The Hill’s senior vice president of editorial content, Bill Sammon, and political...",
     "published_at": "2026-12-11T13:18:02Z",
     "source_url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6274011-progressives-2028-ocasio-cortez-senate-bid-live-discussion/",
     "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "a55c2dd4a250c4d07796",
+    "title": "Overwhelming bipartisan support powers farm bill through House",
+    "summary": "Senate action expected next week with support from both sides of the aisle",
+    "published_at": "2026-12-11T12:08:47Z",
+    "source_url": "https://rollcall.com/2026/12/11/overwhelming-bipartisan-support-powers-farm-bill-through-house",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -1247,87 +1463,6 @@
     "summary": "Senate Democrats, feeling emboldened by what they say is a political mandate for big changes in Washington, are turning their sights on the Supreme Court and vowing to break what they say is an unacceptable “MAGA majority” on the high court. Senate Democrats will control 56 Senate seats next year and plan to start laying...",
     "published_at": "2026-12-07T11:00:00Z",
     "source_url": "https://thehill.com/homenews/senate/6260672-democrats-target-maga-majority/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "156195ced004ad916a65",
-    "title": "Capito predicts Schumer will 'go out big'",
-    "summary": "Sen. Shelley Moore Capito (R-W.Va.) said she thinks Senate Minority Leader Chuck Schumer (D-N.Y.) will “go out big” with his final years of Senate leadership before he retires. “He’s been a longtime leader. He’s worked hard, and it’s not an easy job,” Capito told NewsNation’s Chris Stirewalt on “The Hill Sunday,” discussing Schumer’s recent retirement...",
-    "published_at": "2026-12-07T00:10:44Z",
-    "source_url": "https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "8cf958a84563fb3cacdf",
-    "title": "Scott wants to 'turn New York red' after Schumer retirement",
-    "summary": "Sen. Tim Scott (R-S.C.), the chair of the Senate Republicans’ campaign arm, on Sunday said he wants the GOP to flip Senate Democratic Leader Chuck Schumer’s (N.Y.) seat in 2028 after the longtime senator announced his retirement plans. “I want to see New York turn red,” Scott said in an interview with Fox News’s “Sunday...",
-    "published_at": "2026-12-06T21:59:17Z",
-    "source_url": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "b7fae2eb51ff9b3dd7a6",
-    "title": "Warner commends Schumer: 'I could no more want this job than a hole in the head'",
-    "summary": "Sen. Mark Warner (D-Va.) on Sunday commended Senate Minority Leader Chuck Schumer (D-N.Y.) over his work leading Democrats in the upper chamber after the Empire State senator announced his upcoming retirement. “I think it was the right decision. He’s been a very good majority leader. You know, what better way to go out than with...",
-    "published_at": "2026-12-06T21:03:40Z",
-    "source_url": "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "48f8fcfbc354a7377963",
-    "title": "Democrats reflect on Schumer's leadership",
-    "summary": "Democrats are reflecting on Senate Minority Leader Chuck Schumer’s (D-N.Y.) leadership in the wake of his announcement that he will retire at the end of his current term. “For nearly fifty years, Chuck Schumer has been a tireless force in Washington, but he’s never lost sight of the people who sent him there. And today,...",
-    "published_at": "2026-12-06T20:00:44Z",
-    "source_url": "https://thehill.com/homenews/senate/6262228-obama-aoc-mamdani-react-schumer/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "e0b622d24d94935dfc3c",
-    "title": "5 New York Democrats that could run to succeed Schumer in 2028",
-    "summary": "Senate Democratic Leader Chuck Schumer (N.Y.) announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the stage for a potentially crowded Democratic primary in New York for his successor. Schumer, 76, said “it’s time to pass the torch” when announcing...",
-    "published_at": "2026-12-06T19:42:07Z",
-    "source_url": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "427edf029a7102e38803",
-    "title": "Schumer says leadership challenge did not influence retirement decision",
-    "summary": "Senate Democratic Leader Chuck Schumer (D-N.Y.) dismissed suggestions that the recent challenge to his leadership influenced his decision not to seek reelection in 2028, saying he was leaving office on his own terms. Schumer, who won a bruising race against Sen. Chris Van Hollen (D-Md.) to be reelected Democratic leader in a 38-12 vote last...",
-    "published_at": "2026-12-06T17:32:15Z",
-    "source_url": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "e0f02cee4afa1386f2da",
-    "title": "Van Hollen: Schumer's retirement is 'right decision'",
-    "summary": "Sen. Chris Van Hollen (D-Md.), who just lost his bid for Senate majority leader, said his opponent Sen. Chuck Schumer’s (D-N.Y.) retirement announcement was the “right decision.” “Well, I'm not surprised. I want to commend Sen. Schumer on his decision. I think it's the right decision for the caucus,” Van Hollen said Sunday during an...",
-    "published_at": "2026-12-06T17:20:41Z",
-    "source_url": "https://thehill.com/homenews/senate/6262083-van-hollen-praises-schumer-retirement/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "4f800db61837008db78b",
-    "title": "Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio",
-    "summary": "Sen. John Kennedy (R-La.), a member of the Senate Banking Committee, accused the Commerce Department of “leaking like a sieve” regarding its handling of Nvidia’s AI chips and floated handing control of exports to Treasury Secretary Scott Bessent or Secretary of State Marco Rubio. “I think Mr. [Jensen] Huang is a brilliant man. I think...",
-    "published_at": "2026-12-06T15:35:56Z",
-    "source_url": "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "9c6e981914e5aa24d140",
-    "title": "El-Sayed ‘looking forward’ to helping Schumer go ‘out with a bang’",
-    "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) said he was “looking forward” to helping Sen. Chuck Schumer (D-N.Y.) go “out with a bang” following the incoming Senate majority leader's announcement that he is not running for reelection in 2028. “You got to congratulate leader Schumer for a career well done. You think about the hope, the aspiration of...",
-    "published_at": "2026-12-06T15:04:36Z",
-    "source_url": "https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   }
