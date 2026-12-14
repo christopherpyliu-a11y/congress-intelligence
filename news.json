@@ -1,8 +1,134 @@
 [
   {
+    "id": "f79a363c6daca50ebe80",
+    "title": "Johnson, outgoing budget chair, regrets GOP failed to cut deficits",
+    "summary": "GOP Sen. Ron Johnson (Wis.) on Monday expressed “regret” over the One Big Beautiful Bill Act and argued Republicans did not do enough to rein in federal spending during President Trump's first two years back in office. “We needed to return to reasonable pre-pandemic spending,” Johnson told reporters on Capitol Hill. “Unfortunately, we didn’t have...",
+    "published_at": "2026-12-14T22:23:56Z",
+    "source_url": "https://thehill.com/homenews/senate/6279964-ron-johnson-one-big-beautiful-bill/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "bece164b6642fcaf614c",
+    "title": "House Rules tees up second try on FISA 702",
+    "summary": "The House Rules Committee on Monday made changes to a measure renewing the nation’s warrantless spy powers, seeking to appease the right wing of the GOP by shortening authorization for Section 702 of the Foreign Intelligence Surveillance Act from three years to two. Section 702 allows the government to spy on foreigners located abroad but...",
+    "published_at": "2026-12-14T22:21:06Z",
+    "source_url": "https://thehill.com/national-security/6280068-house-rules-shortens-section-702/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "dc6b3aa65bd3fc2cb39f",
+    "title": "House to consider new votes on amended college sports bill that would cap coach buyouts",
+    "summary": "The House Rules Committee on Monday agreed to a hold a procedural vote this week on an amended version of the Protect College Sports Act (PCSA), a controversial bill seeking to regulate the business of college sports, which failed to secure a full floor vote in the chamber last week. The committee voted 8-4 to...",
+    "published_at": "2026-12-14T21:58:37Z",
+    "source_url": "https://thehill.com/policy/sports-gaming/6279934-house-rules-amended-pcsa-vote/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "45e3765b5b3603e27c60",
+    "title": "Oversight Democrats demand full investigation into Epstein network after new report",
+    "summary": "Democrats on the House Oversight and Government Reform Committee are pressing for a full investigation into convicted sex offender Jeffrey Epstein’s network. “Epstein’s network must be fully investigated. The DOJ has failed to protect Epstein’s survivors for decades, and the White House cover-up continues,” the House Oversight Democrats’ account posted Sunday afternoon on the s",
+    "published_at": "2026-12-14T21:15:41Z",
+    "source_url": "https://thehill.com/homenews/house/6279782-house-oversight-epstein-network-probe/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "c4aeaa21540e2fbaae56",
+    "title": "GOP senator introduces bill to ban AI chip exports, investments in Chinese AI",
+    "summary": "Sen. Josh Hawley (R-Mo.) is introducing legislation Monday blocking China’s access to U.S. AI technology as bipartisan concerns mount over allegations of advanced computer chip smuggling into China. It comes amid an extramarital affair scandal involving Nvidia CEO Jensen Huang and Alice Huang, a former executive at the Singapore-based company Megaspeed accused of being a...",
+    "published_at": "2026-12-14T20:03:56Z",
+    "source_url": "https://thehill.com/policy/technology/6279644-hawley-introduces-no-ai-chips-to-china-act/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "ba3c4ac6daf9ee749178",
+    "title": "Watch: Jeffries speaks as lawmakers face year-end NDAA crunch",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) will speak with reporters Monday afternoon as lawmakers face a year-end standoff over the annual Defense policy bill and other priorities. Jeffries has warned that Democrats will not support the National Defense Authorization Act (NDAA) without new restrictions on President Trump's military operations against Iran, calling the conf",
+    "published_at": "2026-12-14T20:00:00Z",
+    "source_url": "https://thehill.com/homenews/house/6279451-watch-live-hakeem-jeffries-democrats-year-end-priorities-iran-war-ndaa-fisa-college-sports-presser/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "092931becb7d250f8b31",
+    "title": "Blumenthal follows up with Trump ballroom donors",
+    "summary": "Sen. Richard Blumenthal (D-Conn.) on Monday followed up with CEOs of companies that donated to President Trump’s White House ballroom project. In letters to 26 corporate leaders, Blumenthal wrote the Senate Permanent Subcommittee on Investigations “has additional questions about the timing, circumstances, and purpose” of the donations. “The American people are entitled to know ",
+    "published_at": "2026-12-14T19:45:08Z",
+    "source_url": "https://thehill.com/homenews/senate/6279590-blumenthal-probes-trump-ballroom-donations/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "b807fa5bb851279a15c2",
+    "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+    "summary": "Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.) introduced a bill Monday that would strengthen the Commerce Department's oversight of new AI models, including by giving the agency the power to temporarily halt the testing or rollout of certain models. The measure, called the Frontier Model Visibility Act, would require large frontier AI developers to...",
+    "published_at": "2026-12-14T18:45:53Z",
+    "source_url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "3ae62d68ea0d75d86bb2",
+    "title": "Duckworth: I don't take Rubio seriously at all",
+    "summary": "Sen. Tammy Duckworth (D-Ill.) brushed off Secretary of State Marco Rubio’s opposition to congressional restrictions on President Trump's conflict with Iran, as lawmakers race to pass the annual Defense policy bill. “I don’t take him seriously at all because he often says one thing and then he does something completely different,” Duckworth said in an...",
+    "published_at": "2026-12-14T17:08:58Z",
+    "source_url": "https://thehill.com/homenews/senate/6279039-tammy-duckworth-marco-rubio-iran-war-restrictions/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "200a89d47a480c60c6ca",
+    "title": "Bill to allow supersonic flights heads to Trump’s desk",
+    "summary": "FAA imposed 1973 ban over noise, environment concerns; says quieter flights now possible",
+    "published_at": "2026-12-14T16:09:02Z",
+    "source_url": "https://rollcall.com/2026/12/14/bill-to-allow-supersonic-flights-heads-to-trumps-desk",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "3879f695e99ac53d82fd",
+    "title": "119th Congress faces down final week",
+    "summary": "The House and Senate have just one week left on the legislative calendar — and a lot of unfinished business. Join The Hill's editors and congressional team for an inside look at the GOP's final push to salvage President Trump's agenda before Democrats take control, from the farm bill to defense spending to college sports...",
+    "published_at": "2026-12-14T14:50:39Z",
+    "source_url": "https://thehill.com/homenews/editors-call/6278395-119th-congress-final-week-live-discussion/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "86fa9f2a1985a4bde7f6",
+    "title": "GOP senator: Rubio, Bessent may be asked for Nvidia testimony",
+    "summary": "Sen. John Kennedy (R-La.), a member of the Senate Banking Committee, says that Secretary of Treasury Scott Bessent and Secretary of State Marco Rubio may be asked to testify before Congress about the diversion of advanced Nvidia chips to China. “We — at some point — we’ll ask the secretary of Treasury to come in...",
+    "published_at": "2026-12-14T14:48:24Z",
+    "source_url": "https://thehill.com/homenews/senate/6278472-john-kennedy-bessent-rubio-nvidia-testimon/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "6c6d1e56f7b4d8c1acb4",
+    "title": "GOP looks to salvage pieces of Trump agenda before losing Congress",
+    "summary": "Republican lawmakers are looking to salvage pieces of President Trump’s agenda before losing control of Congress in a few weeks, but time is running out and key Trump priorities are nearly certain to be left on the cutting-room floor before January. It’s not that Congress has done nothing over the lame-duck session. Lawmakers averted a...",
+    "published_at": "2026-12-14T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6276240-congressional-defense-spending-stalls/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "c86af4346d07bb2e4b38",
+    "title": "This week: Congress looks for exit plan",
+    "summary": "Farm bill, NDAA, college sports bill all still unresolved",
+    "published_at": "2026-12-14T06:50:02Z",
+    "source_url": "https://rollcall.com/2026/12/14/this-week-congress-looks-for-exit-plan",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "66170b06bc3f1ec75c5d",
     "title": "Johnson debating if he'd be a 'bigger influence on things' outside of Congress",
-    "summary": "House Speaker Mike Johnson on Sunday said he was debating if he could increase his “influence on things” if he left Congress. In an interview on “Fox News Sunday,” host Shannon Bream asked Johnson if he would finish his upcoming House term. “We haven't made any big decisions about the future. I mean, I'm going...",
+    "summary": "House Speaker Mike Johnson (R-La.) on Sunday said he was debating whether he could increase his “influence on things” if he left Congress. In an interview on “Fox News Sunday,” host Shannon Bream asked Johnson if he would finish his upcoming House term. “We haven't made any big decisions about the future. I mean, I'm...",
     "published_at": "2026-12-14T02:26:54Z",
     "source_url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
     "source": "The Hill — House",
@@ -806,222 +932,6 @@
     "summary": "Federal Reserve Chair Kevin Warsh said Wednesday the central bank is “alert” to the risk of artificial intelligence attacks on the financial system. After the Federal Open Market Committee raised interest rates by a quarter point, Warsh said AI advances are “having a significant effect” on the U.S. economy and the economies of foreign trading...",
     "published_at": "2026-12-09T22:39:05Z",
     "source_url": "https://thehill.com/policy/technology/6270233-warsh-alerts-financial-system-risks/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "21bcd284fa322db66998",
-    "title": "FISA lands in House, Senate with uncertain path in either chamber",
-    "summary": "Competing packages to reauthorize the nation’s warrantless spy powers have renewed the same tensions that have led Section 702 bills to stall multiple times over the last year. The House and Senate are set to move on different packages that would reauthorize that section of the Foreign Intelligence Surveillance Act (FISA) — and both have...",
-    "published_at": "2026-12-09T22:18:07Z",
-    "source_url": "https://thehill.com/national-security/6270119-congress-fisa-warrant-debate/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ee38f4d56a709f34b4a0",
-    "title": "Waters wins key recommendation for Financial Services chair",
-    "summary": "Rep. Maxine Waters (D-Calif.) on Wednesday secured backing from dozens of her colleagues to chair the House Financial Services Committee once Democrats take control of the lower chamber next month. Rep. Brad Sherman (D-Calif.) confirmed that the House Democratic Steering Committee voted 47-17 to recommend Waters for the post. “I look forward to a similar...",
-    "published_at": "2026-12-09T22:16:04Z",
-    "source_url": "https://thehill.com/homenews/house/6270124-waters-house-financial-services-chairmanship-support/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "5690c3ccbd76b3847a5b",
-    "title": "Ocasio-Cortez says she'd pass healthcare for all under 'TrumpCare': 'So be it'",
-    "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she’d be in favor of universal healthcare with the name “TrumpCare,” joining fellow progressive, Sen.-elect Abdul El-Sayed (D-Mich.), in support of such a program with the president’s branding. “I’m not here just for the title and a gold ring,” Ocasio-Cortez, who recently announced a Senate bid, told TMZ DC in...",
-    "published_at": "2026-12-09T21:55:17Z",
-    "source_url": "https://thehill.com/policy/healthcare/6270069-ocasio-cortez-supports-trumpcare/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "6039dfaa96a184bc3266",
-    "title": "Torres says he has 'zero' interest in Senate bid against Ocasio-Cortez",
-    "summary": "Rep. Ritchie Torres (D-N.Y.) on Wednesday said he has \"zero\" interest in launching a Senate bid against Rep. Alexandria Ocasio-Cortez (D-N.Y.) after she announced that she will seek Senate Minority Leader Chuck Schumer's (D-N.Y.) seat at the end of his term. Torres told Politico that he has no interest in entering the race, and that...",
-    "published_at": "2026-12-09T21:45:02Z",
-    "source_url": "https://thehill.com/homenews/campaign/6269829-ritchie-torres-no-senate-bid/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "4ee6e102b6242f7a6317",
-    "title": "Hawley introduces bill proposing nationwide AI data center moratorium",
-    "summary": "Sen. Josh Hawley (R-Mo.) has introduced a bill to put a yearlong moratorium on the construction of artificial intelligence (AI) data centers. \"We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills,\" Hawley said in a Wednesday press release. “We...",
-    "published_at": "2026-12-09T20:38:37Z",
-    "source_url": "https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "446d3c17903a719e3f31",
-    "title": "Speaker Johnson promises farm bill as Congress scrambles to avert shutdown",
-    "summary": "Speaker Mike Johnson on Wednesday said he would bring the farm bill to a vote before the end of this Congress as soon as this week, a pledge that comes as some Republicans raised alarm about getting the long-negotiated package into law amid a race to prevent a shutdown at week's end. Johnson said he...",
-    "published_at": "2026-12-09T20:19:39Z",
-    "source_url": "https://thehill.com/policy/energy-environment/6269790-house-moves-bipartisan-farm-deal/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "a6b4d27386546ebff2dd",
-    "title": "McConnell makes first Senate floor remarks since prolonged absence",
-    "summary": "Sen. Mitch McConnell (R-Ky.) spoke on the Senate floor for the first time since returning from his extended medical absence this past summer. McConnell thanked Sen. John Barrasso (R-Wyo.) for speaking about the Kentucky Senator’s long career on the Senate floor ahead of his retirement this January. The former Senate majority leader returned to Capitol...",
-    "published_at": "2026-12-09T20:07:43Z",
-    "source_url": "https://thehill.com/homenews/senate/6269737-mitch-mcconnell-senate-return/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "5a88ee2894d9a855f2b0",
-    "title": "Gallego says he thinks Huang perjured himself: 'Doesn't ring true'",
-    "summary": "Sen. Ruben Gallego (D-Ariz.) said Tuesday he believes Nvidia CEO Jensen Huang lied under oath to Congress last week after the chipmaker’s top lawyer gave a conflicting account to Congress about Huang’s knowledge of a suspected chip smuggling operation. “In my opinion, I think he perjured himself,” Gallego told CNN’s Kaitlan Collins on “The Source.”...",
-    "published_at": "2026-12-09T20:07:06Z",
-    "source_url": "https://thehill.com/homenews/senate/6269714-nvidia-ceo-perjury-allegations/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ef70258844ea78f4652c",
-    "title": "Watch live: House leaders mark Hanukkah with menorah lighting ceremony",
-    "summary": "House Speaker Mike Johnson (R-La.) and House Minority Leader Hakeem Jeffries (D-N.Y.) will come together Wednesday afternoon for a menorah lighting ceremony on Capitol Hill in celebration of Hanukkah. Senate Minority Leader Chuck Schumer (D-N.Y.) and Rabbi Levi Shemtov will also participate in the bipartisan holiday celebration. Hanukkah, also known as the Festival of Lights,..",
-    "published_at": "2026-12-09T20:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6269595-watch-live-house-johnson-jeffries-menorah-lighting-hannukah-capitol-hill/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "31e0e9a4b7f3cb947cd5",
-    "title": "Intel agencies interfered with 'Havana syndrome' medical findings: House panel",
-    "summary": "Republican leaders in the House Intelligence Committee alleged in a newly unclassified report that U.S. intelligence agencies interfered with studies concerning an unexplained neurological condition, called “Havana syndrome.” The committee argued in its new 83-page report that “the [Central Intelligence Agency] CIA and its select group of [National Institutes of Health] NIH col",
-    "published_at": "2026-12-09T19:54:26Z",
-    "source_url": "https://thehill.com/homenews/house/6269624-house-intel-havana-syndrome-report/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "e29760f97874c3f37cba",
-    "title": "Digital creators ask Congress to expand film and TV production tax credit to online studios",
-    "summary": "A group of digital creators including Druski and the hosts of \"Good Mythical Morning\" sent a Wednesday letter to Congress pushing them to expand the proposed Hollywood tax credit legislation to digital-first production studios. Fourteen content creators made the case that the exclusion of studios that produce content for online platforms puts digital creators at...",
-    "published_at": "2026-12-09T19:37:25Z",
-    "source_url": "https://thehill.com/blogs/in-the-know/6269598-digital-creators-push-hollywood-tax-credit/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "522a01675c479a22310c",
-    "title": "House passes enrollment exemption for multi-employer 401(k)s",
-    "summary": "The House passed bipartisan legislation Tuesday that would exempt multi-employer retirement plans from federal automatic enrollment requirements. The Multi-Employer Plan Auto Enrollment Relief Act would shield multi-employer plans from a Biden administration-era law that requires companies with 401(k)s to auto-enroll new workers at 3 percent of their pay. Under the SECURE 2.0 A",
-    "published_at": "2026-12-09T19:33:06Z",
-    "source_url": "https://thehill.com/homenews/house/6269325-multi-employer-auto-enrollment-exemptions/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ce2ab229b412c68f5dcf",
-    "title": "House, Senate Democrats sign off on committee term limits",
-    "summary": "But caucus rules changes won't take effect for several terms",
-    "published_at": "2026-12-09T19:23:10Z",
-    "source_url": "https://rollcall.com/2026/12/09/house-senate-democrats-sign-off-on-committee-term-limits",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "d7ff87d5e4a6fb3dfc0d",
-    "title": "Ocasio-Cortez raises more than $2M in 12 hours after Senate announcement",
-    "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) raised more than $2 million in the first 12 hours after announcing her plan to run for Senate in 2028, a launch-day record driven by small-dollar donations, according to the campaign. Ocasio-Cortez’s campaign said the large haul came from more than 65,000 individual donors and marked the largest launch day haul...",
-    "published_at": "2026-12-09T19:16:52Z",
-    "source_url": "https://thehill.com/homenews/campaign/6269433-alexandria-ocasio-cortez-record-launch-day-haul-senate-bid-2028/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "1cb7832c9d31676f399d",
-    "title": "One stock-trading bill passes the House, while another sinks",
-    "summary": "Steil revised his proposal to extend to the president, vice president and Supreme Court justices",
-    "published_at": "2026-12-09T18:17:33Z",
-    "source_url": "https://rollcall.com/2026/12/09/one-stock-trading-bill-passes-another-sinks",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "44190a516e70630663fc",
-    "title": "College sports bill defeat would be another loss for Trump",
-    "summary": "Skeptical Rules Committee narrowly advanced measure Wednesday",
-    "published_at": "2026-12-09T18:02:44Z",
-    "source_url": "https://rollcall.com/2026/12/09/college-sports-bill-failure-would-be-another-loss-for-trump",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "f21e5fb68ac68036a1a0",
-    "title": "Sanders, Wyden lay out joint effort to enact ‘Medicare for All’",
-    "summary": "Expected committee leaders envision stepped approach to health care expansion",
-    "published_at": "2026-12-09T17:54:47Z",
-    "source_url": "https://rollcall.com/2026/12/09/sanders-wyden-lay-out-joint-effort-to-enact-medicare-for-all",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "698f73152d3fc81eeffe",
-    "title": "Chinese cars bill passes House, may ride with NDAA as backstop",
-    "summary": "Bill has bipartisan, bicameral support, but could face opposition for speedy consideration in Senate",
-    "published_at": "2026-12-09T17:42:02Z",
-    "source_url": "https://rollcall.com/2026/12/09/chinese-cars-bill-passes-house-may-ride-with-ndaa-as-backstop",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "62abc6cd889a79eabf96",
-    "title": "NDAA includes trans athletes ban at defense schools",
-    "summary": "Congressional leaders released the text for a must-pass defense policy bill that included a ban on transgender athletes from participating in college sports at Defense Department schools. “Prohibition on male participation in female sports at [Department of Defense Education Activity] DODEA schools,” the provision, championed by Rep. Nancy Mace (R-S.C.), read in the 4,110-page ",
-    "published_at": "2026-12-09T16:15:19Z",
-    "source_url": "https://thehill.com/homenews/house/6268846-ndaa-transgender-sports-ban/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "d6793279403af289af66",
-    "title": "Watch live: Sanders, Wyden outline healthcare priorities for 120th Congress",
-    "summary": "Sens. Bernie Sanders (I-Vt.) and Ron Wyden (D-Ore.) will speak with reporters Wednesday morning to outline their legislative priorities for lowering healthcare costs. The two lawmakers, who are poised to chair the Senate Health, Education, Labor and Pensions Committee and Senate Finance Committee, have expressed interest in advancing Medicare for All. The press conference comes",
-    "published_at": "2026-12-09T15:59:14Z",
-    "source_url": "https://thehill.com/homenews/senate/6268601-watch-live-senate-democrats-sanders-wyden-affordable-healthcare-democrats-120th-congress/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "051f3058a696c710fad1",
-    "title": "Watch: House GOP leaders speak as shutdown fight comes to a head",
-    "summary": "Speaker Mike Johnson (R-La.) and other House GOP leaders will speak to reporters Wednesday morning as lawmakers race to avert a government shutdown at week's end. The House on Tuesday unveiled a bipartisan stopgap measure that would fund much of the government through March 19. Senate leaders, meanwhile, released their own continuing resolution later Tuesday...",
-    "published_at": "2026-12-09T13:52:58Z",
-    "source_url": "https://thehill.com/homenews/house/6268056-watch-live-house-republicans-government-shutdown-deadline/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "ab5be47f8b0eafdcf180",
-    "title": "Senate digs in against House plan to avert government shutdown",
-    "summary": "Senators are standing by their approach to fund the government with a catch-all megabill, ignoring an attempt by the House to jam them with a much narrower version. Both chambers are racing to pass their own versions of legislation to extend government spending levels into the spring by Friday’s deadline. The key issue is the...",
-    "published_at": "2026-12-09T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6267362-congress-races-friday-shutdown-deadline/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "3397e88897e203dc2e33",
-    "title": "Senate zeroes in on deal to prevent shutdown, limit Iran war",
-    "summary": "A deal to fund the government until March and pass a five-year farm bill along with the annual defense authorization bill is coming together in the Senate, though negotiators still need to finalize language to prohibit offensive military operations against Iran. Senate Democratic negotiators on Tuesday said they are “very close” to reaching final agreement...",
-    "published_at": "2026-12-09T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "d40c56742f4221ce148d",
-    "title": "Senate Republicans cry foul over Trump's use of TikTok settlement for DC projects",
-    "summary": "Several Senate Republicans are pushing back on the Trump administration’s planned use of $300 million from the Justice Department’s settlement with TikTok to fund President Trump’s projects around Washington. The money will be used for the planned triumphal arch, among other projects, the White House said. Trump told reporters that the money will not be...",
-    "published_at": "2026-12-09T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   }
