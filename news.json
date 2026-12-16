@@ -1,5 +1,140 @@
 [
   {
+    "id": "a57c737346a1b79ce340",
+    "title": "Abortion provider group breaks with allies over Democratic legislation",
+    "summary": "The National Abortion Federation (NAF) is breaking with other major reproductive rights groups and opposing Democratic legislation to guarantee access to abortion, arguing it doesn't go far enough. The announcement from the NAF, which represents abortion providers, shows cracks in the abortion rights movement that could complicate efforts to take advantage of new Democratic maj",
+    "published_at": "2026-12-16T18:44:59Z",
+    "source_url": "https://thehill.com/policy/healthcare/6285319-abortion-rights-groups-split-democrats/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "22f2f0d0388660a5dd5e",
+    "title": "Jeffries lays out 'AI Bill of Rights' as Democrats jockey over technology's jurisdiction",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) and a group of House lawmakers on Tuesday laid out Democrats' priorities for artificial intelligence policy in the next Congress, though questions remain over which panels will have jurisdiction to regulate the technology. Jeffries, the likely next Speaker, announced the AI Bill of Rights, written by the House Democratic...",
+    "published_at": "2026-12-16T18:33:35Z",
+    "source_url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "7fccef9db08c4bc7517c",
+    "title": "Brown defeats Bennet to become next chair of Agriculture Committee",
+    "summary": "Sen. Sherrod Brown (D-Ohio) on Wednesday defeated Sen. Michael Bennet (D-Colo.) in an internal power struggle to become the next chair of the Senate Agriculture Committee, a prestigious job for which Bennet was supposed to be next in line. Brown, who lost his 18 years of Senate seniority when he lost his reelection bid in...",
+    "published_at": "2026-12-16T18:29:51Z",
+    "source_url": "https://thehill.com/homenews/senate/6281907-sherrod-brown-senate-agriculture-committee-chair/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "06df43a84b9fca52a262",
+    "title": "McBride says she's 'living rent free in' Mace's mind after last floor speech mention",
+    "summary": "Rep. Sarah McBride (D-Del.) struck back at outgoing Rep. Nancy Mace after the South Carolina Republican took a verbal jab at her during Mace's farewell address on the House floor. “The soon-to-be former representative from South Carolina is talking about me in her farewell speech,” McBride wrote Tuesday on the social platform X. “As she...",
+    "published_at": "2026-12-16T18:21:28Z",
+    "source_url": "https://thehill.com/homenews/house/6285332-mace-farewell-speech-transgender-jab/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "489dcf69384939e09de5",
+    "title": "Senate Democrats introduce ban on ICE electric shock glove use",
+    "summary": "Two Senate Democrats announced Wednesday they are introducing legislation that would bar Immigration and Customs Enforcement (ICE) from using new electric shock gloves, the purchase of which sparked controversy among civil rights groups and on Capitol Hill this summer. The six-page GLOVES Off Act, proposed by Sens. Cory Booker (D-N.J.) and Alex Padilla (D-Calif.), would...",
+    "published_at": "2026-12-16T17:15:53Z",
+    "source_url": "https://thehill.com/homenews/senate/6284984-booker-padilla-ice-electric-glove-bill/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "5dde17d270ccb6d354bd",
+    "title": "Lutnick threatens lawyer with 'cease & desist' for comments on Nvidia scandal",
+    "summary": "Commerce Secretary Howard Lutnick is demanding a lawyer who claimed to be his personal counsel retract any statements issued to the media ahead of the secretary’s testimony before a Senate committee Thursday. In a letter to Y. David Scharf, an attorney with Morrison Cohen in New York, attorneys for Lutnick wrote that statements Scharf made...",
+    "published_at": "2026-12-16T16:41:36Z",
+    "source_url": "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "4035b907af40c845c02b",
+    "title": "Senate gives up on confirming Army general grilled over deadly Port Shuaiba attack",
+    "summary": "The Senate Armed Services Committee is giving up on confirming a three-star Army general who was grilled by senators last week over the deadly Iranian drone strike on Port Shuaiba in Kuwait that killed six U.S. service members, a source familiar with the matter confirmed Wednesday morning to The Hill. President Trump nominated Lt. Gen....",
+    "published_at": "2026-12-16T16:40:54Z",
+    "source_url": "https://thehill.com/policy/defense/6284836-senate-stalls-patrick-frank-nomination/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "9cbafaad3622107bf428",
+    "title": "Democrats renew push to have Big Pharma invest profits into NIH, FDA",
+    "summary": "A trio of Democratic lawmakers will be reintroducing legislation Wednesday that would require certain pharmaceutical companies to invest a part of their profits into federal health agencies with the aim of closing the gap in biomedical research. Democratic Sens. Elizabeth Warren (Mass.) and Peter Welch (Vt.) and Rep. Jan Schakowsky (D-Ill.) will unveil the latest...",
+    "published_at": "2026-12-16T16:02:36Z",
+    "source_url": "https://thehill.com/policy/healthcare/6284542-senate-democrats-big-pharma-profits-nih-fda/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "ce404b28331f50a49338",
+    "title": "Cotton, Warner ask DNI for intelligence on semiconductor diversions going back to 2020",
+    "summary": "Senate Intelligence Committee Chair Tom Cotton (R-Ark.) and Sen. Mark Warner (D-Va.), the vice chair of the Intelligence panel, have sent a letter to Director of National Intelligence Jay Clayton requesting “all” intelligence since January 2020 on the diversion of advanced chip technology to China. They are asking for information about the diversion of American...",
+    "published_at": "2026-12-16T15:05:47Z",
+    "source_url": "https://thehill.com/homenews/senate/6284438-senate-probes-gpu-diversion-china/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "f8f71118ec042048afae",
+    "title": "Watch: House panel weighs US-China competition amid AI race",
+    "summary": "The House Select Committee on China will hold a hearing Wednesday morning examining the ongoing competition between Washington and Beijing — including tensions over AI, economics and national security. It follows President Trump's meeting with Chinese President Xi Jinping at the Group of 20 summit in Florida, as the two countries continue to navigate tensions...",
+    "published_at": "2026-12-16T14:11:16Z",
+    "source_url": "https://thehill.com/homenews/house/6284110-watch-live-house-select-committee-us-china-competition-ai-nvidia-scandal-mccartthy-sullivan-trump/",
+    "source": "The Hill — House",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "8912ef49ded00808e264",
+    "title": "Trump faces down veto deadline on Epstein files bill",
+    "summary": "President Trump is facing a rapidly approaching deadline on the Epstein Files Transparency Act II, with Democrats prepared to weaponize anything short of signing the bill into law. The legislation was passed by the House and the Senate earlier this month and has been awaiting the president’s signature since Dec. 2. If he doesn’t veto...",
+    "published_at": "2026-12-16T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "86fb2899b06aea24394f",
+    "title": "Even Senate Republicans don’t know how Thune will clear his year-end logjam",
+    "summary": "Senate Majority Leader John Thune (R-S.D.) is facing a long to-do list with limited floor time and no deals on the horizon as the clock ticks on the Senate’s final scheduled week before lawmakers leave town for the holidays and Democrats take control early next year. The farm bill, defense policy bill and dozens...",
+    "published_at": "2026-12-16T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6283501-senate-faces-tight-legislative-deadline/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "acdf3e950cc9d420ff77",
+    "title": "Brown, Bennet locked in battle to chair Agriculture Committee",
+    "summary": "Senate Democrats on Tuesday voted not to ratify Sen. Michael Bennet (D-Colo.) to serve as the next chair of the Senate Agriculture Committee, opening the door for newly elected Sen. Sherrod Brown (D-Ohio) to swipe the gavel in what could be a blow to the Senate’s seniority system. Bennet, who is the second-most senior Democrat...",
+    "published_at": "2026-12-16T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6283457-brown-challenges-bennet-senate-seniority/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "4f632a8533660eb51aef",
+    "title": "House to bring NDAA, FISA for fast-track votes after GOP rebellions",
+    "summary": "House Republican leaders will make a long-shot attempt to pass the annual $1.15 trillion defense policy bill and a bill to reauthorize the nation’s foreign spy powers on Wednesday, using a fast-track process after GOP rebellions scuttled — for the second time in as many weeks — their plans to pass the bills on Tuesday....",
+    "published_at": "2026-12-16T10:30:12Z",
+    "source_url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "3c7977f4e9e7f917902f",
+    "title": "Capitol Ink | Merry Congress",
+    "summary": "來源提供新聞標題及原文連結；尚無可確認的摘要。",
+    "published_at": "2026-12-16T07:30:00Z",
+    "source_url": "https://rollcall.com/2026/12/16/capitol-ink-merry-congress-3",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "f1ebd2a52f9e98cefe00",
     "title": "House passes Protect College Sports Act, sending bill back to Senate",
     "summary": "The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules. The bill's passage came less than a week after the House rejected the measure on...",
@@ -38,7 +173,7 @@
   {
     "id": "8f5588852a4ab26d9d52",
     "title": "Senate Democrats unveil bill to tax AI data centers",
-    "summary": "A pair of Senate Democrats unveiled a new bill to tax the energy use of data centers that provide power to AI, \"to invest in workers and families,” according to a press release, amid growing calls to regulate the emerging technology. The “Tax AI Data Centers Act,” proposed by Sens. Elizabeth Warren (D-Mass.) and Lisa...",
+    "summary": "A pair of Senate Democrats unveiled a new bill to tax the energy use of AI data centers \"to invest in workers and families,” according to a press release, amid growing calls to regulate the emerging technology. The Tax AI Data Centers Act, proposed by Sens. Elizabeth Warren (D-Mass.) and Lisa Blunt Rochester (D-Del.), as...",
     "published_at": "2026-12-15T22:00:30Z",
     "source_url": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/",
     "source": "The Hill — Senate",
@@ -47,7 +182,7 @@
   {
     "id": "a7fe4360a26c40b9567e",
     "title": "House fails to advance $1.15 trillion defense policy bill",
-    "summary": "A band of conservative rebels blocked a massive $1.15 trillion National Defense Authorization Act (NDAA) from advancing, after a similar revolt last week stalled the bill. The lower chamber in a 212-216 vote failed to advance a procedural rule governing the NDAA, which would have teed up a debate and a final vote on the...",
+    "summary": "A band of conservative rebels blocked the massive $1.15 trillion National Defense Authorization Act (NDAA) from advancing, after a similar revolt last week stalled the bill. The lower chamber in a 216-212 vote failed to advance a procedural rule governing the NDAA, which would have teed up a debate and a final vote on the...",
     "published_at": "2026-12-15T21:56:25Z",
     "source_url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
     "source": "The Hill — House",
@@ -77,7 +212,7 @@
     "summary": "The House has axed a contentious provision in a Nevada lands bill that sought to create a commission that would come up with policies to ease the sale of public land. The House is slated to take up the bill this week, but the latest version updated on Monday night has removed that provision. It...",
     "published_at": "2026-12-15T21:05:28Z",
     "source_url": "https://thehill.com/policy/energy-environment/6283054-public-land-sales-commission-nevada-lands-bill-utah/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -753,177 +888,6 @@
     "published_at": "2026-12-11T19:06:13Z",
     "source_url": "https://rollcall.com/2026/12/11/senates-end-of-year-scramble-reflects-rare-house-advantage-in-funding-fight",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "5e8883e54264cedab0ed",
-    "title": "Jeffries says defense bill is dead this year without tough Iran limits",
-    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Friday that any Defense authorization bill must include tough new restrictions on the use of force against Iran, or it’s going nowhere in the lame-duck session. “The reason why the National Defense Authorization Act is not moving forward at this moment is because we’ve refused to provide an...",
-    "published_at": "2026-12-11T17:49:32Z",
-    "source_url": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "f60d98da0ab1e151385a",
-    "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill",
-    "summary": "House Democratic Leader Hakeem Jeffries (N.Y.) on Friday blasted Wake Forest University head football coach Jake Dickert for taking the same job at the University of Michigan, weeks before his team will play in the College Football Playoff (CFP). “The Wake Forest coach decides he’s going to the University of Michigan, to be the third...",
-    "published_at": "2026-12-11T17:44:08Z",
-    "source_url": "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ee3aa40067e31ea6c4f4",
-    "title": "Senate takes first step to avoid shutdown, moves forward on House spending bill",
-    "summary": "The Senate on Friday cleared the first procedural hurdle for the House-passed continuing resolution, or CR, a bill extending funds for government agencies at current levels into the spring. That vote, an overwhelming 85-14, comes only hours before the government will shut down without action from Congress. Senate Majority Leader John Thune (R-S.D.) indicated earlier...",
-    "published_at": "2026-12-11T17:33:01Z",
-    "source_url": "https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-continuing-resolution-procedural-vote/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "acb013a40b89615be93d",
-    "title": "House Democrat: Nvidia hearing reveals 'massive counterintelligence failure'",
-    "summary": "Rep. Ami Bera (D-Calif.) blasted Nvidia CEO Jensen Huang’s performance at a closed-door House Intelligence Committee briefing Thursday, saying the hearing again showed bipartisan outrage over what he described as a \"massive counterintelligence failure.\" In an interview with NewsNation’s Chris Cuomo on Thursday, Bera, who serves on the Intelligence Committee, said he agreed with",
-    "published_at": "2026-12-11T17:15:39Z",
-    "source_url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "ca7f92a701eda174950b",
-    "title": "Hayes to head House Education Committee",
-    "summary": "Rep. Jahana Hayes (D-Conn.) is set to be the leader of the House Education and the Workforce Committee next Congress, beating two other challengers. Hayes defeated Rep. Bobby Scott (D-Va.), the current ranking member of the committee, and Rep. Suzanne Bonamici (D-Ore.) in the contest, bucking a trend of seniority in these positions. She won the 149-111 vote...",
-    "published_at": "2026-12-11T17:06:26Z",
-    "source_url": "https://thehill.com/homenews/education/6275022-jahana-hayes-120th-congress-house-education-committee-chair/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "6b9a159024388bece814",
-    "title": "Countdown to the new Congress includes some big dreams",
-    "summary": "From ethics tweaks to visual aids, outside groups have some asks",
-    "published_at": "2026-12-11T17:00:16Z",
-    "source_url": "https://rollcall.com/2026/12/11/countdown-to-new-congress-includes-big-dreams",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "4a5dd8ae7d8b112b12b8",
-    "title": "GOP senator blocks Democratic move to restrict funds for Iran war",
-    "summary": "Republicans, led by Sen. John Barrasso (R-Wyo.), on Friday blocked a move from Democratic Sen. Tammy Duckworth (Ill.) to force a vote on her amendment restricting congressional funds from going to offensive military operations in Iran. Duckworth had been leading an effort to have her amendment attached to the short-term government funding extension that the...",
-    "published_at": "2026-12-11T16:39:53Z",
-    "source_url": "https://thehill.com/homenews/senate/6275003-duckworth-fails-iran-funding-vote/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "6567057b76a83e9ddc37",
-    "title": "House passes bipartisan farm bill, sends it to Senate",
-    "summary": "The House on Friday passed its farm bill, bipartisan legislation reauthorizing funding for nutrition and agricultural programs for the next five years. The bill passed by an overwhelming vote of 376-43. All 207 House Democrats, along with 168 Republicans and independent Rep. Kevin Kiley (Calif.), backed the bill, while 43 Republicans voted against it. The...",
-    "published_at": "2026-12-11T16:23:15Z",
-    "source_url": "https://thehill.com/homenews/house/6274915-house-passes-bipartisan-farm-bill/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "9208701c27ed49271840",
-    "title": "Merkley proposes expanding tax revenue for Social Security",
-    "summary": "Sen. Jeff Merkley (D-Ore.) on Friday introduced legislation to boost funding for Social Security, as the program will face a shortfall in six years. Merkley’s Social Security Secured and Improved Act proposes applying Social Security taxes to “all wage and self-employment income,” according to details from the Oregon senator’s office. That would bypass the $184,500...",
-    "published_at": "2026-12-11T15:47:38Z",
-    "source_url": "https://thehill.com/homenews/senate/6274670-merkley-introduces-social-security-bill/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "d552d67246837c3d3261",
-    "title": "Democrats rip USDA school meals plan for SNAP cuts",
-    "summary": "House Democrats chastised the U.S. Department of Agriculture's (USDA) proposed rule that would kick an estimated 6.3 million Americans off the Supplemental Nutrition Assistance Program (SNAP), affecting free school meals for nearly 2 million students. Their letter to the USDA, led by House Committee on Education and Workforce ranking member Bobby Scott (Va.) and signed by all D",
-    "published_at": "2026-12-11T15:25:31Z",
-    "source_url": "https://thehill.com/homenews/education/6274461-usda-school-meals-plan-snap-cuts/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "389d2a0e8aaff40e1f7d",
-    "title": "Watch: Jeffries weighs in as shutdown deadline looms",
-    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) will speak with reporters Friday as the government funding deadline looms. The House approved what has been dubbed a \"skinny\" continuing resolution earlier this week, which would fund the government through March 19. The Senate is expected to take up the bill later Friday after failing to advance its...",
-    "published_at": "2026-12-11T15:07:23Z",
-    "source_url": "https://thehill.com/homenews/house/6274321-jeffries-speaks-funding-deadline/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "79479d7e46bcc1ca7aa1",
-    "title": "Most want Trump to compromise with Democrats in new Congress: Survey",
-    "summary": "A majority of Americans want President Trump to work with Democrats when the party takes control of Congress next month, according to a new poll. The Washington Post/Ipsos survey found Trump’s approval rating unchanged from October but tied for his worst-ever rating in the poll's history — with 66 percent of respondents disapproving of his...",
-    "published_at": "2026-12-11T14:49:37Z",
-    "source_url": "https://thehill.com/homenews/administration/6274099-donald-trump-democrats-house-senate-majority-compromise-120-congress-survey/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "abc64c9638a2b9c46204",
-    "title": "Nearly half of voters want next Congress to prioritize stock trading ban: Survey",
-    "summary": "Nearly half of registered voters in the U.S. want congressional lawmakers to prioritize banning themselves from trading stocks, according to a new survey. Forty-eight percent of respondents to the CNBC poll said the incoming Democratic Congress should make banning stock trades by public officials a top priority. More respondents viewed the issue as a top...",
-    "published_at": "2026-12-11T14:39:18Z",
-    "source_url": "https://thehill.com/homenews/house/6274206-voters-demand-stock-trading-ban/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "37a7a5e7d1b145bd2c15",
-    "title": "Veterans’ Affairs leaders in Senate reach deal on benefits bill",
-    "summary": "Cuts opposed by veterans’ groups eliminated from compromise measure",
-    "published_at": "2026-12-11T13:36:26Z",
-    "source_url": "https://rollcall.com/2026/12/11/veterans-affairs-leaders-in-senate-reach-deal-on-benefits-bill",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "277ff3d719d34d98e73e",
-    "title": "Who will progressives choose for 2028 with Ocasio-Cortez out?",
-    "summary": "With Rep. Alexandria Ocasio-Cortez (D-N.Y.) sidestepping the presidential race to pursue a Senate bid in New York, the progressive search for a new standard-bearer in 2028 is underway. Who could take her place, and would that candidate have a real path to victory? Join The Hill’s senior vice president of editorial content, Bill Sammon, and political...",
-    "published_at": "2026-12-11T13:18:02Z",
-    "source_url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6274011-progressives-2028-ocasio-cortez-senate-bid-live-discussion/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "a55c2dd4a250c4d07796",
-    "title": "Overwhelming bipartisan support powers farm bill through House",
-    "summary": "Senate action expected next week with support from both sides of the aisle",
-    "published_at": "2026-12-11T12:08:47Z",
-    "source_url": "https://rollcall.com/2026/12/11/overwhelming-bipartisan-support-powers-farm-bill-through-house",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "64107c4b8cd3d2573289",
-    "title": "Turbulent day in Congress leaves chunks of Trump agenda in limbo",
-    "summary": "As the slimmed-down House funding bill’s passage appears all but inevitable, it’s unclear whether Republicans will be able to pass other pieces of President Trump’s agenda before the party relinquishes its majority to Democrats. The funding bill is the only true “must-pass” bill of the lame-duck session, and its passage could complicate the fate of...",
-    "published_at": "2026-12-11T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/administration/6273549-gop-trump-agenda-limbo-ndaa-farm-bill/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "96cb73788d9c8e30cde5",
-    "title": "Gen Z is struggling to purchase a home. A Gen Z congressman wants to change that",
-    "summary": "Democrats are preparing to tackle the growing costs of home ownership for young people when they take power in January. Rep. Maxwell Frost (D-Fla.), the first Generation Z member of Congress, will be at the forefront. Frost and Sen. Adam Schiff (D-Calif.) on Thursday introduced the Home By 30 Act on Thursday, legislation aimed at...",
-    "published_at": "2026-12-11T11:00:00Z",
-    "source_url": "https://thehill.com/the-120/6273312-frost-schiff-introduce-housing-bill/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "44478a84061916bca3ef",
-    "title": "Republicans trade blame after Trump agenda fizzles in lame-duck session",
-    "summary": "The collapse of an ambitious plan to pass as much of President Trump’s agenda as possible before Republicans lose control of Congress in January has left Republicans blaming each other over what went wrong. Senate Majority Leader John Thune (R-S.D.) crafted an ambitious plan to pass tens of billions of dollars in emergency defense funding...",
-    "published_at": "2026-12-11T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6273428-trump-agenda-plans-collapse/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   }
 ]
