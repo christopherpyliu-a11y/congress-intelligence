@@ -1,5 +1,68 @@
 [
   {
+    "id": "ba4d8338857a2ef837f2",
+    "title": "House passes veteran benefit bill that previously divided veterans groups",
+    "summary": "The House on Wednesday passed a massive compromise bill designed to extend benefits and compensation for veterans, families and caregivers, legislation that divided veterans groups earlier this year. The package, renamed the Major Richard Star Take Care of America’s Veterans Act, was brought to the floor under a fast-track process known as suspension of the...",
+    "published_at": "2026-12-17T04:29:26Z",
+    "source_url": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "88d4265fc72529fb1d7b",
+    "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
+    "summary": "The House on Wednesday rejected the massive $1.15 trillion National Defense Authorization Act (NDAA) for a third time, marking the bill’s near-certain death in the lower chamber. The bill failed in a vote of 205-216. Four Democrats voted \"yes,\" and 15 Republicans voted \"no.\" It was brought to the floor under a fast-track process known...",
+    "published_at": "2026-12-17T03:41:09Z",
+    "source_url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "14d6225a283ad3b5d0d6",
+    "title": "House votes to extend FISA 702 after Democrats strike deal",
+    "summary": "The House voted to extend the nation’s warrantless spy powers after Democrats struck a deal with the White House to disclose how it's been using Justice Department funds to make settlement payments to allies. The bill passed in a 333-88 vote, extending Section 702 of the Foreign Intelligence Surveillance Act (FISA) until June 17, 2027....",
+    "published_at": "2026-12-17T03:36:41Z",
+    "source_url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "1cdfb4124e4e0681328f",
+    "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+    "summary": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.",
+    "published_at": "2026-12-17T01:20:54Z",
+    "source_url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+    "source": "Defense News — Congress",
+    "category": "國會動態"
+  },
+  {
+    "id": "d2a2fdf19b72cbfbb69b",
+    "title": "NDAA is knocked down again in the House",
+    "summary": "Vote was third attempt to pass the bill in the House in recent weeks; next steps unclear",
+    "published_at": "2026-12-17T00:44:10Z",
+    "source_url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "9021c3ccab9f8b803c14",
+    "title": "House passes three-month FISA renewal",
+    "summary": "Measure faces potential opposition in Senate",
+    "published_at": "2026-12-16T23:44:29Z",
+    "source_url": "https://rollcall.com/2026/12/16/house-passes-three-month-fisa-extension",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "4a0caa78035d47b67b7e",
+    "title": "Air safety bill responding to DCA crash goes to White House",
+    "summary": "Measure given stand-alone vote; had been included in stalled NDAA",
+    "published_at": "2026-12-16T23:19:12Z",
+    "source_url": "https://rollcall.com/2026/12/16/air-safety-bill-responding-to-dca-crash-goes-to-white-house",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "a96fa5e08ca4287805f0",
     "title": "Lutnick takes defiant tone as he prepares to face Senate",
     "summary": "Commerce Secretary Howard Lutnick is striking a defiant tone, fiercely defending his agency’s — and his own — record on enforcing chip export controls as the Trump administration official braces for tough questions from the Senate Banking Committee on Thursday. From a series of social media posts firing back at critics to pointing the finger...",
@@ -905,33 +968,6 @@
     "summary": "The Senate averted a government shutdown Friday night by approving the House-passed bill to extend appropriations until March, just hours before the funding deadline. After weeks of negotiations, lawmakers ultimately acted to approve a narrower bill than Republicans had hoped for originally, leaving out defense funding and a farm bill the House also passed Friday....",
     "published_at": "2026-12-12T13:21:20Z",
     "source_url": "https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "9b20ffb2cf90fdcd4df5",
-    "title": "Waters says congressional career 'will be over when I die'",
-    "summary": "Rep. Maxine Waters (D-Calif.), who was elected earlier this week to chair the House Financial Services Committee for the 120th Congress, said she does not plan to ever take leave from Congress. “My career will be over when I die,” Waters, who's served in the House for just over 35 years, told reporters when asked...",
-    "published_at": "2026-12-12T04:02:40Z",
-    "source_url": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "d58cc4516ecfd73982d6",
-    "title": "Live updates: Senate passes bill to avoid government shutdown",
-    "summary": "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline. The Senate’s action sends the funding measure, which passed the House on Wednesday,...",
-    "published_at": "2026-12-12T02:04:57Z",
-    "source_url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "a4a435d63b242a39a367",
-    "title": "Senate passes bill to avoid government shutdown hours before deadline",
-    "summary": "The Senate on Friday night approved a stripped-down bill to fund the government until March 19, taking a critical step to avoid a government shutdown only hours before funding was due to lapse at midnight. The Senate’s action sends the stopgap funding measure, which passed the House on Wednesday, to President Trump’s desk. Trump is...",
-    "published_at": "2026-12-12T01:58:02Z",
-    "source_url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   }
