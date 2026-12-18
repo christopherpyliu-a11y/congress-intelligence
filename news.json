@@ -1,8 +1,44 @@
 [
   {
+    "id": "73ef1d8b336347d6c953",
+    "title": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
+    "summary": "The House Ethics Committee on Thursday said it has evidence of alleged campaign finance violations in connection with Rep. Andy Ogles (R-Tenn.) and will refer this evidence to the Department of Justice (DOJ). The committee alleged in its report that it received \"substantial evidence\" that a personal loan was improperly reported by Ogles's 2022 campaign...",
+    "published_at": "2026-12-18T04:27:32Z",
+    "source_url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "5d741ea8ea1dc226fd3e",
+    "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+    "summary": "The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley Act, a piece of legislation he signed after returning to the White House last year, Rep. Thomas Massie (R-Ky.) explained Thursday. The new law gives state attorneys general \"unfettered access\" to...",
+    "published_at": "2026-12-18T02:13:12Z",
+    "source_url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "cf3bd4df20e4c1fc17a9",
+    "title": "Texas Republican calls for firing of Pentagon's No. 3 official",
+    "summary": "{beacon} Defense &National Security Defense &National Security The Big Story Texas Republican calls for firing of Pentagon's No. 3 official Texas GOP Rep. Jake Ellzey called for the Pentagon’s No. 3 official, Elbridge Colby, to be fired, arguing the department’s policy chief has inflicted more harm on the prospect of world peace than anyone...",
+    "published_at": "2026-12-18T00:30:42Z",
+    "source_url": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "178534d3bff204022079",
+    "title": "Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible",
+    "summary": "Commerce Secretary Howard Lutnick emerged from a Senate Banking Committee hearing Thursday facing criticism from senators that he was deflecting responsibility for his department’s role in the Nvidia chip smuggling scandal, often placing blame on several others for why the advanced chips may have ended up in China. At the center of the scandal is...",
+    "published_at": "2026-12-17T23:57:23Z",
+    "source_url": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
     "id": "f0137a1c7754026199d1",
     "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
-    "summary": "A pair of outgoing senators on Thursday issued an urgent, bipartisan warning to the Trump administration to confront China from a position of strength over the risks posed by artificial intelligence. Their letter, shared first with The Hill, follows an extraordinary fourth in-person meeting between Trump and Chinese President Xi Jinping, where no commitments were...",
+    "summary": "A pair of outgoing senators issued Thursday an urgent, bipartisan warning to the Trump administration to confront China from a position of strength over the risks posed by artificial intelligence. Their letter, shared first with The Hill, follows an extraordinary fourth in-person meeting between President Trump and Chinese President Xi Jinping, where no commitments were...",
     "published_at": "2026-12-17T23:20:04Z",
     "source_url": "https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter/",
     "source": "The Hill — Senate",
@@ -37,7 +73,7 @@
   },
   {
     "id": "cf9a747849fa2fc963d9",
-    "title": "Senate scrambles to save NDAA after House's triple flop",
+    "title": "Senate scrambles to save NDAA after House strikes out",
     "summary": "The Senate is scrambling to save the massive $1.15 trillion National Defense Authorization Act (NDAA) after the House rejected the annual Defense policy bill for the third time this week. Defense hawks are pushing to get the bill on the Senate floor for a vote in an effort to salvage the legislation’s 65-year streak of...",
     "published_at": "2026-12-17T22:29:49Z",
     "source_url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/",
@@ -60,6 +96,24 @@
     "published_at": "2026-12-17T21:52:13Z",
     "source_url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/",
     "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "50453ea053c66255b5a5",
+    "title": "Parks and lands restoration fund renewal clears Congress",
+    "summary": "Measure adds a new foreign tourist surcharge at national parks",
+    "published_at": "2026-12-17T21:39:29Z",
+    "source_url": "https://rollcall.com/2026/12/17/parks-and-lands-restoration-fund-renewal-clears-congress",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "840ecac127e98b057c36",
+    "title": "Additional Nvidia, Commerce officials summoned for hearings",
+    "summary": "Senate Banking Committee leaders call on officials to appear before Jan. 29",
+    "published_at": "2026-12-17T20:59:07Z",
+    "source_url": "https://rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -1302,51 +1356,6 @@
     "published_at": "2026-12-13T11:00:00Z",
     "source_url": "https://thehill.com/homenews/senate/6276185-democrats-eye-new-victories/",
     "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "0d4828a4e65c547016da",
-    "title": "Moskowitz says he'll 'take a look' at 2028 Senate run against Moody",
-    "summary": "Democratic Rep. Jared Moskowitz (Fla.) indicated this week he was considering launching a challenge to GOP Sen. Ashley Moody (Fla.) in the 2028 Senate election. The Democratic lawmaker, who won reelection to Congress in a competitive House race, told CBS Miami on Sunday that his central focus remains on serving his district and addressing issues...",
-    "published_at": "2026-12-13T03:06:15Z",
-    "source_url": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "0a5d15fc7e04b6a4867e",
-    "title": "Republican wins Louisiana runoff for Letlow seat",
-    "summary": "Republican Gabe Firment is projected to win the Louisiana runoff for Sen.-elect Julia Letlow’s (R) House seat in the 5th Congressional District, according to Decision Desk HQ. With 70 percent reporting, Firment leads with about 56 percent to state Rep. Pat Moore's (D) 44 percent. Firment, a state representative, defeated Moore for a House district...",
-    "published_at": "2026-12-13T02:57:57Z",
-    "source_url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "87439061cb3ee815fd42",
-    "title": "Republican wins Fields's redistricted House seat in Louisiana",
-    "summary": "Republican Blake Miguez is projected to win a House runoff in Louisiana, successfully flipping the 6th Congressional District after redistricting made it redder, according to Decision Desk HQ. With 56 percent reporting, Miguez holds about 55 percent of the vote to Democrat Chauna Banks’s nearly 45 percent. Miguez, a state senator, defeated Banks in their...",
-    "published_at": "2026-12-13T02:46:09Z",
-    "source_url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "6a78965347197fde2115",
-    "title": "Louisiana's Fields wins state Senate seat after declining House reelection bid",
-    "summary": "Rep. Cleo Fields (D-La.) has won a seat in the Louisiana state Senate after he forewent a reelection bid for his redistricted U.S. House seat, Decision Desk HQ projects. With 47 percent reporting, Fields holds about 82 percent of the vote to his opponent Joel Porter's 18 percent. Porter dropped out of the race last...",
-    "published_at": "2026-12-13T02:13:37Z",
-    "source_url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "4dcc7f7671918679ecff",
-    "title": "Republicans win Louisiana runoffs in final House races of 2026",
-    "summary": "Democrats will hold 260 seats in new Congress to 175 for GOP",
-    "published_at": "2026-12-12T23:57:36Z",
-    "source_url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
-    "source": "Roll Call",
     "category": "國會動態"
   }
 ]
