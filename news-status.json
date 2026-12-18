@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-18T17:39:54.989965+00:00",
+  "checked_at": "2026-12-18T21:52:49.099498+00:00",
   "last_window_days": 5,
-  "new_items": 13,
-  "retained_items": 159,
+  "new_items": 5,
+  "retained_items": 161,
   "sources": {
     "The Hill — House": {
       "ok": true,
@@ -10,7 +10,7 @@
     },
     "The Hill — Senate": {
       "ok": true,
-      "fetched": 15
+      "fetched": 14
     },
     "Roll Call": {
       "ok": true,

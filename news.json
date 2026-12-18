@@ -1,5 +1,59 @@
 [
   {
+    "id": "18bbbd175da6d0f4079f",
+    "title": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
+    "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over the Nvidia’s advanced AI chips making their way to China. “Secretary Lutnick spoke truthfully for himself, and I know that my other colleagues, who I have great affection for, are going...",
+    "published_at": "2026-12-18T21:37:30Z",
+    "source_url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "748953fdd97933efade6",
+    "title": "Military pay on the line with NDAA fight. How much could troops lose?",
+    "summary": "The House on Wednesday rejected the $1.15 trillion National Defense Authorization Act (NDAA), which included a 5 to 6 percent increase in base pay for troops. And the stall could impact service members' annual raises for 2027. The lower chamber's version of the annual defense funding bill proposed a two-tiered raise system for troops based...",
+    "published_at": "2026-12-18T21:31:11Z",
+    "source_url": "https://thehill.com/policy/defense/6291657-congress-ndaa-military-pay-raise-consequences/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "96d240074f7cf90ba292",
+    "title": "Live updates: Senate aims to move flurry of legislation, nominations",
+    "summary": "The Senate rolls into the weekend with a long list of pending votes, from Trump administration nominees to several key pieces of legislation. Senate Majority Leader John Thune (R-S.D.) has said the upper chamber will stick around as long as it takes to accomplish its to-do list. First up, the farm bill, which passed 88-9....",
+    "published_at": "2026-12-18T21:03:09Z",
+    "source_url": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "80128ed93b5178222a7b",
+    "title": "GOP senator says he has votes to defeat Trump nominee who criticized McConnell over Jan. 6",
+    "summary": "Sen. Thom Tillis (R-N.C.) says he’s gathered enough Republican votes to defeat Nate Morris, President Trump’s nominee to serve as U.S. ambassador to Colombia. Morris previously accused former Senate GOP Leader Mitch McConnell (Ky.) of betraying President Trump by blaming him for the Jan. 6, 2021, riots. Tillis, who previously threatened to block Morris, says...",
+    "published_at": "2026-12-18T21:02:54Z",
+    "source_url": "https://thehill.com/homenews/senate/6291716-tillis-gathers-votes-defeat-morris/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "ac559cdb92aa846eb4d0",
+    "title": "Burchett claims Epstein bill he voted for may be 'unconstitutional'",
+    "summary": "Rep. Tim Burchett (R-Tenn.) is questioning whether the second law Congress passed to compel the release of files tied to convicted sex offender Jeffrey Epstein is constitutional, despite voting for the measure and to override President Trump’s recent veto. “I’m not a constitutional lawyer. I’m not even a lawyer,” Burchett said Thursday during an appearance...",
+    "published_at": "2026-12-18T19:53:30Z",
+    "source_url": "https://thehill.com/homenews/house/6291551-tim-burchett-jeffrey-epstein-files-trump-veto/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "91c454891cc7ce584493",
+    "title": "Report sheds new light on Omar's husband's eyebrow-raising asset declaration",
+    "summary": "The House Ethics Committee on Thursday released a report from the nonpartisan Office of Congressional Conduct (OCC) detailing an investigation into allegations that Rep. Ilhan Omar (D-Minn.) provided false financial disclosures to Congress, which the OCC recommended dismissing earlier this year. The OCC report shows that inflated financial figures reported by Omar were the resu",
+    "published_at": "2026-12-18T17:57:42Z",
+    "source_url": "https://thehill.com/homenews/house/6291148-omar-ethics-report-dismissed/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "007fc9988a9f7679bbf8",
     "title": "Schumer, Senate Dems lay out priorities for next Congress",
     "summary": "Senate Minority Leader Chuck Schumer (D-N.Y.) and Democratic leaders will speak with reporters Friday afternoon, seeking to lay out their plans for the next Congress. The party is poised to take control of the upper chamber next month, with Schumer set to take the reins as majority leader. Earlier this month, he outlined a three-part...",
@@ -15,15 +69,6 @@
     "published_at": "2026-12-18T16:07:10Z",
     "source_url": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
     "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "96d240074f7cf90ba292",
-    "title": "Live updates: Senate approves massive farm bill; FISA extension, nominations await votes",
-    "summary": "The Senate rolls into Friday with a long list of pending votes, from Trump administration nominees to several key pieces of legislation. Senate Majority Leader John Thune (R-S.D.) has said the upper chamber will stick around as long as it takes to accomplish its to-do list. First up, the farm bill, which passed 88-9. The...",
-    "published_at": "2026-12-18T15:57:14Z",
-    "source_url": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   },
   {
@@ -185,7 +230,7 @@
     "summary": "Democratic Sens. Mark Kelly (Ariz.) and Jon Ossoff (Ga.) introduced legislation Thursday to ban government officials from trading stocks, as Democrats say they will prioritize the issue when they take over Congress in January. Kelly and Ossoff’s Restore Trust in Government Act would prohibit members of Congress, the president, the vice president, Supreme Court justices...",
     "published_at": "2026-12-17T23:11:05Z",
     "source_url": "https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -1402,32 +1447,5 @@
     "source_url": "https://thehill.com/newsletters/this-week-on-the-hill/6276787-republicans-congress-majority-last-minute-priorities/",
     "source": "The Hill — Senate",
     "category": "國會動態"
-  },
-  {
-    "id": "39ce1771259abad6626f",
-    "title": "Emanuel on the filibuster: 'The status quo is unacceptable'",
-    "summary": "Rahm Emanuel, former U.S. ambassador to Japan, said Sunday that lawmakers should rethink the Senate filibuster, adding that the “status quo” of keeping the rule in place in the upper chamber “is unacceptable.” During his “Meet the Press” appearance Sunday, NBC News’s Kristen Welker asked Emanuel about his thoughts on the rule after former President...",
-    "published_at": "2026-12-13T21:35:23Z",
-    "source_url": "https://thehill.com/homenews/senate/6277351-rahm-emanuel-senate-filibuster/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "2897f94fe7e7af6f7eaf",
-    "title": "Greene suggests Trump is withholding signature on Epstein bill to protect 'friends'",
-    "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) suggested President Trump is dragging his feet on signing a second bill concerning the files related to deceased convicted sex offender Jeffrey Epstein because the president fears that further disclosures could potentially harm his “friends.” Greene weighed in on Sunday after Rep. Thomas Massie (R-Ky.), one of the bill’s...",
-    "published_at": "2026-12-13T21:13:07Z",
-    "source_url": "https://thehill.com/homenews/house/6277703-greene-claims-trump-protecting-friends/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "945d0e2a16e8ee9a53f6",
-    "title": "Kaine: US 'will live to regret' focus on Iran instead of China",
-    "summary": "Sen. Tim Kaine (D-Va.) on Sunday said the U.S. will “live to regret” its focus on Iran rather than China amid the artificial intelligence race and the scandal surrounding Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy who is accused of smuggling Nvidia chips to China. “Look, priorities is a question,” Kaine told...",
-    "published_at": "2026-12-13T19:29:47Z",
-    "source_url": "https://thehill.com/homenews/senate/6277518-kaine-china-ai-race/",
-    "source": "The Hill — Senate",
-    "category": "涉台／涉中"
   }
 ]
