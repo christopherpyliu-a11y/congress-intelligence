@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-19T22:02:24.006482+00:00",
+  "checked_at": "2026-12-20T00:51:58.528932+00:00",
   "last_window_days": 5,
-  "new_items": 3,
-  "retained_items": 162,
+  "new_items": 0,
+  "retained_items": 156,
   "sources": {
     "The Hill — House": {
       "ok": true,
-      "fetched": 13
+      "fetched": 12
     },
     "The Hill — Senate": {
       "ok": true,
