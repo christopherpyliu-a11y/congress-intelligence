@@ -1,11 +1,65 @@
 [
   {
+    "id": "bda529eb3f8d8ef9aa9e",
+    "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+    "summary": "The Senate unanimously passed several bills aimed at cracking down on China’s access to advanced AI chips Sunday in the wake of the Nvidia scandal. The bills cleared the chamber via unanimous consent early Sunday morning as part of an export control package. “Passing these bills is a critical step forward to ensure advanced American...",
+    "published_at": "2026-12-20T17:02:11Z",
+    "source_url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+    "source": "The Hill — Senate",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "56fc782ec785d8539880",
+    "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
+    "summary": "House Speaker Mike Johnson (R-La.) said that he voted for a recent bill aimed at releasing more files linked to convicted sex offender Jeffrey Epstein out of respect for “the equities of the House.” “We have to have justice for the people who perpetrated those crimes, but at the same time, we have to protect...",
+    "published_at": "2026-12-20T15:25:30Z",
+    "source_url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "6d29b8ba6c7cab2095e9",
+    "title": "Senate passes resolution banning sexual relationships between senators, staff",
+    "summary": "The Senate early Sunday unanimously passed a resolution banning sexual relationships between senators and staff. Sens. Katie Britt (R-Ala.) and Adam Schiff (D-Calif.) proposed the change to Senate workplace policies. Schiff said the change, which was approved unanimously, was a long overdue addition. \"Let’s show the world that the Senate is willing to bring our...",
+    "published_at": "2026-12-20T14:40:03Z",
+    "source_url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "89b6635dba506980293c",
+    "title": "The 5 Democrats who voted for the failed GOP-backed NDAA",
+    "summary": "Five Democrats voted in support of the massive Republican-backed $1.15 trillion National Defense Authorization Act (NDAA), which failed to pass in the upper chamber early Sunday morning. The senators who backed the bill were Democrats Jeanne Shaheen (N.H.), John Fetterman (Pa.), Sheldon Whitehouse (R.I.) and Senate Armed Services Committee Ranking Member Jack Reed (R.I.). Sen..",
+    "published_at": "2026-12-20T13:40:03Z",
+    "source_url": "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "c1ba7f841e2801e38e7a",
     "title": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
     "summary": "Senators voted through the night and into early Sunday morning to wrap up their work for the 119th Congress, passing several major bills and confirming a group of controversial nominees that were among President Trump’s highest priorities for the lame-duck session. After hours of little action on the Senate floor Saturday, which Democrats occupied by...",
     "published_at": "2026-12-20T11:00:00Z",
     "source_url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
     "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "38210395b8fe7f08b9b6",
+    "title": "Senate closes books on 2026, defense authorization left on cutting room floor",
+    "summary": "College sports bill, FISA stopgap headline final successes for GOP-led chamber",
+    "published_at": "2026-12-20T09:46:23Z",
+    "source_url": "https://rollcall.com/2026/12/20/senate-closes-books-on-2026-defense-authorization-left-on-cutting-room-floor",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "962f28a055abea70b2f6",
+    "title": "Short-term renewal of foreign data collection powers cleared",
+    "summary": "White House said next year's reauthorization bill will include revamp",
+    "published_at": "2026-12-20T09:20:44Z",
+    "source_url": "https://rollcall.com/2026/12/20/short-term-renewal-of-foreign-data-collection-powers-cleared",
+    "source": "Roll Call",
     "category": "國會動態"
   },
   {
@@ -20,7 +74,7 @@
   {
     "id": "3a4181916d82d2d9a105",
     "title": "Senate passes bipartisan health care package",
-    "summary": "The Senate in an early Sunday morning vote passed bipartisan health legislation that boosts price transparency, protects physician pay and reforms the business practices of pharmacy middlemen, sending it to President Trump's desk in the final days of the 119th Congress. The Health Care Extenders & Improvement Act passed through the upper chamber in the...",
+    "summary": "The Senate early Sunday morning passed bipartisan health legislation that boosts price transparency, protects physician pay and reforms the business practices of pharmacy middlemen, sending it to President Trump's desk in the final days of the 119th Congress. Sens. Bill Cassidy (R-La.), Mike Crapo (R-Idaho), Ron Wyden (D-Ore.) and Bernie Sanders (I-Vt.) introduced the Health...",
     "published_at": "2026-12-20T08:19:38Z",
     "source_url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
     "source": "The Hill — Senate",
@@ -29,7 +83,7 @@
   {
     "id": "99f68c5b7e59c85cbd87",
     "title": "Senate passes short-term FISA renewal measures",
-    "summary": "The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25 early Sunday morning. The legislation extends Section 702 of the Foreign Intelligence...",
+    "summary": "The Senate passed a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25 early Sunday morning. The legislation extends Section 702 of the Foreign Intelligence...",
     "published_at": "2026-12-20T08:15:19Z",
     "source_url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
     "source": "The Hill — Senate",
@@ -1347,78 +1401,6 @@
     "published_at": "2026-12-15T17:40:52Z",
     "source_url": "https://thehill.com/homenews/house/6282107-mike-johnson-house-break-notice-senate-action/",
     "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "1ff54c17ce41951a7d44",
-    "title": "Democrats test the power of Congress’ megaphone",
-    "summary": "Committee leaders have a soapbox, and they won’t be afraid to use it",
-    "published_at": "2026-12-15T15:38:12Z",
-    "source_url": "https://rollcall.com/2026/12/15/democrats-test-power-congress-megaphone",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "b8f9073a5d02c960637e",
-    "title": "Brown sworn in for remainder of Vance's Senate term",
-    "summary": "Sen. Sherrod Brown (D) was sworn in as Ohio's junior senator Tuesday morning, completing his two-year journey back to Capitol Hill after his 2024 ouster. Brown, 74, was escorted by Sen. Bernie Moreno (R-Ohio) and Democratic Sens. Patty Murray (Wash.) and Brian Schatz (Hawaii), and he was sworn in by Sen. Chuck Grassley (R-Iowa). Brown's...",
-    "published_at": "2026-12-15T15:08:31Z",
-    "source_url": "https://thehill.com/homenews/senate/6279720-brown-ohio-senate-sworn-in/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "977e6bd1fa80e190a8c9",
-    "title": "Watch live: Senate Banking Committee hears from top financial regulators",
-    "summary": "The Senate Banking Committee will hear from the heads of the nation's top financial regulatory agencies on Tuesday as lawmakers examine their approach to overseeing the banking industry. The hearing comes as the Trump administration moves to reshape federal oversight of the financial sector, including through changes to bank capital requirements and regulatory supervision. Fede",
-    "published_at": "2026-12-15T15:03:59Z",
-    "source_url": "https://thehill.com/homenews/senate/6281128-watch-live-senate-banking-committee-hears-from-top-financial-regulators/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "d828dca833a5ebdfd8d5",
-    "title": "Watch live: House convenes hearing on aviation safety, modernization",
-    "summary": "Aviation leaders will testify before the House Transportation and Infrastructure Committee on Tuesday morning as lawmakers face renewed pressure to address the nation's aging air traffic control system and aviation safety. Last month's nationwide ground stop highlighted vulnerabilities within the Federal Aviation Administration, adding urgency to Transportation Secretary Sean D",
-    "published_at": "2026-12-15T14:37:34Z",
-    "source_url": "https://thehill.com/policy/transportation/6280927-watch-live-house-transportation-hearing-faa-modernization-air-traffic-control-safety/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "eaa407ea2528c21d96dc",
-    "title": "GOP rep promises to 'have more discipline' after telling reporter to 'drop dead'",
-    "summary": "Rep. Dan Meuser (R-Pa.) says he regrets telling a reporter who confronted him about the war in Iran to \"drop dead\" during an interview on Capitol Hill. Meuser, as he was leaving the Capitol after a recent vote, was approached by a reporter for the left-leaning news site Zeteo. The journalist asked the Pennsylvania Republican...",
-    "published_at": "2026-12-15T14:12:58Z",
-    "source_url": "https://thehill.com/homenews/media/6280880-gop-rep-dan-meuser-iran-war-media-criticism/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "4ca2269c88fab77ec85f",
-    "title": "Ty Cobb predicts Lutnick will resign or be fired after testimony",
-    "summary": "Former White House lawyer Ty Cobb on Monday predicted that Commerce Secretary Howard Lutnick will either resign or be fired after he testifies on the Nvidia chip scandal before the Senate Banking Committee later this week. Cobb, in an interview with CNN's Erin Burnett on \"OutFront,\" cited the Commerce Department's handling of Nvidia's chip exports...",
-    "published_at": "2026-12-15T14:05:09Z",
-    "source_url": "https://thehill.com/homenews/administration/6280821-ty-cobb-howard-lutnick-commerce-nvidia-chip-scandal-analysis/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "6ef59a7bba669acbc589",
-    "title": "They bucked Trump. They’re leaving Congress with a warning for their party",
-    "summary": "‘When you shrink the tent, you get shellacked,’ Massie says",
-    "published_at": "2026-12-15T14:03:52Z",
-    "source_url": "https://rollcall.com/2026/12/15/republicans-who-bucked-trump-warn-party",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "c97c378b926cf7b22617",
-    "title": "Watch: House Republicans make remarks as clock ticks on year-end agenda",
-    "summary": "House Republican leaders will speak with reporters Tuesday morning as they navigate one of their final weeks in the House majority and race to advance their remaining priorities before the holiday recess. Lawmakers still have several items on their agenda, including the annual defense policy bill, renewal of a key foreign surveillance authority and legislation...",
-    "published_at": "2026-12-15T14:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6280846-watch-live-house-republicans-press-conference-lame-duck-session-final-week/",
-    "source": "The Hill — House",
     "category": "國會動態"
   }
 ]
