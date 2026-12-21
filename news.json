@@ -1,5 +1,32 @@
 [
   {
+    "id": "2130df48935e2f9eb527",
+    "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
+    "summary": "President Trump celebrated the ouster of the majority of Republican lawmakers who voted to impeach and convict him over allegations that he incited the Jan. 6, 2021, attack on the Capitol, calling the group “THE TRUMP GRAVEYARD.” “I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH...",
+    "published_at": "2026-12-20T23:13:31Z",
+    "source_url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "7d368977a451cfedcd7b",
+    "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
+    "summary": "Democrats have big legislative plans in the next Congress, when they’ll control both the House and Senate. But some are also worried about overpromising to voters in ways that could backfire in the next elections. The Democrats’ midterms message centered around vows to lower consumer costs and rein in political corruption, and party leaders say...",
+    "published_at": "2026-12-20T22:00:00Z",
+    "source_url": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "98fd1d683fcf6000195b",
+    "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
+    "summary": "The Senate confirmed President Trump’s pick for surgeon general, Nicole Saphier, on Sunday in a 50-47 vote, ending a nearly two-year vacancy after the upper chamber rejected previous nominees. Saphier, director of breast imaging at Memorial Sloan Kettering Cancer Center-Monmouth and a former Fox News contributor, is a strong advocate for Health and Human Services...",
+    "published_at": "2026-12-20T21:35:59Z",
+    "source_url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "470d8fb47e0dc177272e",
     "title": "These 7 senators voted to sink Trump nominee who attacked McConnell",
     "summary": "Seven Republican senators voted Sunday against President Trump’s pick for U.S. ambassador to Colombia following the nominee’s attacks against former Senate GOP Leader Mitch McConnell (R-Ky.). Republican Sens. Shelley Moore Capito (W.V.), Susan Collins (Maine), Joni Ernst (Iowa), Lisa Murkowski (Alaska), Thom Tillis (N.C.), Roger Wicker (Miss.) and John Curtis (Utah) voted to si",
@@ -28,8 +55,8 @@
   },
   {
     "id": "5b189530b4ed9a6c38ae",
-    "title": "Kennedy: Trump 'did not like the language' in part of the annual defense bill",
-    "summary": "Sen. John Kennedy (R-La.) on Sunday said President Trump did not approve of the language included by Democrats in the annual defense spending bill, which failed to pass in the Senate earlier in the morning. Senate Democrats and the White House held negotiations over the bill’s authorization for Trump to use military action against Iran....",
+    "title": "Kennedy: Trump 'did not like the language' Democrats proposed for the annual defense bill",
+    "summary": "Correction: A previous version of this story incorrectly described the National Defense Authorization Act that failed to pass the Senate on Saturday Sen. John Kennedy (R-La.) on Sunday said President Trump did not approve of the language Democrats hoped to include in the annual defense spending bill, which failed to pass in the Senate earlier...",
     "published_at": "2026-12-20T17:36:32Z",
     "source_url": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
     "source": "The Hill — Senate",
@@ -118,8 +145,8 @@
   },
   {
     "id": "3a4181916d82d2d9a105",
-    "title": "Senate passes bipartisan health care package",
-    "summary": "The Senate early Sunday morning passed bipartisan health legislation that boosts price transparency, protects physician pay and reforms the business practices of pharmacy middlemen, sending it to President Trump's desk in the final days of the 119th Congress. Sens. Bill Cassidy (R-La.), Mike Crapo (R-Idaho), Ron Wyden (D-Ore.) and Bernie Sanders (I-Vt.) introduced the Health...",
+    "title": "Senate passes bipartisan healthcare package",
+    "summary": "The Senate early Sunday morning passed bipartisan health legislation that boosts price transparency, protects physician pay and reforms the business practices of pharmacy middlemen, sending it to President Trump’s desk in the final days of the 119th Congress. Sens. Bill Cassidy (R-La.), Mike Crapo (R-Idaho), Ron Wyden (D-Ore.) and Bernie Sanders (I-Vt.) introduced the Health...",
     "published_at": "2026-12-20T08:19:38Z",
     "source_url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
     "source": "The Hill — Senate",
@@ -128,10 +155,10 @@
   {
     "id": "99f68c5b7e59c85cbd87",
     "title": "Senate passes short-term FISA renewal measures",
-    "summary": "The Senate passed a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25 early Sunday morning. The legislation extends Section 702 of the Foreign Intelligence...",
+    "summary": "The Senate passed a House-brokered bill to renew the nation’s warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes in the 119th Congress. Senators passed the bill 73-25 early Sunday morning. The legislation extends Section 702 of the Foreign Intelligence...",
     "published_at": "2026-12-20T08:15:19Z",
     "source_url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -1274,51 +1301,6 @@
     "summary": "The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules. The bill's passage came less than a week after the House rejected the measure on...",
     "published_at": "2026-12-16T01:49:47Z",
     "source_url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "e9e962ccc9c1bf031b6d",
-    "title": "These 4 Republicans tanked defense policy bill on House floor",
-    "summary": "Four House Republicans on Tuesday broke with their party to block a massive $1.15 trillion defense policy bill from advancing, leaving GOP leaders with just days to salvage it before lawmakers leave Washington for the holidays. GOP Reps. Tim Burchett (Tenn.), Victoria Spartz (Ind.), Thomas Massie (Ky.) and Warren Davidson (Ohio) joined Democrats in voting...",
-    "published_at": "2026-12-16T00:05:03Z",
-    "source_url": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "1315d44dabe4e3ffaa16",
-    "title": "Live updates: Trump wraps G20 with press conference; House pulls FISA vote, advances college sports bill, tanks NDAA",
-    "summary": "President Trump wrapped up the Group of 20 Summit's final group working session on Tuesday afternoon, announcing in closing remarks the creation of a \"Doral Declaration,\" named for the summit's location. Trump said the declaration “outlines some of the key issues we have discussed over the past few days: affirm the mutual role of the...",
-    "published_at": "2026-12-15T23:28:09Z",
-    "source_url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "e40922bd4bf3805d2294",
-    "title": "College sports bill narrowly clears key House hurdle",
-    "summary": "House Republicans voted in favor of a procedural rule on the Protect College Sports Act (PCSA) Tuesday, injecting new life into a landmark piece of legislation that seeks to regulate the exploding business of college sports after a last-minute push by GOP leadership and President Trump. The agreement to proceed to debate sets up a...",
-    "published_at": "2026-12-15T22:21:45Z",
-    "source_url": "https://thehill.com/homenews/house/6283316-house-passes-pcsa-procedural-rule/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "8f5588852a4ab26d9d52",
-    "title": "Senate Democrats unveil bill to tax AI data centers",
-    "summary": "A pair of Senate Democrats unveiled a new bill to tax the energy use of AI data centers \"to invest in workers and families,” according to a press release, amid growing calls to regulate the emerging technology. The Tax AI Data Centers Act, proposed by Sens. Elizabeth Warren (D-Mass.) and Lisa Blunt Rochester (D-Del.), as...",
-    "published_at": "2026-12-15T22:00:30Z",
-    "source_url": "https://thehill.com/homenews/senate/6283221-democrats-unveil-ai-data-center-tax/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "a7fe4360a26c40b9567e",
-    "title": "House fails to advance $1.15 trillion defense policy bill",
-    "summary": "A band of conservative rebels blocked the massive $1.15 trillion National Defense Authorization Act (NDAA) from advancing, after a similar revolt last week stalled the bill. The lower chamber in a 216-212 vote failed to advance a procedural rule governing the NDAA, which would have teed up a debate and a final vote on the...",
-    "published_at": "2026-12-15T21:56:25Z",
-    "source_url": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/",
     "source": "The Hill — House",
     "category": "國會動態"
   }
