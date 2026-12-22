@@ -1,5 +1,86 @@
 [
   {
+    "id": "53f588151cc0bff5c733",
+    "title": "Boebert resigns immediately from Congress",
+    "summary": "Rep. Lauren Boebert (R-Colo.), who lost her reelection bid last month, announced on Monday that she’s resigning immediately from Congress so she could pivot to the private sector. “The purpose of my resignation is to prove what I’ve always said. I’m not here to siphon money from the taxpayers, and I’m going to return...",
+    "published_at": "2026-12-21T22:52:04Z",
+    "source_url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "7bec871abb26844d30d6",
+    "title": "Andrews keeps some Graham staffers on her Senate payroll",
+    "summary": "Sen.-elect Annie Andrews (D-S.C.) announced Monday she would be keeping some staff members who served under late Sen. Lindsey Graham (R-S.C.) and outgoing Sen. Darline Graham (R-S.C.) for her new Senate offices. “I said the day after the election that my top priority is to build the most effective Senate office and the best constituent...",
+    "published_at": "2026-12-21T22:14:14Z",
+    "source_url": "https://thehill.com/homenews/senate/6295708-annie-andrews-graham-senate-staff/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "6d3ee4fe639d457d1922",
+    "title": "House passes chip export bills, sending to Trump’s desk",
+    "summary": "The House unanimously passed a package of bills Monday cracking down on advanced chip sales to China, sending the measures to President Trump’s desk. Lawmakers approved the export control measures under suspension of the rules, which requires a two-thirds majority. The package passed 331-0, with 101 members not voting. \"Tonight marks the American people sending...",
+    "published_at": "2026-12-21T21:53:47Z",
+    "source_url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+    "source": "The Hill — House",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "2a9c70a96b1706e3703c",
+    "title": "Slotkin accuses Trump of sidestepping congressional oversight on $6B arms sale to Israel",
+    "summary": "Sen. Elissa Slotkin (D-Mich.) went after President Trump for a reported $6 billion in arms sales to Israel, saying that no president “should be bypassing Congress to arm another government.” “I oppose President Trump’s decision to steamroll Congress’s oversight role by sending $6 billion in weapons to Israel -- and $119 million in weapons to...",
+    "published_at": "2026-12-21T21:21:52Z",
+    "source_url": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "f72afbe4409ec1ba7547",
+    "title": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
+    "summary": "Rep. Gregory Meeks (D-N.Y.), incoming chair of the House Foreign Affairs Committee, accused the Trump administration officials of plotting a U.S. military operation in Cuba, calling it “illegal and unnecessary.” “Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth’s failed war of choice in the Middle East continues to weigh...",
+    "published_at": "2026-12-21T20:45:56Z",
+    "source_url": "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "77ef7f3b7a5358dcc0a8",
+    "title": "Chips export package cleared for Trump's signature",
+    "summary": "Bill combines measures that seek to counter China AI push",
+    "published_at": "2026-12-21T18:40:20Z",
+    "source_url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+    "source": "Roll Call",
+    "category": "涉台／涉中"
+  },
+  {
+    "id": "3138b7fd1dbc73a016fc",
+    "title": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
+    "summary": "Minnesota Gov.-elect Amy Klobuchar (D) unveiled her pick to replace her in the Senate on Monday, choosing Rep. Kelly Morrison (D-Minn.). Morrison, whose district covers the west and southern suburbs of Minneapolis, has served in the House since 2025. During her short stint in the lower chamber, she became one of the founding members of...",
+    "published_at": "2026-12-21T18:21:24Z",
+    "source_url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "694dde2a93e5ec98bc10",
+    "title": "Mississippi lands bill rejected amid united Democratic opposition",
+    "summary": "Bill sought to convey national forest lands to state agency for a planned resort",
+    "published_at": "2026-12-21T18:10:51Z",
+    "source_url": "https://rollcall.com/2026/12/21/mississippi-lands-bill-rejected-amid-united-democratic-opposition",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
+    "id": "d8cc6626fa2bc5cd99db",
+    "title": "FEC has a quorum again after Senate confirms new GOP members",
+    "summary": "Agency faces backlog of more than 300 cases, acting chair said last month",
+    "published_at": "2026-12-21T17:55:08Z",
+    "source_url": "https://rollcall.com/2026/12/21/fec-has-a-quorum-again-after-senate-confirms-new-gop-members",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "b163ae4a14ef91d5707a",
     "title": "Congress sends bill to build Colorado water pipeline to Trump's desk after past veto",
     "summary": "The House on Monday sent to President Trump’s desk a bill that seeks to aid construction of water infrastructure in Colorado. While Trump vetoed a similar bill last year, Rep. Lauren Boebert (R-Colo.) says it now has his approval. The House approved the Finish the Arkansas Valley Conduit Act, which was already passed by the...",
@@ -36,6 +117,15 @@
     "category": "國會動態"
   },
   {
+    "id": "347b0f08115ee1a32bb5",
+    "title": "Weather forecasting modernization bill on way to becoming law",
+    "summary": "Funds directed to weather radio transmitters and emergency alerts",
+    "published_at": "2026-12-21T16:44:44Z",
+    "source_url": "https://rollcall.com/2026/12/21/weather-forecasting-modernization-bill-on-way-to-becoming-law",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "75278955586173197761",
     "title": "Stevens declines to answer if El-Sayed would be a good president",
     "summary": "Outgoing Rep. Haley Stevens (D-Mich.) declined to answer if she believed Sen.-elect Abdul El-Sayed (D-Mich.) would make a good future president amid speculation about progressives who could potentially launch a bid for the White House. “I'm still waiting to see what kind of senator he's going to be,” Stevens, who lost her 2026 Democratic primary...",
@@ -46,7 +136,7 @@
   },
   {
     "id": "62d6d05f35bce1f8cac0",
-    "title": "NDAA left aside as Senate fails to reach deal: Join the live discussion",
+    "title": "NDAA left aside as Senate fails to reach deal",
     "summary": "The Senate managed to finish work early Sunday morning on legislation regulating college sports, a bill putting new export controls in place on chips and new surveillance authorities for the government. It also completed a host of confirmations for President Trump on the way out the door. What it couldn't do was reach a final...",
     "published_at": "2026-12-21T14:48:04Z",
     "source_url": "https://thehill.com/homenews/editors-call/6294342-senate-fails-to-pass-ndaa-what-comes-next-2027-live-discussion/",
@@ -1140,168 +1230,6 @@
     "published_at": "2026-12-17T00:44:10Z",
     "source_url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "9021c3ccab9f8b803c14",
-    "title": "House passes three-month FISA renewal",
-    "summary": "Measure faces potential opposition in Senate",
-    "published_at": "2026-12-16T23:44:29Z",
-    "source_url": "https://rollcall.com/2026/12/16/house-passes-three-month-fisa-extension",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "4a0caa78035d47b67b7e",
-    "title": "Air safety bill responding to DCA crash goes to White House",
-    "summary": "Measure given stand-alone vote; had been included in stalled NDAA",
-    "published_at": "2026-12-16T23:19:12Z",
-    "source_url": "https://rollcall.com/2026/12/16/air-safety-bill-responding-to-dca-crash-goes-to-white-house",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "a96fa5e08ca4287805f0",
-    "title": "Lutnick takes defiant tone as he prepares to face Senate",
-    "summary": "Commerce Secretary Howard Lutnick is striking a defiant tone, fiercely defending his agency’s — and his own — record on enforcing chip export controls as the Trump administration official braces for tough questions from the Senate Banking Committee on Thursday. From a series of social media posts firing back at critics to pointing the finger...",
-    "published_at": "2026-12-16T23:05:55Z",
-    "source_url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "2ca50d677c0e9ca65261",
-    "title": "House GOP surprise provision puts college sports bill in Senate jeopardy",
-    "summary": "The House shocked Capitol Hill this week by approving a controversial bill to grant the NCAA antitrust protection. But in doing so, it complicated the measure’s passage through the Senate by adding another controversial element: language that caps the percentage of students who are not U.S. citizens who can be on a specific roster. That...",
-    "published_at": "2026-12-16T22:02:40Z",
-    "source_url": "https://thehill.com/policy/sports-gaming/6286165-roster-international-student-cap/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "06b67f7c02a67d1710aa",
-    "title": "Ethics panel finds Cuellar violated House rules in accepting foreign payments",
-    "summary": "The House Ethics Committee announced Wednesday that Rep. Henry Cuellar (D-Texas) violated House rules for his role in accepting foreign payments to his wife’s business ventures. The bipartisan committee charged Cuellar with four specific violations — three related to accepting foreign gifts and one related to financial disclosure infractions. It recommended censuring the vetera",
-    "published_at": "2026-12-16T20:54:41Z",
-    "source_url": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "6c6a6ae4a1a6ec5c808e",
-    "title": "McCarthy 'sure' China has spies in Congress",
-    "summary": "Former House Speaker Kevin McCarthy (R-Calif.) said he’s certain China has spies in Congress while arguing for continuing bipartisan cooperation on countering Beijing during the next Congress. “The CCP [Chinese Communist Party], they spend more money in spying business than any other country,” McCarthy told the House Select Committee on China on Wednesday. “They are...",
-    "published_at": "2026-12-16T20:42:37Z",
-    "source_url": "https://thehill.com/homenews/house/6285800-mccarthy-china-spies-congress/",
-    "source": "The Hill — House",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "4a34cb674e6a10fae0e0",
-    "title": "Watch live: Massie speaks as clock ticks for Trump move on second Epstein files bill",
-    "summary": "Rep. Thomas Massie (R-Ky.) will speak with reporters Wednesday as the deadline for President Trump to take action on the Epstein Files Transparency Act II inches closer. Trump has until the end of the day to veto or sign the bill. Without action, the legislation aimed at forcing the release of more records related to...",
-    "published_at": "2026-12-16T20:32:15Z",
-    "source_url": "https://thehill.com/homenews/house/6285601-watch-live-thomas-massie-epstein-files-transparency-act-2-press-conference/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "34f8d94c28ddd9a7a169",
-    "title": "Alaska closes probe into Senate race over Peltola ‘spoiler’ candidate report",
-    "summary": "Alaska authorities announced Wednesday they closed a probe into the Last Frontier’s Senate race after controversy about two rival candidates with the same name. The Alaska Department of Public Safety and the Alaska Department of Law announced Wednesday that they’d found no evidence that laws were broken when a candidate, Dan J. Sullivan, appeared on...",
-    "published_at": "2026-12-16T20:27:11Z",
-    "source_url": "https://thehill.com/regulation/court-battles/6285789-alaska-senate-peltola-probe-closed/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "4840a833f9675c3f9726",
-    "title": "Majority of voters lack confidence new Congress will improve their lives: Poll",
-    "summary": "Most voters lack confidence that the new Congress will enact changes to make their lives better, a new survey found, showing that the new Democratic majority has a long way to go to win voters’ trust. Just 6 percent of voters are very confident that the new Congress will improve their lives, according to a...",
-    "published_at": "2026-12-16T20:25:17Z",
-    "source_url": "https://thehill.com/the-120/6285739-voter-trust-new-congress/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "6c4882302175452b4519",
-    "title": "Impact on hockey programs could send college sports bill to penalty box",
-    "summary": "Some Senate GOP puckheads slam House’s cap in international players",
-    "published_at": "2026-12-16T19:07:59Z",
-    "source_url": "https://rollcall.com/2026/12/16/impact-on-hockey-programs-could-send-college-sports-bill-to-penalty-box",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "b352448f6f0c86ba59dd",
-    "title": "Senate panel weighs risks of Supreme Court expansion",
-    "summary": "A Senate Judiciary Committee panel on Wednesday will examine proposals to expand the Supreme Court and the potential consequences of adding more justices. The hearing comes as Democrats prepare to take control of the Senate in January and renew calls for changes to the high court, including expanding its membership and imposing term limits. Republicans...",
-    "published_at": "2026-12-16T19:00:47Z",
-    "source_url": "https://thehill.com/homenews/senate/6285367-watch-live-senate-judiciary-panel-supreme-court-expansion/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "e32d225a124256ed6c00",
-    "title": "Watch: Senate unveils official McConnell portrait",
-    "summary": "The Senate will unveil a portrait of Sen. Mitch McConnell (R-Ky.) Wednesday, honoring the longtime lawmaker as he prepares to leave the chamber after more than four decades. McConnell, 84, announced he would not seek reelection in 2025, citing the demands of service and the need for generational change. His retirement comes after a series...",
-    "published_at": "2026-12-16T18:54:59Z",
-    "source_url": "https://thehill.com/homenews/6285366-watch-live-senate-mitch-mcconnell-portrait-unveiling/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "dfe4224e40243723fd77",
-    "title": "Jim Jordan rounds out top GOP committee posts",
-    "summary": "New ranking members on Administration, Rules replace GOP chairs who lost reelection",
-    "published_at": "2026-12-16T18:52:17Z",
-    "source_url": "https://rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "a57c737346a1b79ce340",
-    "title": "Abortion provider group breaks with allies over Democratic legislation",
-    "summary": "The National Abortion Federation (NAF) is breaking with other major reproductive rights groups and opposing Democratic legislation to guarantee access to abortion, arguing it doesn't go far enough. The announcement from the NAF, which represents abortion providers, shows cracks in the abortion rights movement that could complicate efforts to take advantage of new Democratic maj",
-    "published_at": "2026-12-16T18:44:59Z",
-    "source_url": "https://thehill.com/policy/healthcare/6285319-abortion-rights-groups-split-democrats/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "22f2f0d0388660a5dd5e",
-    "title": "Jeffries lays out 'AI Bill of Rights' as Democrats jockey over technology's jurisdiction",
-    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) and a group of House lawmakers on Tuesday laid out Democrats' priorities for artificial intelligence policy in the next Congress, though questions remain over which panels will have jurisdiction to regulate the technology. Jeffries, the likely next Speaker, on Tuesday announced the AI Bill of Rights, written by the...",
-    "published_at": "2026-12-16T18:33:35Z",
-    "source_url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "7fccef9db08c4bc7517c",
-    "title": "Brown defeats Bennet to become next chair of Agriculture Committee",
-    "summary": "Sen. Sherrod Brown (D-Ohio) on Wednesday defeated Sen. Michael Bennet (D-Colo.) in an internal power struggle to become the next chair of the Senate Agriculture Committee, a prestigious job for which Bennet was supposed to be next in line. Brown, who lost his 18 years of Senate seniority when he lost his reelection bid in...",
-    "published_at": "2026-12-16T18:29:51Z",
-    "source_url": "https://thehill.com/homenews/senate/6281907-sherrod-brown-senate-agriculture-committee-chair/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "af09b27b5e1f8f607e3c",
-    "title": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework",
-    "summary": "Plans include regulation of frontier models, preserving local control over data centers",
-    "published_at": "2026-12-16T18:22:25Z",
-    "source_url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
-    "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "06df43a84b9fca52a262",
-    "title": "McBride says she's 'living rent free in' Mace's mind after last floor speech mention",
-    "summary": "Rep. Sarah McBride (D-Del.) struck back at outgoing Rep. Nancy Mace after the South Carolina Republican took a verbal jab at her during Mace's farewell address on the House floor. “The soon-to-be former representative from South Carolina is talking about me in her farewell speech,” McBride wrote Tuesday on the social platform X. “As she...",
-    "published_at": "2026-12-16T18:21:28Z",
-    "source_url": "https://thehill.com/homenews/house/6285332-mace-farewell-speech-transgender-jab/",
-    "source": "The Hill — House",
     "category": "國會動態"
   }
 ]
