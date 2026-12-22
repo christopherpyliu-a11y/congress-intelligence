@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-22T00:26:10.509688+00:00",
+  "checked_at": "2026-12-22T07:29:32.929983+00:00",
   "last_window_days": 5,
-  "new_items": 10,
-  "retained_items": 137,
+  "new_items": 1,
+  "retained_items": 133,
   "sources": {
     "The Hill — House": {
       "ok": true,
@@ -14,11 +14,11 @@
     },
     "Roll Call": {
       "ok": true,
-      "fetched": 22
+      "fetched": 21
     },
     "Defense News — Congress": {
-      "ok": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "fetched": 6
     },
     "Politico — Congress": {
       "ok": false,

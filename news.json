@@ -36,6 +36,15 @@
     "category": "國會動態"
   },
   {
+    "id": "1f3626d16490e55fe0cb",
+    "title": "US House adopts ban on prediction markets for war and terrorism",
+    "summary": "If signed into law, the legislation would impose blanket prohibitions on some of the most controversial prediction markets without addressing markets for sports.",
+    "published_at": "2026-12-21T20:53:35Z",
+    "source_url": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+    "source": "Defense News — Congress",
+    "category": "國會動態"
+  },
+  {
     "id": "f72afbe4409ec1ba7547",
     "title": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
     "summary": "Rep. Gregory Meeks (D-N.Y.), incoming chair of the House Foreign Affairs Committee, accused the Trump administration officials of plotting a U.S. military operation in Cuba, calling it “illegal and unnecessary.” “Even as [President] Trump, [Secretary of State Marco] Rubio and [Defense Secretary Pete] Hegseth’s failed war of choice in the Middle East continues to weigh...",
@@ -1185,51 +1194,6 @@
     "published_at": "2026-12-17T11:00:00Z",
     "source_url": "https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief/",
     "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ba4d8338857a2ef837f2",
-    "title": "House passes veteran benefit bill that previously divided veterans groups",
-    "summary": "The House on Wednesday passed a massive compromise bill designed to extend benefits and compensation for veterans, families and caregivers, legislation that divided veterans groups earlier this year. The package, renamed the Major Richard Star Take Care of America’s Veterans Act, was brought to the floor under a fast-track process known as suspension of the...",
-    "published_at": "2026-12-17T04:29:26Z",
-    "source_url": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "88d4265fc72529fb1d7b",
-    "title": "House rejects $1.15 trillion annual defense policy bill for a third time",
-    "summary": "The House on Wednesday rejected the massive $1.15 trillion National Defense Authorization Act (NDAA) for a third time, marking the bill’s near-certain death in the lower chamber. The bill failed in a vote of 216-205. Four Democrats voted \"yes,\" and 15 Republicans voted \"no.\" It was brought to the floor under a fast-track process known...",
-    "published_at": "2026-12-17T03:41:09Z",
-    "source_url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "14d6225a283ad3b5d0d6",
-    "title": "House votes to extend FISA 702 after Democrats strike deal",
-    "summary": "The House voted to extend the nation’s warrantless spy powers after Democrats struck a deal with the White House to disclose how it's been using Justice Department funds to make settlement payments to allies. The bill passed in a 333-88 vote, extending Section 702 of the Foreign Intelligence Surveillance Act (FISA) until June 17, 2027....",
-    "published_at": "2026-12-17T03:36:41Z",
-    "source_url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "1cdfb4124e4e0681328f",
-    "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-    "summary": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.",
-    "published_at": "2026-12-17T01:20:54Z",
-    "source_url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-    "source": "Defense News — Congress",
-    "category": "國會動態"
-  },
-  {
-    "id": "d2a2fdf19b72cbfbb69b",
-    "title": "NDAA is knocked down again in the House",
-    "summary": "Vote was third attempt to pass the bill in the House in recent weeks; next steps unclear",
-    "published_at": "2026-12-17T00:44:10Z",
-    "source_url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
-    "source": "Roll Call",
     "category": "國會動態"
   }
 ]
