@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-23T02:12:37.517067+00:00",
+  "checked_at": "2026-12-23T09:50:29.158732+00:00",
   "last_window_days": 5,
   "new_items": 1,
-  "retained_items": 99,
+  "retained_items": 97,
   "sources": {
     "The Hill — House": {
       "ok": true,
@@ -14,7 +14,7 @@
     },
     "Roll Call": {
       "ok": true,
-      "fetched": 15
+      "fetched": 14
     },
     "Defense News — Congress": {
       "ok": true,
