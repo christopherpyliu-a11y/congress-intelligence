@@ -1,5 +1,32 @@
 [
   {
+    "id": "ff59b12d0f6be35bc1e9",
+    "title": "Manfred tells Congress MLB is losing money, defends proposed salary cap",
+    "summary": "MLB Commissioner Rob Manfred defended league owners’ push to institute a player salary cap on Wednesday, writing to Capitol Hill lawmakers the league has been losing money for several years. In a 25-page letter to a dozen House Democrats, Manfred wrote MLB “has operated at a loss for the last seven seasons.” While the commissioner...",
+    "published_at": "2026-12-23T22:22:18Z",
+    "source_url": "https://thehill.com/policy/sports-gaming/6300517-manfred-defends-mlb-salary-cap/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "eb984cffd3fc26c939b9",
+    "title": "Slotkin proposes age cap, term limits for Supreme Court justices",
+    "summary": "Sen. Elissa Slotkin (D-Mich.) proposed a new bill focused on adding term limits and age caps for justices on the Supreme Court. The Reform the Court Act would establish 18-year term limits and a forced retirement age of 75 for the high court justices. It would also require that nominations to the bench happen in...",
+    "published_at": "2026-12-23T19:08:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6299859-elissa-slotkin-age-cap-term-limits-supreme-court-justices/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "d9a2cc7a200985b37d6b",
+    "title": "New home sales hit 4-year low as Democrats prepare to take over Congress",
+    "summary": "Sales of new homes hit a four-year low in November, as high mortgage rates stall the housing market and prospective homebuyers grapple with affordability concerns. Sales of new single-family houses were at an annual rate of 562,000 last month, the Census Bureau reported Wednesday. That marked an 11.1-percent decline from October and was 25.8 percent...",
+    "published_at": "2026-12-23T19:00:56Z",
+    "source_url": "https://thehill.com/business/6299768-new-home-sales-four-year-low/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "df39c2917a82a17c02e8",
     "title": "Senate Republican warns Trump on Cuba: No 'imminent threat'",
     "summary": "Sen. Jerry Moran (R-Kan.) warned President Trump against striking Cuba without congressional authorization, saying the island nation does not pose an “imminent threat” to U.S. national security. “There is no indication that Cuba poses an imminent threat to the U.S. Until a case has been made that Cuba directly threatens the safety of Americans, military...",
@@ -672,105 +699,6 @@
     "published_at": "2026-12-18T23:00:55Z",
     "source_url": "https://thehill.com/policy/healthcare/6292114-rand-paul-blocks-insulin-act/",
     "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "1bc393ab3e29792c21a5",
-    "title": "House set to ban member-staff relationships, install proxy voting for new parents",
-    "summary": "House Democrats unveiled a package of new rules Friday governing the next Congress, including a controversial provision empowering new parents to vote remotely and a novel ban on romantic relationships between lawmakers and aides. The new rules are the product of weeks of discussions between members of the Rules Committee, led by Rep. Jim McGovern...",
-    "published_at": "2026-12-18T22:25:10Z",
-    "source_url": "https://thehill.com/homenews/house/6292051-house-democrats-unveil-new-rules/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "515b76b91b2a737842fa",
-    "title": "Retiring House Republican leaves door open on run for statewide office in Texas",
-    "summary": "House Budget Committee Chair Jodey Arrington (R-Texas), who announced his retirement from Congress last year, suggested he could run for statewide office in the future. “I’m not shutting the door on running for office statewide in Texas. I started in the governor’s office with George W. Bush, and that is still my most cherished experience...",
-    "published_at": "2026-12-18T22:17:12Z",
-    "source_url": "https://thehill.com/homenews/state-watch/6291945-retiring-jodey-arrington-texas-statewide-office/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "daaf0a1d24bc52b00957",
-    "title": "Senate digs in for long working weekend as Democrats seek to run out the clock",
-    "summary": "Senate Republican leaders are gearing up for a possible unscheduled long working weekend that could run deep into next week, threatening to bump up against the holidays if Democrats don’t cede some procedural time to finish up a lengthy to-do list before the Senate adjourns for the end of the 119th Congress. Senate Majority Leader...",
-    "published_at": "2026-12-18T22:13:01Z",
-    "source_url": "https://thehill.com/homenews/senate/6291874-senate-republicans-threaten-long-weekend/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "f04a8ef173c204f6e4b3",
-    "title": "Jeffries lays out early Dem agenda with focus on affordability",
-    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Friday laid out the Democrats’ early legislative agenda for the 120th Congress, unveiling a 15-point plan focused heavily on reducing consumer costs. In a call with fellow House Democrats, Jeffries said Democrats will use the first 100 hours of the new Congress to focus on three issues: reversing...",
-    "published_at": "2026-12-18T22:06:52Z",
-    "source_url": "https://thehill.com/homenews/house/6291974-jeffries-democrats-120th-congress-first-100-hours/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "18bbbd175da6d0f4079f",
-    "title": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
-    "summary": "White House economic adviser Kevin Hassett defended Commerce Secretary Howard Lutnick on Thursday, after the Cabinet official deflected questions during a Senate hearing over Nvidia’s advanced AI chips making their way to China. “Secretary Lutnick spoke truthfully for himself, and I know that my other colleagues, who I have great affection for, are going to...",
-    "published_at": "2026-12-18T21:37:30Z",
-    "source_url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
-    "source": "The Hill — Senate",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "748953fdd97933efade6",
-    "title": "Military pay on the line with NDAA fight. How much could troops lose?",
-    "summary": "The House on Wednesday rejected the $1.15 trillion National Defense Authorization Act (NDAA), which included a 5 to 6 percent increase in base pay for troops. And the stall could impact service members' annual raises for 2027. The lower chamber's version of the annual defense funding bill proposed a two-tiered raise system for troops based...",
-    "published_at": "2026-12-18T21:31:11Z",
-    "source_url": "https://thehill.com/policy/defense/6291657-congress-ndaa-military-pay-raise-consequences/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "96d240074f7cf90ba292",
-    "title": "Live updates: Senate aims to move flurry of legislation, nominations",
-    "summary": "The Senate rolls into the weekend with a long list of pending votes, from Trump administration nominees to several key pieces of legislation. Senate Majority Leader John Thune (R-S.D.) has said the upper chamber will stick around as long as it takes to accomplish its to-do list. First up, the farm bill, which passed 88-9....",
-    "published_at": "2026-12-18T21:03:09Z",
-    "source_url": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "80128ed93b5178222a7b",
-    "title": "GOP senator says he has votes to defeat Trump nominee who criticized McConnell over Jan. 6",
-    "summary": "Sen. Thom Tillis (R-N.C.) says he’s gathered enough Republican votes to defeat Nate Morris, President Trump’s nominee to serve as U.S. ambassador to Colombia. Morris previously accused former Senate GOP Leader Mitch McConnell (Ky.) of betraying President Trump by blaming him for the Jan. 6, 2021, riots. Tillis, who previously threatened to block Morris, says...",
-    "published_at": "2026-12-18T21:02:54Z",
-    "source_url": "https://thehill.com/homenews/senate/6291716-tillis-gathers-votes-defeat-morris/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ac559cdb92aa846eb4d0",
-    "title": "Burchett claims Epstein bill he voted for may be 'unconstitutional'",
-    "summary": "Rep. Tim Burchett (R-Tenn.) is questioning whether the second law Congress passed to compel the release of files tied to convicted sex offender Jeffrey Epstein is constitutional, despite voting for the measure and to override President Trump’s recent veto. “I’m not a constitutional lawyer. I’m not even a lawyer,” Burchett said Thursday during an appearance...",
-    "published_at": "2026-12-18T19:53:30Z",
-    "source_url": "https://thehill.com/homenews/house/6291551-tim-burchett-jeffrey-epstein-files-trump-veto/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "91c454891cc7ce584493",
-    "title": "Report sheds new light on Omar's husband's eyebrow-raising asset declaration",
-    "summary": "The House Ethics Committee on Thursday released a report from the nonpartisan Office of Congressional Conduct (OCC) detailing an investigation into allegations that Rep. Ilhan Omar (D-Minn.) provided false financial disclosures to Congress, which the OCC recommended dismissing earlier this year. The OCC report shows that inflated financial figures reported by Omar were the resu",
-    "published_at": "2026-12-18T17:57:42Z",
-    "source_url": "https://thehill.com/homenews/house/6291148-omar-ethics-report-dismissed/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "e2c7a08164070e1d742a",
-    "title": "Last call for last words in the 119th Congress",
-    "summary": "With a large class of newcomers arriving soon, the farewell speeches are flowing",
-    "published_at": "2026-12-18T17:47:15Z",
-    "source_url": "https://rollcall.com/2026/12/18/last-call-for-last-words-in-the-119th-congress",
-    "source": "Roll Call",
     "category": "國會動態"
   }
 ]
