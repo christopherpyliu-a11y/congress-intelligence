@@ -1,5 +1,41 @@
 [
   {
+    "id": "ec502bf0b4c26aaec471",
+    "title": "Senate Democrats question 'sudden, secretive, and unprecedented' Red Cross headquarters deal",
+    "summary": "Two Senate Democrats are demanding answers after the Trump administration said it would sell the American Red Cross headquarters to the foundation for President Trump’s library, which is managed by his family. Sens. Richard Blumenthal (D-Conn.) and Adam Schiff (D-Calif.) wrote a letter to Trump’s son, Eric Trump, questioning whether the potential sale was the...",
+    "published_at": "2026-12-24T12:41:42Z",
+    "source_url": "https://thehill.com/homenews/senate/6300975-senators-question-red-cross-headquarters-deal/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "991de191c3f6592077d8",
+    "title": "These 5 Republicans are exiting the House. They’ll be remembered for their disruptions",
+    "summary": "The 119th Congress included a number of political firebrands and outspoken lawmakers who repeatedly challenged GOP leadership and kept the House on edge. For Speaker Mike Johnson (R-La.), juggling a razor-thin majority often meant navigating the demands of these members, who were unafraid to break with their party. As this Congress comes to a close,...",
+    "published_at": "2026-12-24T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/house/6298925-gop-firebrands-exit-house/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "14cc5f0e36ea0f315bfe",
+    "title": "House GOP fumes at Ted Cruz’s hardball tactics",
+    "summary": "House Republicans are fuming at Sen. Ted Cruz (R-Texas), livid at his repeated attempts to pressure the House to accept his version of legislation without alteration, and over House legislation under his committee’s jurisdiction that never made it across the finish line in the Senate. As they concluded an end-of-year legislative scramble, lawmakers and aides...",
+    "published_at": "2026-12-24T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/house/6299972-ted-cruz-house-gop-tension/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "7c72649d727ca59df4fa",
+    "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+    "summary": "Senate Republican aides predict there will be strong GOP support for Democratic efforts to block what they’re calling President Trump’s “corrupt” plan to sell the American Red Cross headquarters to his presidential library foundation, setting up another showdown between the president and congressional Republicans next year. One senior Senate Republican aide described the surpri",
+    "published_at": "2026-12-24T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "175bc38ff1a0c64737ce",
     "title": "Republican trifecta closes with some hits, a few misses and several lost opportunities",
     "summary": "‘Big Beautiful Bill,’ lots of judges, but narrow majorities, GOP squabbling limited achievements",
@@ -644,42 +680,6 @@
     "summary": "Sen. Cory Booker (D-N.J.) is taking a hardline stand against President Trump’s controversial nominee to the 5th Circuit Court of Appeals that some GOP lawmakers worry could keep Congress working up until Christmas or even past it. Booker is trying to drag out the timing of Senate votes on what’s left of Trump’s lame-duck agenda...",
     "published_at": "2026-12-19T18:27:04Z",
     "source_url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "df64c5a3f5d83f10d868",
-    "title": "Democrats pitch competing ideas for combating political prosecutions under Trump",
-    "summary": "Democrats have introduced a series of competing bills that seek to stop the Trump Justice Department from bringing political prosecutions, teeing up an internal battle for the new majorities to sort the best approach. Across the House and Senate, Democrats have introduced three bills seeking to blunt such prosecutions — including from two lawmakers who...",
-    "published_at": "2026-12-19T17:00:00Z",
-    "source_url": "https://thehill.com/homenews/house/6291479-democrats-propose-doj-reform-bills/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "b4067436426a21b9545b",
-    "title": "Shaheen condemns State Department’s over $6 billion weapons sale to Israel",
-    "summary": "Sen. Jeanne Shaheen (D-N.H.), on Friday, criticized the Trump administration’s reported move to advance over $6 billion in offensive weapons to Israel despite congressional opposition. “I condemn the State Department’s decision to disregard the concerns I have raised and to send $6 billion in offensive weapons to Israel,” Shaheen, a ranking member of the Senate Foreign...",
-    "published_at": "2026-12-19T15:45:56Z",
-    "source_url": "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "c0b01e6a35b080d84ffe",
-    "title": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
-    "summary": "Senators are still in Washington this weekend after its target Dec. 18 adjournment, with GOP leadership still clamoring to pass key legislation before the party loses control of Congress in January. After ending its night just before 11:30 p.m. EST Friday, the Senate returned to the Capitol at 9 a.m. Saturday. Several priority measures —...",
-    "published_at": "2026-12-19T14:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "46ff3104c0e9b748d8d7",
-    "title": "Senate makes last-ditch effort to pass chip bills",
-    "summary": "Senators are making a last-ditch effort to pass a trio of chip export control measures on their own, after an annual defense bill stalled out and held up the legislation that was expected to clear Congress in the wake of the Nvidia national security scandal. The bills steadily gained momentum in recent weeks, as revelations about Nvidia CEO...",
-    "published_at": "2026-12-19T11:00:00Z",
-    "source_url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   }
