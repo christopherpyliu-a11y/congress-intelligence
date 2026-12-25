@@ -1,5 +1,14 @@
 [
   {
+    "id": "f626c7ee1125b4cd9188",
+    "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
+    "summary": "Sen. Tom Cotton (R-Ark.) has emerged as an important independent conservative voice in the Senate, seeking to create some political distance from President Trump as GOP lawmakers start to think more seriously about the future of their party. Cotton largely stayed out of Trump’s way during the president’s second term, but he has pushed...",
+    "published_at": "2026-12-25T11:00:00Z",
+    "source_url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
     "id": "51807667f1214bf47131",
     "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
     "summary": "Tech billionaire Elon Musk took aim at Rep. Jimmy Panetta (D-Calif.) on Thursday over a letter the lawmaker sent calling for an investigation into SpaceX's admission to throttling the Ukrainian military’s access to Starlink. “First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests...",
@@ -545,69 +554,6 @@
     "summary": "Sen. Bernie Sanders (I-Vt.) on Sunday said he would not apologize for voting against the annual defense bill following the Senate’s failure to pass the legislation after Democrats and the White House failed to agree on language concerning President Trump’s authority over military operations against Iran. Sanders told CBS News’s “Face the Nation” host Margaret...",
     "published_at": "2026-12-20T18:36:56Z",
     "source_url": "https://thehill.com/homenews/senate/6293324-sanders-no-apology-ndaa-vote/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "5b189530b4ed9a6c38ae",
-    "title": "Kennedy: Trump 'did not like the language' Democrats proposed for the annual defense bill",
-    "summary": "Correction: A previous version of this story incorrectly described the National Defense Authorization Act that failed to pass the Senate on Saturday Sen. John Kennedy (R-La.) on Sunday said President Trump did not approve of the language Democrats hoped to include in the annual defense spending bill, which failed to pass in the Senate earlier...",
-    "published_at": "2026-12-20T17:36:32Z",
-    "source_url": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "cbc08a9df083b554b04a",
-    "title": "Kennedy on export control changes: 'This is pancreatic cancer serious'",
-    "summary": "Sen. John Kennedy (R-La.) on Sunday emphasized the Senate’s passage of strengthened AI chip export enforcement in the wake of the Nvidia national security scandal. “They’re not being enforced, and this is serious,” he said on “Face the Nation” to CBS News’s Margaret Brennan. “This is pancreatic cancer serious.” Kennedy accused the Commerce Department of...",
-    "published_at": "2026-12-20T17:17:48Z",
-    "source_url": "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "bda529eb3f8d8ef9aa9e",
-    "title": "Senate unanimously passes chip bills amid Nvidia fallout",
-    "summary": "The Senate unanimously passed several bills aimed at cracking down on China’s access to advanced AI chips Sunday in the wake of the Nvidia scandal. The bills cleared the chamber via unanimous consent early Sunday morning as part of an export controls package. “Passing these bills is a critical step forward to ensure advanced American...",
-    "published_at": "2026-12-20T17:02:11Z",
-    "source_url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-    "source": "The Hill — Senate",
-    "category": "涉台／涉中"
-  },
-  {
-    "id": "56fc782ec785d8539880",
-    "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
-    "summary": "House Speaker Mike Johnson (R-La.) said that he voted for a recent bill aimed at releasing more files linked to deceased convicted sex offender Jeffrey Epstein out of respect for “the equities of the House.” “We have to have justice for the people who perpetrated those crimes, but at the same time, we have to...",
-    "published_at": "2026-12-20T15:25:30Z",
-    "source_url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "6d29b8ba6c7cab2095e9",
-    "title": "Senate passes resolution banning sexual relationships between senators, staff",
-    "summary": "The Senate early Sunday unanimously passed a resolution banning sexual relationships between senators and staff. Sens. Katie Britt (R-Ala.) and Adam Schiff (D-Calif.) proposed the change to Senate workplace policies. Schiff said the change, which was approved unanimously, was a long overdue addition. “Let’s show the world that the Senate is willing to bring our...",
-    "published_at": "2026-12-20T14:40:03Z",
-    "source_url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "89b6635dba506980293c",
-    "title": "The 5 Democrats who voted for the failed GOP-backed NDAA",
-    "summary": "Five Democrats voted in support of the massive Republican-backed $1.15 trillion National Defense Authorization Act (NDAA), which failed to pass in the upper chamber early Sunday morning. The senators who backed the bill were Democrats Jeanne Shaheen (N.H.), John Fetterman (Pa.), Sheldon Whitehouse (R.I.) and Jack Reed (R.I.), who serves as the Senate Armed Services...",
-    "published_at": "2026-12-20T13:40:03Z",
-    "source_url": "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "c1ba7f841e2801e38e7a",
-    "title": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
-    "summary": "Senators voted through the night and into early Sunday morning to wrap up their work for the 119th Congress, passing several major bills and confirming a group of controversial nominees that were among President Trump’s highest priorities for the lame-duck session. After hours of little action on the Senate floor Saturday, which Democrats occupied by...",
-    "published_at": "2026-12-20T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
     "source": "The Hill — Senate",
     "category": "國會動態"
   }
