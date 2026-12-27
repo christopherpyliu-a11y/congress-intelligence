@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-27T14:27:54.763744+00:00",
+  "checked_at": "2026-12-27T19:39:52.757185+00:00",
   "last_window_days": 5,
-  "new_items": 1,
-  "retained_items": 28,
+  "new_items": 0,
+  "retained_items": 22,
   "sources": {
     "The Hill — House": {
       "ok": true,
@@ -10,15 +10,15 @@
     },
     "The Hill — Senate": {
       "ok": true,
-      "fetched": 10
+      "fetched": 8
     },
     "Roll Call": {
       "ok": true,
-      "fetched": 4
+      "fetched": 3
     },
     "Defense News — Congress": {
-      "ok": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "fetched": 0
     },
     "Politico — Congress": {
       "ok": false,
