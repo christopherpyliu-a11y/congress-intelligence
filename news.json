@@ -1,8 +1,62 @@
 [
   {
+    "id": "5b97fe53c8a0a40cf5d4",
+    "title": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+    "summary": "Democratic Senate Leader Chuck Schumer (N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch strikes against Cuba. “Today’s belated call with a handful of congressional leaders exposed just how little this administration...",
+    "published_at": "2026-12-28T21:37:19Z",
+    "source_url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "64bbf85a773b824222c3",
+    "title": "Reversing Medicaid cuts is first priority, Jeffries says",
+    "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) announced that his first priority when Democrats take control of Congress next week is to reverse the Trump administration’s cuts to Medicaid. “Just one week from today, during this appointed hour, Democrats will officially take control of the House of Representatives, 260 members strong. What will be the first...",
+    "published_at": "2026-12-28T20:35:02Z",
+    "source_url": "https://thehill.com/homenews/house/6304881-jeffries-set-reverse-medicaid-cuts/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "0ab5e6eb8a5db930fee6",
+    "title": "GOP senator demands hearings on Cuba strikes immediately after recess",
+    "summary": "Sen. Todd Young (R-Ind.) on Monday pressed for immediate hearings on the recent strikes against Cuba. “I support the goal of deterring the growing influence of our adversaries in Cuba and other areas of Latin America, but when Congress returns next week, we should immediately hold hearings on why these strikes were necessary now and...",
+    "published_at": "2026-12-28T20:16:25Z",
+    "source_url": "https://thehill.com/homenews/senate/6304830-young-calls-cuba-strike-hearings/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "5cd95e3e89b897c9805a",
+    "title": "Democratic senators press Lutnick over TikTok settlement funds",
+    "summary": "Top Democrats on the Senate Appropriations Committee are pressing Commerce Secretary Howard Lutnick over his agency’s role in directing funds from a TikTok settlement to several construction projects in Washington, D.C., including President Trump’s planned triumphal arch. In a letter to Lutnick on Monday, Sens. Patty Murray (D-Wash.) and Chris Van Hollen (D-Md.) said TikTok...",
+    "published_at": "2026-12-28T19:54:44Z",
+    "source_url": "https://thehill.com/homenews/senate/6304761-democrats-press-lutnick-tiktok-settlement-funds/",
+    "source": "The Hill — Senate",
+    "category": "國會動態"
+  },
+  {
+    "id": "0ecec8807824bd44cca9",
+    "title": "Republican warns Cuba could spur Democratic push to 'Defund the Military'",
+    "summary": "President Trump’s decision to authorize U.S. strikes on Cuba is raising concerns among Republicans about the prospect of another war and what it could mean for the administration’s defense agenda once Democrats take control of Congress next week. Rep. Pat Harrigan (R-N.C.) warned Monday that if the Trump administration mishandles the situation in Cuba, Democrats...",
+    "published_at": "2026-12-28T19:16:59Z",
+    "source_url": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "55b9469ac76373e91c68",
+    "title": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
+    "summary": "Rep. Ro Khanna (D-Calif.) on Monday said Democrats should make impeaching President Trump their first order of business when they regain control of Congress next month. “The first thing Democrats must do after being sworn in on January 3 is impeach Trump,” Khanna wrote in a post on the social platform X. “The world needs...",
+    "published_at": "2026-12-28T16:50:32Z",
+    "source_url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
     "id": "02c373f498336e6a075c",
     "title": "El-Sayed calls Cuba strikes 'illegal and immoral'",
-    "summary": "Sen.-elect Abdul El-Sayed (Mich.) was among the Democrats on Monday morning who denounced the Trump administration's strikes against a Cuban naval target, calling for the next Congress to take action. “This was illegal and immoral. In America, Congress has the power to declare war,” the incoming lawmaker wrote on social media. “But under this administration,...",
+    "summary": "Sen.-elect Abdul El-Sayed (Mich.) was among the Democrats Monday morning who denounced the Trump administration's strikes against a Cuban naval target, calling for the next Congress to take action. “This was illegal and immoral. In America, Congress has the power to declare war,” the incoming lawmaker wrote on social media. “But under this administration, a...",
     "published_at": "2026-12-28T16:16:31Z",
     "source_url": "https://thehill.com/homenews/senate/6304227-cuba-attack-el-sayed-trump-administation-havana/",
     "source": "The Hill — Senate",
@@ -11,7 +65,7 @@
   {
     "id": "8245e0b55c65e8e8855b",
     "title": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
-    "summary": "Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their incoming congressional majorities to hold the administration accountable. Trump early Monday morning said the U.S. struck drone and missile sites in Havana, Cuba, following months of escalating rhetoric and despite opposition in...",
+    "summary": "Democrats in both chambers of Congress blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their incoming congressional majorities to hold the administration accountable. Trump early Monday morning said the U.S. struck drone and missile sites in Havana, Cuba, following months of escalating rhetoric and despite bipartisan warnings...",
     "published_at": "2026-12-28T15:36:43Z",
     "source_url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
     "source": "The Hill — Senate",
@@ -168,42 +222,6 @@
     "published_at": "2026-12-24T05:00:00Z",
     "source_url": "https://rollcall.com/2026/12/24/republican-trifecta-closes-with-some-hits-a-few-misses-and-several-lost-opportunities",
     "source": "Roll Call",
-    "category": "國會動態"
-  },
-  {
-    "id": "de19f311eb590d46d205",
-    "title": "Democrats ask CMS: Who's signed up for ACA coverage?",
-    "summary": "{beacon} Healthcare Healthcare The Big Story Democrats ask CMS: Who's signed up for ACA coverage? A group of Democratic senators are calling on the Trump administration to release ObamaCare open enrollment data, citing concerns with cuts to the law last year under the GOP's \"One Big Beautiful Bill Act.\" © Joe Raedle, Getty Images...",
-    "published_at": "2026-12-23T22:55:33Z",
-    "source_url": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "ff59b12d0f6be35bc1e9",
-    "title": "Manfred tells Congress MLB is losing money, defends proposed salary cap",
-    "summary": "MLB Commissioner Rob Manfred defended league owners’ push to institute a player salary cap on Wednesday, writing to Capitol Hill lawmakers the league has been losing money for several years. In a 25-page letter to a dozen House Democrats, Manfred wrote MLB “has operated at a loss for the last seven seasons.” While the commissioner...",
-    "published_at": "2026-12-23T22:22:18Z",
-    "source_url": "https://thehill.com/policy/sports-gaming/6300517-manfred-defends-mlb-salary-cap/",
-    "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "eb984cffd3fc26c939b9",
-    "title": "Slotkin proposes age cap, term limits for Supreme Court justices",
-    "summary": "Sen. Elissa Slotkin (D-Mich.) proposed a new bill focused on adding term limits and age caps for justices on the Supreme Court. The Reform the Court Act would establish 18-year term limits and a forced retirement age of 75 for the high court justices. It would also require that nominations to the bench happen in...",
-    "published_at": "2026-12-23T19:08:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6299859-elissa-slotkin-age-cap-term-limits-supreme-court-justices/",
-    "source": "The Hill — Senate",
-    "category": "國會動態"
-  },
-  {
-    "id": "d9a2cc7a200985b37d6b",
-    "title": "New home sales hit 4-year low as Democrats prepare to take over Congress",
-    "summary": "Sales of new homes hit a four-year low in November, as high mortgage rates stall the housing market and prospective homebuyers grapple with affordability concerns. Sales of new single-family houses were at an annual rate of 562,000 last month, the Census Bureau reported Wednesday. That marked an 11.1-percent decline from October and was 25.8 percent...",
-    "published_at": "2026-12-23T19:00:56Z",
-    "source_url": "https://thehill.com/business/6299768-new-home-sales-four-year-low/",
-    "source": "The Hill — House",
     "category": "國會動態"
   }
 ]
