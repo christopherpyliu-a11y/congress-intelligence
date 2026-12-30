@@ -1,5 +1,23 @@
 [
   {
+    "id": "49ef01e2672f99343fb0",
+    "title": "Castor lays out Democrats' healthcare agenda in new Congress",
+    "summary": "Fresh off sweeping midterm victories for Democrats and her own hard-won reelection in Florida, Rep. Kathy Castor (D) is preparing to helm the House Energy and Commerce's health subcommittee next year. Castor was reelected to represent Florida’s 14th District in November, despite holding one of the four House seats targeted by a GOP-led redistricting effort...",
+    "published_at": "2026-12-30T11:00:00Z",
+    "source_url": "https://thehill.com/policy/healthcare/6291654-castor-house-health-subcommittee-plans/",
+    "source": "The Hill — House",
+    "category": "國會動態"
+  },
+  {
+    "id": "32b8ac88322a69244a19",
+    "title": "LGBTQ Democrats celebrate record class, with eyes on protecting hard-won rights",
+    "summary": "‘We’re taking our lived experience with us to Congress,’ Michigan Rep.-elect Moss says",
+    "published_at": "2026-12-30T05:00:00Z",
+    "source_url": "https://rollcall.com/2026/12/30/lgbtq-democrats-congress-record-class",
+    "source": "Roll Call",
+    "category": "國會動態"
+  },
+  {
     "id": "7c48bff82e0852514ac3",
     "title": "El-Sayed, other incoming Democrats pose for Vanity Fair spread",
     "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) posed for a recent Vanity Fair spread alongside other incoming Democratic lawmakers emblematic of this year’s historic election cycle. El-Sayed was photographed by Vanity Fair on a balcony of his temporary offices at the Hart Senate Office Building. He made history as the country’s first elected Muslim senator. Conservative influencer Katie M",
@@ -55,7 +73,7 @@
   },
   {
     "id": "5cef7eb139779cb405a4",
-    "title": "Senate Foreign Relations Panel loses all Dem women",
+    "title": "Senate Foreign Relations panel loses all Dem women",
     "summary": "The Senate Foreign Relations Committee will have no Democratic women serving on the panel for the first time since 1994, following a shake-up announced Tuesday as part of the party’s committee assignments for the new Congress. Sen. Jeanne Shaheen (D-N.H.) is retiring after serving on the panel since entering the Senate in 2009. Democratic Sens....",
     "published_at": "2026-12-29T20:30:00Z",
     "source_url": "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
@@ -167,7 +185,7 @@
     "summary": "Democrats are ramping up for a fight to enact sweeping healthcare reforms when they take control of Congress next year, but achieving some of those legislative goals could be an uphill battle. The incoming Democratic leaders of both chambers, House Minority Leader Hakeem Jeffries (D-N.Y.) and Senate Minority Leader Chuck Schumer (D-N.Y.), have vowed to...",
     "published_at": "2026-12-29T11:00:00Z",
     "source_url": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/",
-    "source": "The Hill — Senate",
+    "source": "The Hill — House",
     "category": "國會動態"
   },
   {
@@ -321,15 +339,6 @@
     "published_at": "2026-12-25T22:06:25Z",
     "source_url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
     "source": "The Hill — House",
-    "category": "國會動態"
-  },
-  {
-    "id": "f626c7ee1125b4cd9188",
-    "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
-    "summary": "Sen. Tom Cotton (R-Ark.) has emerged as an important independent conservative voice in the Senate, seeking to create some political distance from President Trump as GOP lawmakers start to think more seriously about the future of their party. Cotton largely stayed out of Trump’s way during the president’s second term, but he has pushed...",
-    "published_at": "2026-12-25T11:00:00Z",
-    "source_url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
-    "source": "The Hill — Senate",
     "category": "國會動態"
   }
 ]
